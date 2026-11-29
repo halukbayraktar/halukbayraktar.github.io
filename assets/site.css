@@ -267,6 +267,11 @@ footer .alt-sag{display:flex;gap:20px}footer .alt-sag a:first-child{color:var(--
 .eser-detay .ic{padding:22px 26px 26px}
 .eser-detay h3{font:400 28px/1.2 Fraunces,serif;margin:0 0 10px}
 .eser-detay p{margin:0 0 6px;color:var(--body)}
+.eser-detay .kitabe{margin:16px 0 10px}
+.eser-detay .kitabe img{border-radius:4px}
+.eser-detay .kitabe figcaption{margin-top:10px;padding-left:14px;border-left:3px solid var(--acc);color:var(--body);font-style:italic;line-height:1.6}
+.eser-detay .kitabe figcaption b{display:block;font-style:normal;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:4px}
+.eser-detay .kitabe q{quotes:none}
 .eser-detay .kapat{position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font-size:22px;line-height:1;cursor:pointer}
 .mesajlar{max-width:760px}
 .gun{font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin:40px 0 4px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
