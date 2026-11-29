@@ -1,30 +1,33 @@
 {%- assign G = site.data.ozdemir_galeri %}
 {%- if G and G.size > 0 %}
 <section class="galeri" id="galeri">
-  <p class="ust-baslik">Fotoğraflar</p>
+  <p class="ust-baslik">Fotoğraf ve video</p>
   <h2 class="eserler-bas">Resim Galerisi</h2>
-  <p class="eserler-giris">Özdemir Bayraktar'ın hayatından kareler. Büyütmek için fotoğrafa tıklayın.</p>
+  <p class="eserler-giris">Özdemir Bayraktar'ın hayatından fotoğraflar ve videolar. Büyütmek için tıklayın.</p>
   <div class="galeri-grid">
   {%- for g in G %}
-    <a class="galeri-ft{% if forloop.index > 8 %} fazla{% endif %}" href="/ozdemir-bayraktar/galeri/{{ g.dosya }}" data-ad="{{ g.aciklama | escape }}{% if g.yil %}{% if g.aciklama %} · {% endif %}{{ g.yil }}{% endif %}"{% if forloop.index > 8 %} hidden{% endif %}><img src="/ozdemir-bayraktar/galeri/{{ g.dosya }}" alt="{{ g.aciklama | default: 'Özdemir Bayraktar' | escape }}" loading="lazy"></a>
+    {%- capture ad %}{{ g.aciklama | escape }}{% if g.yil %}{% if g.aciklama %} · {% endif %}{{ g.yil }}{% endif %}{% endcapture %}
+    {%- if g.video %}{% if g.video contains "://" %}{% assign v = g.video %}{% else %}{% assign v = "/ozdemir-bayraktar/galeri/" | append: g.video %}{% endif %}{% endif %}
+    <a class="galeri-ft{% if g.video %} video{% endif %}" href="{% if g.video %}{{ v }}{% else %}/ozdemir-bayraktar/galeri/{{ g.dosya }}{% endif %}"{% if g.video %} data-video="1"{% endif %} data-ad="{{ ad | strip }}"{% if forloop.index > 8 %} hidden{% endif %}><span class="kare"><img src="/ozdemir-bayraktar/galeri/k/{{ g.dosya }}" alt="{{ g.aciklama | default: 'Özdemir Bayraktar' | escape }}" loading="lazy">{% if g.video %}<i>▶</i>{% endif %}</span>{% if g.aciklama %}<span class="galeri-yazi">{{ g.aciklama | escape }}</span>{% endif %}</a>
   {%- endfor %}
   </div>
   {%- if G.size > 8 %}
-  <button class="btn ikincil galeri-hepsi" type="button">Tüm fotoğrafları gör ({{ G.size }}) →</button>
+  <button class="btn ikincil galeri-hepsi" type="button">Tümünü gör ({{ G.size }}) →</button>
   {%- endif %}
 </section>
 <dialog id="galeri-buyut" class="buyut" aria-label="Fotoğraf">
   <button class="kapat" type="button" aria-label="Kapat">×</button>
   <button class="ok sol" type="button" aria-label="Önceki">‹</button>
   <img alt="">
+  <video controls playsinline hidden></video>
   <button class="ok sag" type="button" aria-label="Sonraki">›</button>
   <div class="alt"></div>
 </dialog>
 <script>
 (function(){
-  var d=document.getElementById('galeri-buyut'),img=d.querySelector('img'),alt=d.querySelector('.alt'),
+  var d=document.getElementById('galeri-buyut'),img=d.querySelector('img'),vid=d.querySelector('video'),alt=d.querySelector('.alt'),
       L=[].slice.call(document.querySelectorAll('.galeri-ft')),i=0,x0=null;
-  function goster(){img.src=L[i].href;img.alt=L[i].querySelector('img').alt;alt.textContent=(L[i].dataset.ad?L[i].dataset.ad+'  ·  ':'')+(i+1)+' / '+L.length;d.querySelector('.sol').hidden=d.querySelector('.sag').hidden=L.length<2;}
+  function goster(){var a=L[i],v=!!a.dataset.video;vid.pause();img.hidden=v;vid.hidden=!v;if(v){img.removeAttribute('src');vid.src=a.href;vid.poster=a.querySelector('img').src;vid.play().catch(function(){});}else{vid.removeAttribute('src');img.src=a.href;img.alt=a.querySelector('img').alt;}alt.textContent=(L[i].dataset.ad?L[i].dataset.ad+'  ·  ':'')+(i+1)+' / '+L.length;d.querySelector('.sol').hidden=d.querySelector('.sag').hidden=L.length<2;}
   function git(n){i=(i+n+L.length)%L.length;goster();}
   L.forEach(function(a,k){a.addEventListener('click',function(e){e.preventDefault();i=k;goster();d.showModal();});});
   var h=document.querySelector('.galeri-hepsi');
@@ -36,7 +39,7 @@
   d.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')git(-1);if(e.key==='ArrowRight')git(1);});
   d.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
   d.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)git(dx<0?1:-1);x0=null;});
-  d.addEventListener('close',function(){img.removeAttribute('src');});
+  d.addEventListener('close',function(){img.removeAttribute('src');vid.pause();vid.removeAttribute('src');});
 })();
 </script>
 {%- endif %}
