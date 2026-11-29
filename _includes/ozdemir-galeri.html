@@ -8,7 +8,7 @@
   {%- for g in G %}
     {%- capture ad %}{{ g.aciklama | escape }}{% if g.yil %}{% if g.aciklama %} · {% endif %}{{ g.yil }}{% endif %}{% endcapture %}
     {%- if g.video %}{% if g.video contains "://" %}{% assign v = g.video %}{% else %}{% assign v = "/ozdemir-bayraktar/galeri/" | append: g.video %}{% endif %}{% endif %}
-    <a class="galeri-ft{% if g.video %} video{% endif %}" data-f="{{ g.dosya }}" href="{% if g.video %}{{ v }}{% else %}/ozdemir-bayraktar/galeri/{{ g.dosya }}{% endif %}"{% if g.video %} data-video="1"{% endif %} data-ad="{{ ad | strip }}"{% if forloop.index > 8 %} hidden{% endif %}><span class="kare"><img src="/ozdemir-bayraktar/galeri/k/{{ g.dosya }}" alt="{{ g.aciklama | default: 'Özdemir Bayraktar' | escape }}" loading="lazy">{% if g.video %}<i>▶</i>{% endif %}</span>{% if g.aciklama %}<span class="galeri-yazi">{{ g.aciklama | escape }}</span>{% endif %}</a>
+    <a class="galeri-ft{% if g.video %} video{% endif %}" data-f="{{ g.dosya }}" href="{% if g.video %}{{ v }}{% else %}/ozdemir-bayraktar/galeri/{{ g.dosya }}{% endif %}"{% if g.video %} data-video="1"{% endif %} data-ad="{{ ad | strip }}"{% if forloop.index > 8 %} hidden{% endif %}><span class="kare"><img src="{% if g.kapak %}{{ g.kapak }}{% else %}/ozdemir-bayraktar/galeri/k/{{ g.dosya }}{% endif %}" alt="{{ g.aciklama | default: 'Özdemir Bayraktar' | escape }}" loading="lazy">{% if g.video %}<i>▶</i>{% endif %}</span>{% if g.aciklama %}<span class="galeri-yazi">{{ g.aciklama | escape }}</span>{% endif %}</a>
   {%- endfor %}
   </div>
   {%- if G.size > 8 %}
