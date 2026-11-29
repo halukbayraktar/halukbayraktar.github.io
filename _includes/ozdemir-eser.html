@@ -17,6 +17,12 @@
       <span class="yer">{{ e.yer }}{% if e.yil %} · {{ e.yil }}{% endif %}</span>
       <h3>{{ e.ad }}</h3>
       <p>{{ e.detay }}</p>
+      {%- if e.kitabe %}
+      <figure class="kitabe">
+        {%- if e.kitabe_foto %}<img src="/ozdemir-bayraktar/eserler/{{ e.kitabe_foto }}" alt="{{ e.ad }} kitabesi" loading="lazy">{% endif %}
+        <figcaption><b>Kitabe</b><q>{{ e.kitabe }}</q></figcaption>
+      </figure>
+      {%- endif %}
       {%- if e.kaynak %}<a class="src" href="{{ e.kaynak }}" target="_blank" rel="noopener">Kaynak ↗</a>{% endif %}
     </div>
   </dialog>
