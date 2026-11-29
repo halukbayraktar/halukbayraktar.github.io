@@ -339,3 +339,21 @@ a.eser-hepsi,a.ad-tumu{display:inline-block;margin-top:28px;text-decoration:none
 .yt-oynat i{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;background:rgba(0,0,0,.65);color:#fff;font-style:normal;font-size:28px;display:flex;align-items:center;justify-content:center;padding-left:5px}
 .yt-oynat:hover i{background:var(--acc)}
 .yt-cerceve{display:block;width:100%;max-width:960px;aspect-ratio:16/9;border:0;border-radius:4px}
+/* Özdemir Bayraktar resim galerisi */
+.galeri-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:start}
+.galeri-ft{display:block;color:inherit;text-decoration:none}
+.galeri-ft .kare{display:block;position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--line)}
+.galeri-yazi{display:block;margin-top:6px;font-size:13px;line-height:1.45;color:var(--mute)}
+.galeri-ft[hidden]{display:none}
+.galeri-ft img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.galeri-ft:hover img{transform:scale(1.04)}
+.galeri-ft:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
+.galeri-hepsi{margin-top:24px;cursor:pointer}.galeri-hepsi[hidden]{display:none}
+@media screen and (max-width:1000px){.galeri-grid{grid-template-columns:repeat(3,1fr)}}
+@media screen and (max-width:600px){.galeri-grid{grid-template-columns:repeat(2,1fr);gap:8px}}
+.galeri{padding:56px 0;border-bottom:1px solid var(--line)}
+.galeri .ust-baslik{margin:0 0 8px;font:600 13px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+@media screen and (max-width:760px){.galeri{padding:36px 0}}
+.galeri-ft.video i{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font-style:normal;font-size:20px;display:flex;align-items:center;justify-content:center;padding-left:4px;box-sizing:border-box}
+.buyut video{max-width:88vw;max-height:84vh;display:block;background:#000;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.buyut video[hidden],.buyut img[hidden]{display:none}
