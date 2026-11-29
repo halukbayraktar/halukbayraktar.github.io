@@ -8,38 +8,74 @@
   {%- for g in G %}
     {%- capture ad %}{{ g.aciklama | escape }}{% if g.yil %}{% if g.aciklama %} · {% endif %}{{ g.yil }}{% endif %}{% endcapture %}
     {%- if g.video %}{% if g.video contains "://" %}{% assign v = g.video %}{% else %}{% assign v = "/ozdemir-bayraktar/galeri/" | append: g.video %}{% endif %}{% endif %}
-    <a class="galeri-ft{% if g.video %} video{% endif %}" href="{% if g.video %}{{ v }}{% else %}/ozdemir-bayraktar/galeri/{{ g.dosya }}{% endif %}"{% if g.video %} data-video="1"{% endif %} data-ad="{{ ad | strip }}"{% if forloop.index > 8 %} hidden{% endif %}><span class="kare"><img src="/ozdemir-bayraktar/galeri/k/{{ g.dosya }}" alt="{{ g.aciklama | default: 'Özdemir Bayraktar' | escape }}" loading="lazy">{% if g.video %}<i>▶</i>{% endif %}</span>{% if g.aciklama %}<span class="galeri-yazi">{{ g.aciklama | escape }}</span>{% endif %}</a>
+    <a class="galeri-ft{% if g.video %} video{% endif %}" data-f="{{ g.dosya }}" href="{% if g.video %}{{ v }}{% else %}/ozdemir-bayraktar/galeri/{{ g.dosya }}{% endif %}"{% if g.video %} data-video="1"{% endif %} data-ad="{{ ad | strip }}"{% if forloop.index > 8 %} hidden{% endif %}><span class="kare"><img src="/ozdemir-bayraktar/galeri/k/{{ g.dosya }}" alt="{{ g.aciklama | default: 'Özdemir Bayraktar' | escape }}" loading="lazy">{% if g.video %}<i>▶</i>{% endif %}</span>{% if g.aciklama %}<span class="galeri-yazi">{{ g.aciklama | escape }}</span>{% endif %}</a>
   {%- endfor %}
   </div>
   {%- if G.size > 8 %}
   <button class="btn ikincil galeri-hepsi" type="button">Tümünü gör ({{ G.size }}) →</button>
   {%- endif %}
 </section>
-<dialog id="galeri-buyut" class="buyut" aria-label="Fotoğraf">
+<dialog id="galeri-buyut" class="buyut galeri-lb" aria-label="Fotoğraf">
   <button class="kapat" type="button" aria-label="Kapat">×</button>
-  <button class="ok sol" type="button" aria-label="Önceki">‹</button>
-  <img alt="">
-  <video controls playsinline hidden></video>
-  <button class="ok sag" type="button" aria-label="Sonraki">›</button>
-  <div class="alt"></div>
+  <div class="gb-sahne">
+    <button class="ok sol" type="button" aria-label="Önceki">‹</button>
+    <img alt="">
+    <video controls playsinline hidden></video>
+    <button class="ok sag" type="button" aria-label="Sonraki">›</button>
+  </div>
+  <aside class="gb-panel">
+    <p class="gb-sayac"></p>
+    <p class="gb-yazi"></p>
+    <h3>Yorumlar <span class="gb-ys"></span></h3>
+    <div class="gb-yorumlar"></div>
+    <form class="gb-form">
+      <input name="ad" placeholder="Adınız" maxlength="60" required aria-label="Adınız">
+      <textarea name="metin" placeholder="Bu fotoğraf hakkında yorumunuz…" maxlength="1000" rows="3" required aria-label="Yorumunuz"></textarea>
+      <input name="site" class="gb-tuzak" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit" class="btn">Yorum gönder</button>
+      <p class="gb-durum" role="status"></p>
+    </form>
+  </aside>
 </dialog>
 <script>
 (function(){
-  var d=document.getElementById('galeri-buyut'),img=d.querySelector('img'),vid=d.querySelector('video'),alt=d.querySelector('.alt'),
-      L=[].slice.call(document.querySelectorAll('.galeri-ft')),i=0,x0=null;
-  function goster(){var a=L[i],v=!!a.dataset.video;vid.pause();img.hidden=v;vid.hidden=!v;if(v){img.removeAttribute('src');vid.src=a.href;vid.poster=a.querySelector('img').src;vid.play().catch(function(){});}else{vid.removeAttribute('src');img.src=a.href;img.alt=a.querySelector('img').alt;}alt.textContent=(L[i].dataset.ad?L[i].dataset.ad+'  ·  ':'')+(i+1)+' / '+L.length;d.querySelector('.sol').hidden=d.querySelector('.sag').hidden=L.length<2;}
+  var API='https://halukbayraktar.com/api/yorum';
+  var d=document.getElementById('galeri-buyut'),img=d.querySelector('img'),vid=d.querySelector('video'),
+      L=[].slice.call(document.querySelectorAll('.galeri-ft')),i=0,x0=null,Y={},
+      form=d.querySelector('.gb-form'),durum=d.querySelector('.gb-durum'),liste=d.querySelector('.gb-yorumlar');
+  function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function sayac(){L.forEach(function(a){var n=(Y[a.dataset.f]||[]).length,b=a.querySelector('.galeri-say');if(n){if(!b){b=document.createElement('b');b.className='galeri-say';a.querySelector('.kare').appendChild(b);}b.textContent='💬 '+n;}});}
+  function yorumlar(){var a=Y[L[i].dataset.f]||[];d.querySelector('.gb-ys').textContent=a.length?'('+a.length+')':'';
+    liste.innerHTML=a.length?a.map(function(x){return '<div class="gb-yorum"><p>'+esc(x.m).replace(/\n/g,'<br>')+'</p><small><b>'+esc(x.n)+'</b> · '+esc(x.t)+'</small></div>';}).join(''):'<p class="gb-bos">Henüz yorum yok. İlk yorumu siz yazın.</p>';}
+  function goster(){var a=L[i],v=!!a.dataset.video;vid.pause();img.hidden=v;vid.hidden=!v;
+    if(v){img.removeAttribute('src');vid.src=a.href;vid.poster=a.querySelector('img').src;vid.play().catch(function(){});}else{vid.removeAttribute('src');img.src=a.href;img.alt=a.querySelector('img').alt;}
+    d.querySelector('.gb-sayac').textContent=(i+1)+' / '+L.length;d.querySelector('.gb-yazi').textContent=a.dataset.ad||'';
+    d.querySelector('.sol').hidden=d.querySelector('.sag').hidden=L.length<2;durum.textContent='';yorumlar();
+    try{history.replaceState(null,'','#foto='+a.dataset.f);}catch(e){}}
   function git(n){i=(i+n+L.length)%L.length;goster();}
-  L.forEach(function(a,k){a.addEventListener('click',function(e){e.preventDefault();i=k;goster();d.showModal();});});
+  function ac(k){i=k;goster();if(!d.open)d.showModal();}
+  L.forEach(function(a,k){a.addEventListener('click',function(e){e.preventDefault();ac(k);});});
   var h=document.querySelector('.galeri-hepsi');
   if(h)h.onclick=function(){L.forEach(function(a){a.hidden=false;});h.hidden=true;};
   d.querySelector('.kapat').onclick=function(){d.close();};
   d.querySelector('.sol').onclick=function(e){e.stopPropagation();git(-1);};
   d.querySelector('.sag').onclick=function(e){e.stopPropagation();git(1);};
-  d.addEventListener('click',function(e){if(e.target===d)d.close();});
-  d.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')git(-1);if(e.key==='ArrowRight')git(1);});
-  d.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
-  d.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)git(dx<0?1:-1);x0=null;});
-  d.addEventListener('close',function(){img.removeAttribute('src');vid.pause();vid.removeAttribute('src');});
+  d.addEventListener('click',function(e){if(e.target===d||e.target.classList.contains('gb-sahne'))d.close();});
+  d.addEventListener('keydown',function(e){if(/INPUT|TEXTAREA/.test(e.target.tagName))return;if(e.key==='ArrowLeft')git(-1);if(e.key==='ArrowRight')git(1);});
+  var sahne=d.querySelector('.gb-sahne');
+  sahne.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+  sahne.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)git(dx<0?1:-1);x0=null;});
+  d.addEventListener('close',function(){img.removeAttribute('src');vid.pause();vid.removeAttribute('src');try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}});
+  try{var ad=localStorage.getItem('yorumAd');if(ad)form.ad.value=ad;}catch(e){}
+  form.addEventListener('submit',function(e){e.preventDefault();var f=L[i].dataset.f,btn=form.querySelector('button');btn.disabled=true;durum.textContent='Gönderiliyor…';
+    fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({foto:f,ad:form.ad.value,metin:form.metin.value,site:form.site.value})})
+    .then(function(r){return r.json();}).then(function(r){if(r.hata){durum.textContent=r.hata;return;}
+      if(r.yorum){(Y[f]=Y[f]||[]).push(r.yorum);}form.metin.value='';durum.textContent='Teşekkürler, yorumunuz yayınlandı.';
+      try{localStorage.setItem('yorumAd',form.ad.value);}catch(e){}yorumlar();sayac();})
+    .catch(function(){durum.textContent='Yorum gönderilemedi, lütfen tekrar deneyin.';}).then(function(){btn.disabled=false;});});
+  fetch(API).then(function(r){return r.json();}).then(function(a){Y={};a.forEach(function(x){(Y[x.f]=Y[x.f]||[]).push(x);});sayac();if(d.open)yorumlar();}).catch(function(){});
+  var m=location.hash.match(/^#foto=(.+)$/);
+  if(m){var k=L.findIndex(function(a){return a.dataset.f===decodeURIComponent(m[1]);});if(k>=0){if(k>=8&&h)h.click();setTimeout(function(){L[k].scrollIntoView({block:'center'});ac(k);},50);}}
 })();
 </script>
 {%- endif %}

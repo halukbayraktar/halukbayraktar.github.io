@@ -1,0 +1,15 @@
+[Unit]
+Description=Ozdemir Bayraktar galeri yorum servisi
+After=network.target
+
+[Service]
+User=www-data
+Environment=TZ=Europe/Istanbul
+Environment=YORUM_DB=/var/lib/yorum/yorum.db
+EnvironmentFile=-/etc/yorum.env
+ExecStart=/usr/bin/python3 /opt/yorum/yorum.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
