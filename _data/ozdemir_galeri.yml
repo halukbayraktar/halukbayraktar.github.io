@@ -4,6 +4,7 @@
 #   dosya (resim; videoda kapak resmi) / yil (isteğe bağlı)
 #   aciklama: resmin altında ve büyütünce görünen yazı (boşsa görünmez)
 #   video: galeri klasöründeki .mp4 ya da tam adres (örn. https://halukbayraktar.com/video/ad.mp4)
+#   kapak: (isteğe bağlı) video kapak resminin tam adresi; yoksa dosya kullanılır
 # Liste boş olursa galeri bölümü sayfada görünmez.
 - dosya: 001-9e074578.jpg
 - dosya: 002-img_0228.jpg
@@ -145,6 +146,14 @@
 - dosya: 089-1e266151.jpg
 - dosya: 090-img_0389.jpg
   yil: 2021
+- dosya: 107-video-cenaze.jpg
+  video: https://halukbayraktar.com/video/ozdemir-2021-10-19-1.mp4
+  kapak: https://halukbayraktar.com/video/ozdemir-2021-10-19-1.jpg
+  yil: 2021
+- dosya: 108-video-sandalye.jpg
+  video: https://halukbayraktar.com/video/ozdemir-2021-10-21-1.mp4
+  kapak: https://halukbayraktar.com/video/ozdemir-2021-10-21-1.jpg
+  yil: 2021
 - dosya: 091-f16b2c77.jpg
 - dosya: 092-5116fbec.jpg
 - dosya: 093-tz-01.jpg
@@ -190,3 +199,21 @@
 - dosya: 109-bc28bf0a.jpg
   yil: 2021
 - dosya: 110-e35456b5.jpg
+- dosya: 110-video-etkinlik.jpg
+  video: https://halukbayraktar.com/video/ozdemir-2026-06-21-1.mp4
+  kapak: https://halukbayraktar.com/video/ozdemir-2026-06-21-1.jpg
+- dosya: 109-video-kar.jpg
+  video: https://halukbayraktar.com/video/ozdemir-2026-02-21-1.mp4
+  kapak: https://halukbayraktar.com/video/ozdemir-2026-02-21-1.jpg
+- dosya: 113-video-cocuk.jpg
+  video: https://halukbayraktar.com/video/ozdemir-2026-10-18-1.mp4
+  kapak: https://halukbayraktar.com/video/ozdemir-2026-10-18-1.jpg
+- dosya: 114-video-yol.jpg
+  video: https://halukbayraktar.com/video/ozdemir-2026-10-18-2.mp4
+  kapak: https://halukbayraktar.com/video/ozdemir-2026-10-18-2.jpg
+- dosya: 111-video-anma.jpg
+  video: https://halukbayraktar.com/video/ozdemir-2026-10-17-1.mp4
+  kapak: https://halukbayraktar.com/video/ozdemir-2026-10-17-1.jpg
+- dosya: 112-video-cizim.jpg
+  video: https://halukbayraktar.com/video/ozdemir-2026-10-17-2.mp4
+  kapak: https://halukbayraktar.com/video/ozdemir-2026-10-17-2.jpg
