@@ -1,0 +1,12 @@
+# Özdemir Bayraktar resim galerisi
+# Fotoğraflar: /ozdemir-bayraktar/galeri/ klasörüne konur.
+# Her fotoğraf için aşağıya bir satır eklenir (sıra = sayfadaki sıra).
+#   dosya:    klasördeki dosya adı (zorunlu)
+#   aciklama: fotoğrafın altında / büyütünce görünen yazı (isteğe bağlı)
+#   yil:      yıl ya da tarih (isteğe bağlı)
+# Örnek:
+# - dosya: 1975-atolye.jpg
+#   aciklama: Bayraktar atölyesinde
+#   yil: 1975
+# Liste boş olduğu sürece galeri bölümü sayfada görünmez.
+[]

@@ -1,0 +1,42 @@
+{%- assign G = site.data.ozdemir_galeri %}
+{%- if G and G.size > 0 %}
+<section class="galeri" id="galeri">
+  <p class="ust-baslik">Fotoğraflar</p>
+  <h2 class="eserler-bas">Resim Galerisi</h2>
+  <p class="eserler-giris">Özdemir Bayraktar'ın hayatından kareler. Büyütmek için fotoğrafa tıklayın.</p>
+  <div class="galeri-grid">
+  {%- for g in G %}
+    <a class="galeri-ft{% if forloop.index > 8 %} fazla{% endif %}" href="/ozdemir-bayraktar/galeri/{{ g.dosya }}" data-ad="{{ g.aciklama | escape }}{% if g.yil %}{% if g.aciklama %} · {% endif %}{{ g.yil }}{% endif %}"{% if forloop.index > 8 %} hidden{% endif %}><img src="/ozdemir-bayraktar/galeri/{{ g.dosya }}" alt="{{ g.aciklama | default: 'Özdemir Bayraktar' | escape }}" loading="lazy"></a>
+  {%- endfor %}
+  </div>
+  {%- if G.size > 8 %}
+  <button class="btn ikincil galeri-hepsi" type="button">Tüm fotoğrafları gör ({{ G.size }}) →</button>
+  {%- endif %}
+</section>
+<dialog id="galeri-buyut" class="buyut" aria-label="Fotoğraf">
+  <button class="kapat" type="button" aria-label="Kapat">×</button>
+  <button class="ok sol" type="button" aria-label="Önceki">‹</button>
+  <img alt="">
+  <button class="ok sag" type="button" aria-label="Sonraki">›</button>
+  <div class="alt"></div>
+</dialog>
+<script>
+(function(){
+  var d=document.getElementById('galeri-buyut'),img=d.querySelector('img'),alt=d.querySelector('.alt'),
+      L=[].slice.call(document.querySelectorAll('.galeri-ft')),i=0,x0=null;
+  function goster(){img.src=L[i].href;img.alt=L[i].querySelector('img').alt;alt.textContent=(L[i].dataset.ad?L[i].dataset.ad+'  ·  ':'')+(i+1)+' / '+L.length;d.querySelector('.sol').hidden=d.querySelector('.sag').hidden=L.length<2;}
+  function git(n){i=(i+n+L.length)%L.length;goster();}
+  L.forEach(function(a,k){a.addEventListener('click',function(e){e.preventDefault();i=k;goster();d.showModal();});});
+  var h=document.querySelector('.galeri-hepsi');
+  if(h)h.onclick=function(){L.forEach(function(a){a.hidden=false;});h.hidden=true;};
+  d.querySelector('.kapat').onclick=function(){d.close();};
+  d.querySelector('.sol').onclick=function(e){e.stopPropagation();git(-1);};
+  d.querySelector('.sag').onclick=function(e){e.stopPropagation();git(1);};
+  d.addEventListener('click',function(e){if(e.target===d)d.close();});
+  d.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')git(-1);if(e.key==='ArrowRight')git(1);});
+  d.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+  d.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)git(dx<0?1:-1);x0=null;});
+  d.addEventListener('close',function(){img.removeAttribute('src');});
+})();
+</script>
+{%- endif %}
