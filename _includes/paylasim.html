@@ -1,9 +1,9 @@
 {% assign p = include.p %}{% assign ay = p.date | slice: 5, 2 | plus: 0 %}
-<article class="item">
+<article class="item{% if p.type == "paylasim" %} tw{% endif %}">
   <div class="date">{% unless p.gun_yok %}{{ p.date | slice: 8, 2 | plus: 0 }} {% endunless %}{{ site.data.aylar[ay] }} {{ p.year }}</div>
   <div>
     {% if p.title %}{% if p.tur %}<div class="tur">{{ p.tur }}</div>{% endif %}<h3><a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a></h3>{% if p.summary %}<p>{{ p.summary }}</p>{% endif %}{% if p.ek_url %}<a class="src" href="{{ p.ek_url }}" target="_blank" rel="noopener">{{ p.ek_ad }} ↗</a>{% endif %}
-    {% else %}<div class="txt">{{ p.html }}</div>{% endif %}
+    {% else %}<div class="txt">{{ p.html | replace: "<br><br>", "<br><span class='pb'></span>" }}</div>{% endif %}
     {% if p.images.size > 0 %}{% if include.kisa %}{% assign gl = 2 %}{% else %}{% assign gl = 99 %}{% endif %}<div class="imgs n{{ p.images.size }}">{% for g in p.images limit: gl %}<img src="{{ g }}" alt="" loading="lazy" onerror="this.remove()">{% endfor %}</div>{% endif %}
     {% if p.video %}<div class="tw-vid" style="display:none"><img src="https://halukbayraktar.com/video/tw/{{ p.id }}.jpg" alt="" hidden onload="this.parentNode.style.display=''"><video controls playsinline preload="none" poster="https://halukbayraktar.com/video/tw/{{ p.id }}.jpg" src="https://halukbayraktar.com/video/tw/{{ p.id }}.mp4"></video></div>{% endif %}
     {% if p.type == "paylasim" %}<a class="src" href="{{ p.url }}" target="_blank" rel="noopener">X'te gör ↗</a>{% endif %}
