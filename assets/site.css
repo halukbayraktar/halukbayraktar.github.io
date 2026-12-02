@@ -29,6 +29,8 @@ a{color:inherit}
 .imgs:not(.n1) img{aspect-ratio:1;object-fit:cover}
 .tw-vid{margin-top:14px;max-width:560px}.tw-vid video{width:100%;display:block;border-radius:4px;background:#000;aspect-ratio:16/9}
 .ev .tw-vid{max-width:360px}
+.txt .pb{display:block;height:.3em}
+.item.tw{padding:16px 0;gap:20px}.ev .item.tw{padding:12px 0}.item.tw .src{margin-top:4px}.item.tw .imgs,.item.tw .tw-vid{margin-top:10px}
 .src{display:inline-block;margin-top:10px;font-size:13px;color:var(--mute);text-decoration:none}.src:hover{color:var(--acc)}
 .more{display:inline-block;margin-top:26px;font-size:14px;text-transform:uppercase;letter-spacing:.1em;text-decoration:none;border-bottom:1px solid}
 .roles div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid var(--line);font:400 22px Fraunces,serif}
