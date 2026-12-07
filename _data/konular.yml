@@ -1,28 +1,28 @@
 # tools/konular.py tarafından üretilir. Anahtar kelimelerle otomatik sınıflandırma.
 - slug: siha
   ad: "Baykar ve SİHA'lar"
-  sayi: 274
+  sayi: 279
 - slug: teknofest
   ad: "TEKNOFEST, T3 Vakfı ve Gençler"
-  sayi: 393
+  sayi: 372
 - slug: saha
   ad: "SAHA ve Savunma Sanayii"
-  sayi: 298
+  sayi: 295
 - slug: uzay
   ad: "Uzay"
   sayi: 35
 - slug: dunya
   ad: "Dünya"
-  sayi: 61
+  sayi: 60
 - slug: insani
   ad: "İyilik ve İnsani Yardım"
   sayi: 115
 - slug: anma
   ad: "Anma ve Özel Günler"
-  sayi: 210
+  sayi: 214
 - slug: spor
   ad: "Spor ve Doğa"
   sayi: 79
 - slug: genel
   ad: "Diğer"
-  sayi: 604
+  sayi: 621
