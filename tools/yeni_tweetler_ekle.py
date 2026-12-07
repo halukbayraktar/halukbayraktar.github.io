@@ -7,6 +7,9 @@ yeni.json: [{"id": "...", "date": "2026-11-30T10:00:00.000Z", "text": "...",
 Görseller ve videolar sitenin kendi sunucusunda tutulur (halukbayraktar.com/video/tw/).
 Sunucu her dakika repoyu çekince tools/sunucu_tweet_medya.py eksik medyayı X'ten indirir.
 Sitede X'e bağlantı verilmez; paylaşımlar sitenin kendi gönderisi gibi görünür.
+LinkedIn / NSosyal paylaşımları için ayrıca "kaynak": "linkedin" | "nsosyal" ve
+"url" (gönderinin adresi) verilir; bunlarda medya eklenmez, sadece metin ve bağlantı.
+Aynı metin zaten varsa (ör. X'teki gönderinin kopyası) atlanır.
 Zaten olan id'ler atlanır. Yeni bir yıl gelirse yıl sayfası oluşturulur.
 """
 import json, os, sys, html, re, datetime
@@ -18,6 +21,13 @@ yol = os.path.join(kok, "_data", "tweets.json")
 mevcut = json.load(open(yol, encoding="utf-8"))
 idler = {k["id"] for k in mevcut}
 
+def imza(t):
+    t = re.sub(r"<[^>]+>|&[a-z#0-9]+;|https?://\S+", " ", t)
+    return re.sub(r"\W+", "", t.lower())[:50]
+
+imzalar = {imza(k.get("html", "")) for k in mevcut}
+imzalar.discard("")
+
 def metin_html(t):
     out = html.escape(t.strip())
     out = re.sub(r"\s*https?://(x|twitter)\.com/\S+", "", out)  # alıntı tweet linkleri: X'e bağlantı yok
@@ -26,7 +36,13 @@ def metin_html(t):
 
 eklenen = 0
 for t in json.load(open(sys.argv[1], encoding="utf-8")):
+    kaynak = t.get("kaynak", "x")
+    if kaynak != "x":
+        t["id"] = "%s-%s" % (kaynak, t["id"])
+        t["media"] = []
     if t["id"] in idler or (not t.get("text") and not t.get("media")):
+        continue
+    if t.get("text") and imza(html.escape(t["text"])) in imzalar:
         continue
     d = datetime.datetime.fromisoformat(t["date"].replace("Z", "+00:00"))
     fmts = t.get("fmt") or []
@@ -35,8 +51,14 @@ for t in json.load(open(sys.argv[1], encoding="utf-8")):
     mevcut.append({
         "id": t["id"], "date": d.strftime("%Y-%m-%d %H:%M"), "year": d.year,
         "html": metin_html(t.get("text", "")), "images": imgs, "video": bool(t.get("video")),
-        "url": "https://x.com/%s/status/%s" % (KULLANICI, t["id"]), "type": "paylasim",
+        "url": t["url"] if kaynak != "x" else "https://x.com/%s/status/%s" % (KULLANICI, t["id"]),
+        "type": "paylasim",
     })
+    if kaynak != "x":
+        mevcut[-1]["kaynak"] = kaynak
+        mevcut[-1]["video"] = False
+    if t.get("text"):
+        imzalar.add(imza(html.escape(t["text"])))
     if xm:
         mevcut[-1]["x_media"] = xm
     idler.add(t["id"]); eklenen += 1
