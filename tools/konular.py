@@ -10,7 +10,10 @@ KONULAR=[
 ("siha","Baykar ve SİHA'lar",["toyca","skydagger","tb2","tb3","akıncı","akinci","kızılelma","kizilelma","kızıl elma","siha","iha","uav","ucav","drone","dron","baykar","bayraktar","uçuş","flight","test","sivrisinek","k2","ihracat","export","motor","otonom","autonomous","yapay zeka","milliteknolojihamlesi"]),
 ("anma","Anma ve Özel Günler",["rahmet","şehit","sehit","başsağlığı","taziye","condolence","vefat","mekanı cennet","mekânı cennet","ruhu şad","anıyoruz","bayram","kutlu olsun","cumhuriyet","15 temmuz","zafer","kandil","ramazan","hayırlı","tebrik","çanakkale","atatürk","anneler günü","babalar günü","öğretmenler günü","yeni yıl","mübarek","özdemir bayraktar","babam","babamız","istikbal göklerdedir"]),
 ]
+# Anahtar kelimeyle yanlış konuya düşen paylaşımlar için elle konu (id -> slug)
+SABIT={"2130749372929544268":"saha"}
 def konu(x):
+    if x.get("id") in SABIT: return SABIT[x["id"]]
     t=re.sub(r'<[^>]+>',' ',html.unescape(x.get('html',''))).lower()
     for slug,ad,ws in KONULAR:
         if any(w in t for w in ws): return slug
