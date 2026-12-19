@@ -1,6 +1,6 @@
 # Özdemir Bayraktar adına yapılan eserler.
 # Yeni eser eklemek için bir blok kopyalayın. foto yoksa boş bırakın (kart otomatik çizilir).
-# tur: egitim | bilim | teknoloji | genclik | ibadet | burs | kultur
+# tur: egitim | bilim | teknoloji | genclik | ibadet | burs | kultur | hayir
 - ad: Özdemir Bayraktar Milli Teknoloji Merkezi
   tur: teknoloji
   yer: İstanbul
@@ -81,6 +81,14 @@
   kisa: Özel yetenekli öğrenciler için Milli Eğitim Bakanlığı'na bağlı BİLSEM.
   detay: 2022'de resmi olarak açıldı, 2022-2023 eğitim yılının ikinci döneminde eğitime başladı. Özel yetenekli öğrencilere bilim ve sanat alanlarında destek eğitimi veriyor.
   kaynak: https://ozdemirbayraktarbilsem.meb.k12.tr/icerikler/okulumuz-tarihcesi_13636857.html
+- ad: Baykar Fen Lisesi
+  tur: egitim
+  yer: İstanbul, Başakşehir
+  yil: 2023
+  foto: ''
+  kisa: Havacılık, uzay ve yazılımda yetenekli gençler için yatılı, burslu fen lisesi.
+  detay: Millî Eğitim Bakanlığı, Baykar ve T3 Vakfı iş birliğiyle kuruldu; protokol 31 Mayıs 2023'te imzalandı. Özel program uygulayan fen lisesi; LGS'de ilk yüzde 1'e giren öğrenciler yetenek sınavıyla alınıyor. Bilişim Teknolojileri ve Yazılım ile Havacılık ve Uzay Teknolojileri alanlarında, İngilizce hazırlıkla 5 yıllık eğitim veriliyor. Baykar mühendisleriyle uygulamalı çalışma, laboratuvar ve üretim atölyeleri var. Öğrencilere yurt imkânı ve Baykar ile T3 Vakfı'ndan aylık burs sağlanıyor.
+  kaynak: https://www.dha.com.tr/egitim/baykar-fen-lisesi-yeni-egitim-ogretim-yili-icin-ogrenci-alimina-basladi-2677559
 - ad: Çanakkale Onsekiz Mart Üniversitesi Gökçeada Özdemir Bayraktar İnsansız Hava Araçları Meslek Yüksekokulu
   tur: egitim
   yer: Çanakkale, Gökçeada
@@ -168,9 +176,9 @@
   yer: T3 Vakfı · Baykar
   yil: 2022
   foto: burs-programi.jpg
-  kisa: Her yıl binlerce üniversite öğrencisine burs.
-  detay: 2022'den bu yana süren burs programı. 2022'de 3 bin, 2023'te 4 bin, 2024'te 5 bin öğrenciye burs verildi.
-  kaynak: https://www.aa.com.tr/tr/gundem/milli-sihalarin-oncu-ismi-ozdemir-bayraktar-vefatinin-ucuncu-yilinda-aniliyor/3365975
+  kisa: Her yıl 5 bin gence, altı ayrı türde burs.
+  detay: "T3 Vakfı'nın 2022'den bu yana verdiği burs. 2022'de 3 bin, 2023'te 4 bin, 2024'ten bu yana her yıl 5 bin öğrenci burs alıyor. 2026'da altı tür burs var: Eğitim Desteği (3.150 kişi; ihtiyaç sahibi ortaokul, lise ve üniversite öğrencileri), Eğitmen Mentör (1.150 kişi; DENEYAP atölyelerinde ders veren ve yarışma takımlarına mentörlük yapan üniversite öğrencileri), Sen Geleceksin (610 üniversite öğrencisi), Yükselen Yıldız (50 öğrenci), T3 Yapay Zekâ Lisans Araştırmacısı (20 öğrenci) ve Etik İletişim (20 iletişim öğrencisi). Başvurular 81 ilden alınıyor."
+  kaynak: https://t3vakfi.org/tr/project/ozdemir-bayraktar-national-technology-scholarship
 - ad: Bir Çocuk Gelsin, Bir Uçağa Dokunsun
   tur: burs
   yer: TEKNOFEST
@@ -179,3 +187,43 @@
   kisa: Binlerce çocuğu uçaklarla buluşturan gezi programı.
   detay: Özdemir Bayraktar'ın "Bir çocuk gelsin, bir uçağa dokunsun" hayalinden adını alan gezi programı. TEKNOFEST Samsun, Ankara ve İzmir'e 150 binden fazla öğrenci taşındı.
   kaynak: https://www.aa.com.tr/tr/gundem/milli-sihalarin-oncu-ismi-ozdemir-bayraktar-vefatinin-ucuncu-yilinda-aniliyor/3365975
+- ad: Depremzedeler için 1.012 kalıcı konut
+  tur: hayir
+  yer: Adıyaman, Hatay, Kahramanmaraş
+  yil: 2024
+  foto: ''
+  kisa: 6 Şubat depremlerinin ardından devlete bağışlanmak üzere yapılan konutlar.
+  detay: Baykar, 6 Şubat 2023 depremlerinde en çok hasar gören üç ilde 1.012 kalıcı konut yaptırdı; Adıyaman'da 352, Hatay'da 352, Kahramanmaraş'ta 308. Konutlar devlete bağışlandı, teslimler Ağustos 2024'te başladı.
+  kaynak: https://baykartech.com/en/press/baykar-provides-5-billion-try-in-earthquake-relief
+- ad: Konteyner kent ve aşevleri
+  tur: hayir
+  yer: Kahramanmaraş, Hatay
+  yil: 2023
+  foto: ''
+  kisa: 2 bin depremzedeye yuva, dört aşevinde günde üç öğün sıcak yemek.
+  detay: Depremin ilk günlerinden itibaren Baykar, T3 Vakfı ve Can Sağlığı Vakfı ekipleri bölgeye gitti. Kahramanmaraş'ta 520 konteynerlik, yaklaşık 2 bin depremzedenin yaşadığı, dersliği ve aşevi olan bir konteyner kent kuruldu. Kahramanmaraş ve Hatay'daki dört aşevinde günde üç öğün sıcak yemek verildi; yaklaşık 2,5 milyon kişiye ulaşıldı. Gıda, giyim, hijyen malzemesi, çadır, jeneratör ve tıbbi malzeme de gönderildi.
+  kaynak: https://baykartech.com/en/press/baykar-provides-5-billion-try-in-earthquake-relief
+- ad: Depremzede öğrencilere 10 bin tablet
+  tur: hayir
+  yer: Deprem bölgesi · MEB
+  yil: 2023
+  foto: ''
+  kisa: YKS ve LGS'ye hazırlanan depremzede öğrencilere tablet.
+  detay: Mart 2023'te Baykar, depremden etkilenen ve YKS ile LGS'ye hazırlanan öğrencilere dağıtılmak üzere Millî Eğitim Bakanlığı'na 10 bin tablet bağışladı.
+  kaynak: https://www.ntv.com.tr/turkiye/baykardan-depremzede-ogrencilere-10-bin-tablet,E65KzCJNe0qDxiIowobLAg
+- ad: Deprem bölgesinde çocuklara bilim atölyeleri
+  tur: hayir
+  yer: Adıyaman, Hatay, Gaziantep, Malatya
+  yil: 2023
+  foto: ''
+  kisa: 13 atölyede 120 binden fazla çocuğa ulaşıldı.
+  detay: Deprem bölgesinde 13 bilim atölyesi kuruldu. 1.000 gönüllü eğitmenle 120 binden fazla çocuğa ulaşıldı. Can Sağlığı Vakfı da depremzedelere fizik tedavi ve psikososyal destek verdi.
+  kaynak: https://baykartech.com/en/press/baykar-provides-5-billion-try-in-earthquake-relief
+- ad: Gazze'ye insani yardım
+  tur: hayir
+  yer: Gazze · AFAD ve Türkiye Diyanet Vakfı
+  yil: 2023
+  foto: ''
+  kisa: Gazze halkına AFAD ve Diyanet Vakfı aracılığıyla yardım.
+  detay: Baykar, Gazze'deki Filistinlilere insani yardım bağışında bulundu. Yardımlar AFAD ve Türkiye Diyanet Vakfı aracılığıyla bölgeye ulaştırıldı.
+  kaynak: https://www.cnnturk.com/ekonomi/baykarin-insani-yardim-faaliyetleri-hiz-kesmeden-devam-ediyor-2103885
