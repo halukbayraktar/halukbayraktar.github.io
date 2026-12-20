@@ -1,7 +1,7 @@
 # tools/konular.py tarafından üretilir. Anahtar kelimelerle otomatik sınıflandırma.
 - slug: siha
   ad: "Baykar ve SİHA'lar"
-  sayi: 279
+  sayi: 280
 - slug: teknofest
   ad: "TEKNOFEST, T3 Vakfı ve Gençler"
   sayi: 372
