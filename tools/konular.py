@@ -11,7 +11,7 @@ KONULAR=[
 ("anma","Anma ve Özel Günler",["rahmet","şehit","sehit","başsağlığı","taziye","condolence","vefat","mekanı cennet","mekânı cennet","ruhu şad","anıyoruz","bayram","kutlu olsun","cumhuriyet","15 temmuz","zafer","kandil","ramazan","hayırlı","tebrik","çanakkale","atatürk","anneler günü","babalar günü","öğretmenler günü","yeni yıl","mübarek","özdemir bayraktar","babam","babamız","istikbal göklerdedir"]),
 ]
 # Anahtar kelimeyle yanlış konuya düşen paylaşımlar için elle konu (id -> slug)
-SABIT={"2130749372929544268":"saha"}
+SABIT={"2130749372929544268":"saha","2133936115631444086":"siha"}
 def konu(x):
     if x.get("id") in SABIT: return SABIT[x["id"]]
     t=re.sub(r'<[^>]+>',' ',html.unescape(x.get('html',''))).lower()
