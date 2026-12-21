@@ -11,7 +11,7 @@ export default function Page() {
           <a className="belgesel" href="https://www.youtube.com/watch?v=pwqI5OOc5EA" target="_blank" rel="noopener">
             <span className="th">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="https://i.ytimg.com/vi/pwqI5OOc5EA/hqdefault.jpg" alt="" loading="lazy" /><i>▶</i><em>1:30:12</em>
+              <img src="https://i.ytimg.com/vi/pwqI5OOc5EA/hqdefault.jpg" alt="" loading="lazy" /><i className="oynat" aria-hidden="true" /><em>1:30:12</em>
             </span>
             <span className="etiket">Belgesel · YouTube</span>
             <b>Bu Dünyadan Bir Akıncı Geçti</b>

@@ -69,8 +69,8 @@ export default function Galeri({ liste }: { liste: GOge[] }) {
             <span className="kare">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={g.kucuk} alt={g.aciklama || "Özdemir Bayraktar"} loading="lazy" />
-              {g.video && <i aria-hidden="true">▶</i>}
-              {(Y[g.f]?.length || 0) > 0 && <b className="galeri-say">💬 {Y[g.f].length}</b>}
+              {g.video && <i className="oynat" aria-hidden="true" />}
+              {(Y[g.f]?.length || 0) > 0 && <b className="galeri-say">{Y[g.f].length} yorum</b>}
             </span>
             {g.aciklama && <span className="galeri-yazi">{g.aciklama}</span>}
           </a>

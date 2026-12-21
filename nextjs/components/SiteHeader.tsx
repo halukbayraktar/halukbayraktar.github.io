@@ -11,7 +11,7 @@ export default function SiteHeader() {
     <header className="site-header">
       <div className="wrap bar">
         <a className="marka" href="/" aria-label="Haluk'un Kamarası, ana sayfa">
-          <span className="marka-isaret" aria-hidden="true">HB</span>
+          
           <span className="marka-ad">Haluk&apos;un Kamarası</span>
         </a>
         <nav className="site-nav" aria-label="Ana menü">

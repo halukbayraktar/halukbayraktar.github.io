@@ -10,7 +10,7 @@ export default function YtOynat({ id, baslik }: { id: string; baslik: string }) 
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={`https://i.ytimg.com/vi/${id}/maxresdefault.jpg`} alt={baslik} loading="lazy"
         onError={(e) => { const i = e.currentTarget; if (i.src.includes("maxres")) i.src = i.src.replace("maxresdefault", "hqdefault"); }} />
-      <i aria-hidden="true">▶</i>
+      <i className="oynat" aria-hidden="true" />
     </button>
   );
 }

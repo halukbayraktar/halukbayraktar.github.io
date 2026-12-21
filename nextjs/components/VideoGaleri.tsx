@@ -19,14 +19,14 @@ function Kart({ v, ana, kisa, ac }: { v: VKart; ana?: boolean; kisa?: boolean; a
       <span className="th">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={v.img} alt="" loading="lazy" onError={(e) => { const i = e.currentTarget; if (i.src.includes("maxresdefault")) i.src = i.src.replace("maxresdefault", "hqdefault"); }} />
-        <i aria-hidden="true">▶</i>
+        <i className="oynat" aria-hidden="true" />
         {v.sure && <em>{v.sure}</em>}
       </span>
       <span className="vbilgi">
         <span className="etiket">{v.tur} · {v.tarih}</span>
         <b>{v.baslik}</b>
         {ozet && <small>{ozet}</small>}
-        {v.iz && <span className="iz">▶ {v.iz}</span>}
+        {v.iz && <span className="iz">{v.iz}</span>}
       </span>
     </a>
   );
