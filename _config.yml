@@ -10,6 +10,7 @@ plugins:
 
 exclude:
   - tools
+  - nextjs
   - README.md
   - Gemfile
   - Gemfile.lock
