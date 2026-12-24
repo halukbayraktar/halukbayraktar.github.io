@@ -1,0 +1,146 @@
+# /spor-ve-doga/ sayfası. Yeni yıl en üste eklenir.
+# toplam: Garmin kayıtlarından yıllık toplamlar (km, saat, sayı). Nabız, kilo, uyku gibi sağlık verileri buraya konmaz.
+#   Mesafesi hatalı kaydedilmiş 3 salon bisikletinin (2024) km'si ve saati açık unutulmuş görünen 3 kaydın (2026) süresi toplama katılmadı.
+# etkinlikler: yarışlar. paylasim: _data/tweets.json içindeki gönderi kimliği. konum: fotoğrafın kırpma noktası.
+- yil: 2026
+  baslik: Kuvvet yılı
+  ozet: "Yarış takvimim 2026'da daha sakindi. Ağırlığı salonda kuvvet, kürek ve kardiyoya verdim, koşuyu düzenli sürdürdüm. Yazın Körfez'de, TEKNOFEST Mavi Vatan Yüzme Yarışı'nda kulaç attım."
+  not: "10 Aralık 2026 itibarıyla"
+  toplam: { aktivite: 234, gun: 203, saat: 157, kosu: 663.8, kosu_sayi: 102, yuzme: 23.1, yuzme_sayi: 17, bisiklet: 188.7, bisiklet_sayi: 10, kuvvet_sayi: 103 }
+  etkinlikler:
+    - tarih: "2026-08-22"
+      ad: TEKNOFEST Mavi Vatan Yüzme Yarışı
+      yer: Değirmendere – Gölcük, Kocaeli
+      tur: Açık su yüzme
+      metin: "Körfez'in akıntısına karşı, Gölcük Tersane Komutanlığı'na doğru yüzdük."
+      sonuc: [["1.642 m", "44:34"]]
+      foto: /paylasimlar/img/2091110618514280450-HQUdpgbW8AAYwT5.jpg
+      paylasim: "2091110618514280450"
+- yil: 2025
+  baslik: Patika ve dağ
+  ozet: "Kayıtlarımda en çok koştuğum yıl. Yoldan patikaya çıktım: Babadağ'ın zirvesinden Ölüdeniz'e, Beykoz ormanlarından Sümela'nın eteklerine. Yazı yine Boğaz'da, yüzme yarışı ve triatlonla kapattım."
+  toplam: { aktivite: 250, gun: 233, saat: 200, kosu: 1170.3, kosu_sayi: 143, yuzme: 44.9, yuzme_sayi: 27, bisiklet: 459.0, bisiklet_sayi: 25, kuvvet_sayi: 53 }
+  etkinlikler:
+    - tarih: "2025-08-31"
+      ad: Asya ve Avrupa Triatlon Şampiyonası
+      yer: İstanbul
+      tur: Triatlon
+      metin: "Boğaz'ın lodosuna karşı yüzdük, bisikletle iki kıtayı aştık, Beykoz sahilinde koşarak bitirdik. Toplam süre 3:41:50."
+      sonuc: [["Yüzme 2.378 m", "53:49"], ["Bisiklet 40 km", "1:35:32"], ["Koşu 10 km", "1:02:46"]]
+      foto: /paylasimlar/img/1962080855146234075-Gzq2CoMXYAADrsm.jpg
+      paylasim: "1962080855146234075"
+    - tarih: "2025-08-24"
+      ad: 37. Boğaziçi Kıtalararası Yüzme Yarışı
+      yer: İstanbul Boğazı
+      tur: Açık su yüzme
+      metin: "78 ülkeden yüzücülerle Asya'dan Avrupa'ya. Akıntı bir önceki yıla göre çok azdı, parkur uzun sürdü."
+      sonuc: [["6,5 km", "1 sa 35 dk"]]
+      foto: /paylasimlar/img/1959556415623675924-GzG-LAFXsAAmr8X.jpg
+      paylasim: "1959556415623675924"
+    - tarih: "2025-05-31"
+      ad: Ultra Sümela, Altındere parkuru
+      yer: Maçka, Trabzon
+      tur: Patika koşusu
+      metin: "Altındere Vadisi boyunca, Sümela'nın gölgesinde çok zorlu ve ilham verici bir parkur."
+      sonuc: [["22 km", ""]]
+      foto: /paylasimlar/img/1928762072029868311-GsRWaYmWEAAn9Pa.jpg
+      paylasim: "1928762072029868311"
+    - tarih: "2025-05-11"
+      ad: Beykoz Trail Run 18K
+      yer: Beykoz, İstanbul
+      tur: Patika koşusu
+      metin: "Baykar'dan ekip arkadaşlarımla birlikte, ormanın içinde."
+      sonuc: [["17,14 km", "2:12:18"]]
+      foto: /paylasimlar/img/1921511044440002786-GqqT7lbWwAEz01N.jpg
+      konum: "50% 78%"
+      paylasim: "1921511044440002786"
+    - tarih: "2025-04-26"
+      ad: Babadağ Ultra Trail 26K
+      yer: Fethiye, Muğla
+      tur: Patika koşusu
+      metin: "1.950 metredeki zirveden Ölüdeniz'e iniş. Bu yarışı bitiren herkes şampiyon."
+      sonuc: [["26,6 km", "3:26:14"]]
+      foto: /paylasimlar/img/1916088943134507068-kapak.jpg
+      paylasim: "1916088943134507068"
+    - tarih: "2025-02-16"
+      ad: Winter Run İstanbul
+      yer: Kadıköy, İstanbul
+      tur: Koşu
+      metin: "Başarı emek ve sabır ister."
+      sonuc: [["10 km", "50:02"]]
+      foto: /paylasimlar/img/1891032489193275652-Gj5MBcBWEAALhER.jpg
+      konum: "50% 48%"
+      paylasim: "1891032489193275652"
+- yil: 2024
+  baslik: İki kıta, ilk maraton
+  ozet: "İlk maratonumu 2024'te koştum. Nisanda yarı maratonla başladım, yazı denizde geçirdim; İstanbul Boğazı'nı, 30 Ağustos'ta da Çanakkale Boğazı'nı yüzerek geçtim. Kasımda 42 kilometreyi tamamladım."
+  not: "25 Ocak 2024'ten itibaren"
+  toplam: { aktivite: 278, gun: 218, saat: 203, kosu: 980.4, kosu_sayi: 120, yuzme: 155.3, yuzme_sayi: 105, bisiklet: 786.5, bisiklet_sayi: 37, kuvvet_sayi: 16 }
+  etkinlikler:
+    - tarih: "2024-11-03"
+      ad: 46. İstanbul Maratonu
+      yer: İstanbul
+      tur: Maraton
+      metin: "İlk 42K maratonum. Asya'dan Avrupa'ya, her adımda iki kıtayı birbirine bağlayan bir yolculuk."
+      sonuc: [["42 km", "4:22:08"]]
+      foto: /paylasimlar/img/1853029705428922636-GbdIpF2bUAACqxq.jpg
+      konum: "50% 50%"
+      paylasim: "1853029705428922636"
+    - tarih: "2024-09-07"
+      ad: Belgrad Ultra Trail 15K
+      yer: Belgrad Ormanı, İstanbul
+      tur: Patika koşusu
+      metin: "Ormanın içinde adımlarımın sesini dinleyerek bitirdim."
+      sonuc: [["15 km", "1:46:20"]]
+      foto: /paylasimlar/img/1832335424305414209-GW3DWlpXIAAtBZD.jpg
+      konum: "50% 78%"
+      paylasim: "1832335424305414209"
+    - tarih: "2024-09-01"
+      ad: Challenge İstanbul
+      yer: İstanbul Boğazı
+      tur: Triatlon
+      metin: "Kanlıca'dan Küçüksu'ya yüzdük, Fatih Sultan Mehmet Köprüsü'nde pedal çevirdik, Çubuklu ile Küçüksu arasında koştuk."
+      sonuc: [["Yüzme 2,3 km", "42:33"], ["Bisiklet 40 km", "1:25:49"], ["Koşu 10 km", "52:59"]]
+      foto: /paylasimlar/img/1830155774888128985-GWYE-TWXIAE1g_Z.jpg
+      paylasim: "1830155774888128985"
+    - tarih: "2024-08-30"
+      ad: Çanakkale Boğazı geçişi
+      yer: Çanakkale
+      tur: Açık su yüzme
+      metin: "Zafer Bayramı'nda, gözümü Türk bayrağından ayırmadan. Hayatımın en gurur verici anlarından biriydi."
+      sonuc: [["4,7 km", "1:17:21"]]
+      foto: /paylasimlar/img/1829424948600857034-GWNsMzYWwAEi05t.jpg
+      paylasim: "1829424948600857034"
+    - tarih: "2024-08-25"
+      ad: Boğaziçi Kıtalararası Yüzme Yarışı
+      yer: İstanbul Boğazı
+      tur: Açık su yüzme
+      metin: "Yüzlerce yüzücüyle birlikte Asya'dan Avrupa'ya kulaç attık."
+      sonuc: [["6,5 km", "1 sa 1 dk"]]
+      foto: /paylasimlar/img/1827642848541360538-GV0XdqgWwAElLVz.jpg
+      paylasim: "1827642848541360538"
+    - tarih: "2024-07-13"
+      ad: 6. Büyükçekmece Körfezi Yüzme Maratonu
+      yer: Büyükçekmece, İstanbul
+      tur: Açık su yüzme
+      metin: "45–49 yaş kategorisinde üçüncülük."
+      sonuc: [["2.500 m", "58:57"]]
+      foto: /paylasimlar/img/1812073354087616772-kapak.jpg
+      paylasim: "1812073354087616772"
+    - tarih: "2024-05-26"
+      ad: MarmaRUN 10K
+      yer: Beykoz, İstanbul
+      tur: Koşu
+      sonuc: [["10 km", "52:46"]]
+      foto: /paylasimlar/img/1794613870511939732-GOe_zLBXAAAyJoQ.jpg
+      konum: "50% 70%"
+      paylasim: "1794613870511939732"
+    - tarih: "2024-04-28"
+      ad: 19. İstanbul Yarı Maratonu
+      yer: İstanbul
+      tur: Yarı maraton
+      metin: "Maraton, tamamlayan her yarışmacının kazandığı bir spor."
+      sonuc: [["21 km", "1:58:22"]]
+      foto: /paylasimlar/img/1784507177337573880-GMPX0FKXgAAp7Ct.jpg
+      konum: "50% 55%"
+      paylasim: "1784507177337573880"
