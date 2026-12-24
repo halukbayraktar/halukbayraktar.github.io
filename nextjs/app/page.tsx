@@ -6,9 +6,9 @@ import { kilometreTaslari, tarihYazi, videolar, yazilar } from "@/lib/data";
 
 
 const SUTUNLAR = [
-  { ikon: "ucak" as const, ad: "Teknoloji", alt: "Projeler, vizyon ve gelecek", href: "/paylasimlar/konu/siha/" },
-  { ikon: "kitap" as const, ad: "Fikirler", alt: "Yazılar, notlar ve değerlendirmeler", href: "/makaleler/" },
-  { ikon: "dag" as const, ad: "Hayat", alt: "Spor, doğa ve kişisel notlar", href: "/paylasimlar/konu/spor/" },
+  { ikon: "kalem" as const, ad: "Hikâyem", alt: "Bir atölyeden gökyüzüne yolculuğum", href: "/hikayem/" },
+  { ikon: "mesaj" as const, ad: "Paylaşımlar", alt: "Teknolojiye, gençlere ve hayata dair notlar", href: "/paylasimlar/" },
+  { ikon: "mikrofon" as const, ad: "Konuşmalar", alt: "Konuşmalar, röportajlar ve belgeseller", href: "/gorsel-yayinlar/" },
   { ikon: "insanlar" as const, ad: "Hafıza", alt: "Özdemir Bayraktar köşesi", href: "/ozdemir-bayraktar/" },
 ];
 
@@ -27,13 +27,12 @@ export default function Home() {
           <h1>Bir atölyeden gökyüzüne.</h1>
           <span className="altin-cizgi" />
           <p className="kh-slogan">Teknoloji, havacılık, hayal, emek ve tutku.</p>
-          <a className="cizgi-btn hakkinda-link" href="/hikayem/">Hikâyemi okuyun <Ikon ad="ok" /></a>
         </div>
       </section>
 
       <nav className="sutunlar" aria-label="Bölümler">
         {SUTUNLAR.map((s) => (
-          <a key={s.ad} href={s.href}>
+          <a key={s.ad} href={s.href} className={s.href === "/hikayem/" ? "hakkinda-link" : undefined}>
             <span className="s-ikon"><Ikon ad={s.ikon} /></span>
             <b>{s.ad}</b>
             <small>{s.alt}</small>
