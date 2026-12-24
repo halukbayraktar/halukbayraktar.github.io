@@ -16,6 +16,10 @@ export default function Hikaye({ dosya, en = false }: { dosya: string; en?: bool
             {bolumler.map(([id, ad]) => <a key={id} href={`#${id}`}>{ad}</a>)}
           </nav>
           <a className="btn" href={en ? "/en/profile/" : "/ozgecmis/"} target="_blank" rel="noopener">{en ? "Résumé / PDF" : "Özgeçmiş / PDF"}</a>
+          <div className="hikaye-dizin-ek">
+            <a href="/madalyalar/">{en ? "Medals and honours" : "Madalya ve nişanlar"}</a>
+            <a href={en ? "/spor-ve-doga/?lang=en" : "/spor-ve-doga/"}>{en ? "Sport and outdoors" : "Spor ve doğa"}</a>
+          </div>
         </aside>
         <article className="govde" dangerouslySetInnerHTML={{ __html: html }} />
       </div>

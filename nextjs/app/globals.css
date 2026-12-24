@@ -882,6 +882,8 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.005em; }
 .hikaye-dizin nav { border-left: 1px solid var(--line); padding-left: 18px; margin-bottom: 28px; }
 .hikaye-dizin nav a { display: block; padding: 5px 0; font-size: 14px; line-height: 1.4; color: var(--mute); text-decoration: none; }
 .hikaye-dizin nav a:hover { color: var(--acc); }
+.hikaye-dizin-ek { margin-top: 18px; }
+.hikaye-dizin-ek a { display: block; width: fit-content; padding: 5px 0; font-size: 14px; }
 .hikaye .govde h2, .hikaye .govde h3 { font-variant-numeric: lining-nums; }
 .hikaye .govde h2 { font-size: 40px; line-height: 1.12; margin: 72px 0 18px; scroll-margin-top: 24px; }
 .hikaye .govde h2:first-child { margin-top: 0; }
@@ -899,7 +901,7 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.005em; }
 @media (max-width: 1080px) {
   .hikaye { grid-template-columns: minmax(0, 720px); gap: 32px; }
   .hikaye-dizin { position: static; padding: 0; }
-  .hikaye-dizin nav { display: none; }
+  .hikaye-dizin nav, .hikaye-dizin-ek { display: none; }
 }
 @media (max-width: 720px) {
   .hikaye .govde h2 { font-size: 32px; margin-top: 52px; }
