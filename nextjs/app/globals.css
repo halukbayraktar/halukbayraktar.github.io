@@ -816,3 +816,18 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.005em; }
 }
 /* Hikâyem özgeçmişi: dikey fotoğraf kırpılmadan */
 .profil-bas img.dikey { height: auto; aspect-ratio: auto; object-fit: contain; }
+
+/* Ana sayfa: son paylaşım (tek gönderi) */
+.son-paylasim { display: grid; grid-template-columns: 220px minmax(0, 1fr) 300px; gap: 48px; align-items: start; }
+.sp-bas .sk-ust { margin-bottom: 14px; }
+.sp-bas .ust-satir { flex-wrap: wrap; margin-bottom: 22px; }
+.sp-bas .ust-satir em { font-style: normal; color: var(--acc); }
+.sp-govde { display: block; text-decoration: none; color: inherit; }
+.sp-govde b { display: block; font: 600 32px/1.12 var(--serif); color: var(--ink); margin-bottom: 12px; }
+.sp-govde:hover b { color: var(--acc); }
+.sp-metin { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; font: 400 18px/1.7 var(--sans); color: var(--body); }
+.sp-govde .devam { margin-top: 16px; }
+.sp-foto { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--paper-2); }
+.sp-foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+@media (max-width: 1000px) { .son-paylasim { grid-template-columns: minmax(0, 1fr) 260px; gap: 28px; } .sp-bas { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px; } .sp-bas .ust-satir { margin: 0; } }
+@media (max-width: 600px) { .son-paylasim { grid-template-columns: 1fr; } .sp-foto { order: -1; } .sp-govde b { font-size: 26px; } }
