@@ -1,0 +1,41 @@
+name: Siteyi derle ve yayın dalına koy (Next.js)
+# master'a her gönderimde nextjs/ derlenir; çıktı (nextjs/out) "yayin" dalına tek commit olarak yazılır.
+# GitHub Pages ve halukbayraktar.com sunucusu bu daldan yayın yapar. Derleme hata verirse
+# yayin dalı değişmez, site bir önceki hâliyle kalır.
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+concurrency:
+  group: site-derle
+  cancel-in-progress: true
+permissions:
+  contents: write
+jobs:
+  derle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: nextjs/package-lock.json
+      - name: Bağımlılıklar
+        working-directory: nextjs
+        run: npm ci
+      - name: Derle
+        working-directory: nextjs
+        run: npm run build
+      - name: yayin dalına gönder
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd nextjs/out
+          touch .nojekyll
+          git init -q -b yayin
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Yayın: ${GITHUB_SHA::7}"
+          git push -f -q "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" yayin
