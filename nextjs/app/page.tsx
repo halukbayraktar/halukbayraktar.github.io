@@ -89,12 +89,12 @@ export default function Home() {
         <div className="blok-bas"><h2>Bir yolculuğun kilometre taşları</h2></div>
         <ol className="yolculuk">
           {K.map((d) => (
-            <li key={d.yil + d.baslik}>
+            <li key={String(d.yil) + d.baslik}>
               <span className="nokta" />
               <b>{d.yil}</b>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              {d.gorsel ? <img src={d.gorsel} alt="" loading="lazy" /> : <span className="bos-foto">{d.yil}</span>}
-              <small>{d.baslik}</small>
+              {d.etiket && <em>{d.etiket}</em>}
+              <strong>{d.baslik}</strong>
+              {d.metin && <small>{d.metin}</small>}
             </li>
           ))}
         </ol>
