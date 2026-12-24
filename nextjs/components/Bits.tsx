@@ -13,9 +13,9 @@ export function Baslik({ ust, baslik, href, linkYazi, h1 = false }: { ust?: stri
   );
 }
 
-export function SayfaBas({ ust, baslik, giris, geri, gorsel }: { ust?: string; baslik: string; giris?: React.ReactNode; geri?: [string, string]; gorsel?: string }) {
+export function SayfaBas({ ust, baslik, giris, geri, gorsel, dikey }: { ust?: string; baslik: string; giris?: React.ReactNode; geri?: [string, string]; gorsel?: string; dikey?: boolean }) {
   return (
-    <header className={`sayfa-kapak sayfa-bas${gorsel ? " fotolu" : ""}`}>
+    <header className={`sayfa-kapak sayfa-bas${gorsel ? " fotolu" : ""}${dikey ? " dikey" : ""}`}>
       <div className="sk-metin">
         {geri && <a className="geri" href={geri[0]}>← {geri[1]}</a>}
         {ust && <p className="sk-ust">{ust}</p>}

@@ -9,7 +9,7 @@ export default function Page() {
   const html = liquid(body).replace(/<h1[^>]*>[\s\S]*?<\/h1>/, "");
   return (
     <>
-      <SayfaBas ust="Özgeçmiş" baslik="Hikâyem" giris="Eğitim, görevler, projeler ve ödüller." gorsel="/images/kapak/hikayem.jpg" />
+      <SayfaBas ust="Özgeçmiş" baslik="Hikâyem" giris="Eğitim, görevler, projeler ve ödüller." gorsel="/images/halukprofil.jpg" dikey />
       <div className="wrap dar" dangerouslySetInnerHTML={{ __html: html }} />
     </>
   );
