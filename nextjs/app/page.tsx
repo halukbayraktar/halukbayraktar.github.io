@@ -1,5 +1,6 @@
 import { Ikon } from "@/components/Ikon";
 import VideoOne from "@/components/VideoOne";
+import SonPaylasim from "@/components/SonPaylasim";
 import { vKartlar } from "@/components/Bits";
 import { kilometreTaslari, tarihYazi, videolar, yazilar } from "@/lib/data";
 
@@ -39,6 +40,8 @@ export default function Home() {
           </a>
         ))}
       </nav>
+
+      <SonPaylasim />
 
       <section className="wrap blok">
         <div className="blok-bas">
