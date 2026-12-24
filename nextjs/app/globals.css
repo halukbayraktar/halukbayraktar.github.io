@@ -814,3 +814,5 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.005em; }
   .blok-bas h2, .bolum-bas h2, .bolum-bas h1, .ok-metin h2, .yazi-bas h1, .b-baslik { font-size: 34px; }
   .not-kart b, .f-metin h2, .vo-metin h3, .by h2, .kart-satir h3 { font-size: 26px; }
 }
+/* Hikâyem özgeçmişi: dikey fotoğraf kırpılmadan */
+.profil-bas img.dikey { height: auto; aspect-ratio: auto; object-fit: contain; }

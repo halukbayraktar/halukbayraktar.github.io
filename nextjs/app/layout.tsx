@@ -27,7 +27,8 @@ const SCRIPT = `(function(){
   if(q==='tr'&&cerez()==='en'){yaz('');location.replace(location.pathname+location.hash);return;}
   var en=cerez()==='en';
   function cevir(ev){if(ev)ev.preventDefault();yaz(en?'':'en');location.reload();}
-  document.querySelectorAll('.dil-tr,.dil-en').forEach(function(a){var buEn=a.classList.contains('dil-en');a.classList.toggle('on',buEn===en);a.onclick=function(ev){ev.preventDefault();if(buEn!==en)cevir();};});
+  document.querySelectorAll('.dil-tr,.dil-en').forEach(function(a){var buEn=a.classList.contains('dil-en');a.classList.toggle('on',buEn===en);a.onclick=function(ev){ev.preventDefault();var p=location.pathname;if(buEn&&p.indexOf('/ozgecmis')===0){location.href='/en/profile/';return;}if(!buEn&&p.indexOf('/en/profile')===0){if(en)yaz('');location.href='/ozgecmis/';return;}if(buEn!==en)cevir();};});
+  if(location.pathname.indexOf('/en/profile')===0){document.querySelectorAll('.dil-tr,.dil-en').forEach(function(a){a.classList.toggle('on',a.classList.contains('dil-en'));});}
   if(en){document.querySelectorAll('.hakkinda-link').forEach(function(a){a.href='/en/profile/';});document.documentElement.classList.add('ceviri');}
   if(en){
     // Google Çeviri metinleri değiştirdiğinde etkileşimli bölümlerin bozulmaması için
