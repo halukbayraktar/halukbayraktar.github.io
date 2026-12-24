@@ -26,11 +26,11 @@ function Ani({ a, foto }: { a: SeckiAni; foto?: string }) {
   );
 }
 
-/** Onu tanıyanların gözünden: ilk hatıra fotoğraflı ve büyük, kalanlar iki sütun; altıdan sonrası düğmeyle açılır. */
-export default function AniSecki({ liste, foto }: { liste: SeckiAni[]; foto: string }) {
-  const [hepsi, setHepsi] = useState(false);
+/** Onu tanıyanların gözünden: ilk hatıra fotoğraflı ve büyük, kalanlar iki sütun; altıdan sonrası düğmeyle açılır. tam: hepsi baştan açık (kendi sayfası). */
+export default function AniSecki({ liste, foto, tam = false }: { liste: SeckiAni[]; foto: string; tam?: boolean }) {
+  const [hepsi, setHepsi] = useState(tam);
   const [konu, setKonu] = useState("");
-  const acik = konu ? liste.filter((a) => a.konu === konu) : liste.slice(1);
+  const acik = liste.slice(1).filter((a) => !konu || a.konu === konu); // ilk hatıra her zaman üstte
   return (
     <div className="secki">
       <Ani a={liste[0]} foto={foto} />

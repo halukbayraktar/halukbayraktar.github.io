@@ -68,7 +68,7 @@ export default function Page() {
 
       <section className="bolum" id="gozunden">
         <div className="wrap">
-          <Baslik baslik="Onu tanıyanların gözünden" />
+          <Baslik baslik="Onu tanıyanların gözünden" href="/ozdemir-bayraktar/onu-taniyanlar/" linkYazi="Ayrı sayfada aç" />
           <p className="bolum-giris">Taziye defterine ve belgeselin altına yazılan hatıralardan.</p>
           <AniSecki liste={aniSecki()} foto="/ozdemir-bayraktar/galeri/037-img_8608.jpg" />
         </div>
