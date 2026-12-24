@@ -1,10 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Inter } from "next/font/google";
+import { EB_Garamond, Inter } from "next/font/google";
 import "./globals.css";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 
-const serif = Fraunces({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "600"], style: ["normal", "italic"], variable: "--font-serif", display: "swap" });
+const serif = EB_Garamond({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "600"], style: ["normal", "italic"], variable: "--font-serif", display: "swap" });
 const sans = Inter({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "600"], variable: "--font-sans", display: "swap" });
 
 export const metadata: Metadata = {
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: { siteName: "Haluk'un Kamarası", images: ["/images/halukprofil.jpg"], locale: "tr_TR", type: "website" },
   twitter: { card: "summary", site: "@haluk" },
 };
-export const viewport: Viewport = { themeColor: "#0c1a2c", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#f7f1e8", width: "device-width", initialScale: 1 };
 
 // Dil düğmesi (Google Çeviri çerezi), mobil menü ve başlık gölgesi. Önceki sitedeki davranışın aynısı.
 const SCRIPT = `(function(){
@@ -27,7 +27,7 @@ const SCRIPT = `(function(){
   if(q==='tr'&&cerez()==='en'){yaz('');location.replace(location.pathname+location.hash);return;}
   var en=cerez()==='en';
   function cevir(ev){if(ev)ev.preventDefault();yaz(en?'':'en');location.reload();}
-  document.querySelectorAll('.dil-link').forEach(function(a){a.textContent=en?'Türkçe':'English';a.href=en?'?lang=tr':'?lang=en';a.onclick=cevir;});
+  document.querySelectorAll('.dil-tr,.dil-en').forEach(function(a){var buEn=a.classList.contains('dil-en');a.classList.toggle('on',buEn===en);a.onclick=function(ev){ev.preventDefault();if(buEn!==en)cevir();};});
   if(en){document.querySelectorAll('.hakkinda-link').forEach(function(a){a.href='/en/profile/';});document.documentElement.classList.add('ceviri');}
   if(en){
     // Google Çeviri metinleri değiştirdiğinde etkileşimli bölümlerin bozulmaması için

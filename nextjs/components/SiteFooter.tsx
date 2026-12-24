@@ -2,10 +2,10 @@ export default function SiteFooter() {
   const yil = new Date().getFullYear();
   return (
     <footer className="site-footer">
-      <div className="wrap">
+      <div className="wrap genis">
         <div className="alt-ust">
           <div className="alt-marka">
-            <a className="marka" href="/"><span className="marka-ad">Haluk&apos;un Kamarası</span></a>
+            <a className="marka" href="/"><span className="marka-ad">Haluk Bayraktar</span><span className="marka-alt">Haluk&apos;un Kamarası</span></a>
             <p>Teknoloji, havacılık, hayal, emek ve tutku.</p>
             <nav className="sosyal" aria-label="Sosyal medya">
               <a href="https://x.com/haluk" title="X (Twitter) · @haluk" aria-label="X" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.9-6.4L6.3 22H3.2l7.3-8.3L1 2h6.4l4.4 5.8L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z" /></svg></a>
@@ -15,22 +15,22 @@ export default function SiteFooter() {
           </div>
           <nav className="alt-sutun" aria-label="Bölümler">
             <h2>Bölümler</h2>
-            <a href="/ozgecmis/">Özgeçmiş</a>
-            <a href="/makaleler/">Makaleler</a>
+            <a href="/ozgecmis/">Hikâyem</a>
+            <a href="/makaleler/">Fikirler ve notlar</a>
             <a href="/paylasimlar/">Paylaşımlar</a>
-            <a href="/gorsel-yayinlar/">Görsel Yayınlar</a>
-            <a href="/madalyalar/">Madalyalar</a>
+            <a href="/gorsel-yayinlar/">Konuşmalar ve belgeseller</a>
+            <a href="/madalyalar/">Madalya ve nişanlar</a>
           </nav>
-          <nav className="alt-sutun" aria-label="Özdemir Bayraktar">
-            <h2>Özdemir Bayraktar</h2>
-            <a href="/ozdemir-bayraktar/hayati/">Hayatı</a>
+          <nav className="alt-sutun" aria-label="Hafıza">
+            <h2>Hafıza</h2>
+            <a href="/ozdemir-bayraktar/">Özdemir Bayraktar</a>
             <a href="/ozdemir-bayraktar/onsoz/">Kitap ve belgesel</a>
             <a href="/ozdemir-bayraktar/eserler/">Adını yaşatan eserler</a>
             <a href="/ozdemir-bayraktar/ani-defteri/">Anı Defteri</a>
           </nav>
           <nav className="alt-sutun" aria-label="İletişim">
             <h2>İletişim</h2>
-            <a href="/iletisim/">Bana Ulaşın</a>
+            <a href="/iletisim/">Bana ulaşın</a>
             <a href="/en/profile/" lang="en" translate="no" className="notranslate">English profile</a>
           </nav>
         </div>

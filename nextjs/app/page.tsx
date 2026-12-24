@@ -1,78 +1,86 @@
-import { Paylasim, GorselDuzelt, vKartlar } from "@/components/Bits";
-import VideoGaleri from "@/components/VideoGaleri";
-import { konular, madalyalar, tweetsYeni, videolar, yazilar } from "@/lib/data";
+import { Ikon } from "@/components/Ikon";
+import VideoOne from "@/components/VideoOne";
+import { vKartlar } from "@/components/Bits";
+import { kilometreTaslari, tarihYazi, videolar, yazilar } from "@/lib/data";
+
+
+const SUTUNLAR = [
+  { ikon: "ucak" as const, ad: "Teknoloji", alt: "Projeler, vizyon ve gelecek", href: "/paylasimlar/konu/siha/" },
+  { ikon: "kitap" as const, ad: "Fikirler", alt: "Yazılar, notlar ve değerlendirmeler", href: "/makaleler/" },
+  { ikon: "dag" as const, ad: "Hayat", alt: "Spor, doğa ve kişisel notlar", href: "/paylasimlar/konu/spor/" },
+  { ikon: "insanlar" as const, ad: "Hafıza", alt: "Özdemir Bayraktar ve yol arkadaşlarımız", href: "/ozdemir-bayraktar/" },
+];
 
 export default function Home() {
-  const M = madalyalar().map((m, i) => ({ ...m, i: i + 1 })).filter((m) => m.foto?.length).slice(0, 7);
+  const Y = yazilar().slice(0, 4);
+  const V = vKartlar(videolar().slice(0, 3), true);
+  const K = kilometreTaslari();
   return (
     <>
-      <div className="wrap">
-      <section className="hero">
-          <div className="hero-metin">
-            <p className="ust">Bir atölyeden gökyüzüne</p>
-            <h1>Teknoloji, <em>havacılık</em>, hayal, emek ve tutku.</h1>
-            <p>Çocukluğum babamın atölyesinde, torna tezgâhlarının ve gece yarısına uzanan çizimlerin arasında geçti. Ondan çok şey öğrendim. Asıl mesele zafer değil, seferde olmaktır. Yaptığın işin hakkını vereceksin; kalite detaylardadır, en basit görünen işi bile özenle yapacaksın, çünkü siperde yapılan bir hata savaşın sonuna kadar seninle gelir. Prensiplerinden asla taviz vermeyecek, maddiyatı değil hakkı ve hakikati önceleyeceksin.</p>
-            <p>2004&apos;ten beri Baykar&apos;da kardeşlerim ve genç mühendis arkadaşlarımla gökyüzüne yeni şeyler göndermeye çalışıyoruz. <strong>En büyük mutluluğum ise TEKNOFEST&apos;te bir uçağa dokunup gözleri parlayan çocukları görmek.</strong></p>
-            <p className="hero-link"><a href="/ozgecmis/">Özgeçmiş</a><a href="/en/profile/" lang="en" translate="no" className="notranslate">English profile</a></p>
-          </div>
-          <figure className="hero-foto">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/halukprofil.jpg" alt="Haluk Bayraktar" width={520} height={650} />
-          </figure>
+      <section className="kapak-hero">
+        <div className="kh-foto" aria-hidden="true">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/images/haluk-kizilelma.jpg" alt="" />
+        </div>
+        <div className="kh-metin">
+          <h1>Bir atölyeden gökyüzüne.</h1>
+          <span className="altin-cizgi" />
+          <p className="kh-slogan">Teknoloji, havacılık, hayal, emek ve tutku.</p>
+          <a className="cizgi-btn" href="/ozgecmis/">Hikâyemi okuyun <Ikon ad="ok" /></a>
+        </div>
       </section>
-      </div>
 
-      <div className="wrap">
-        <section className="sec">
-          <h2><a href="/paylasimlar/">Paylaşımlar</a></h2>
-          <div>
-            <div className="liste">
-              {tweetsYeni().slice(0, 2).map((p) => <Paylasim key={p.id} p={p} kisa />)}
-            </div>
-            <nav className="konu-satir" aria-label="Paylaşım konuları">
-              {konular().filter((k) => k.sayi > 0).map((k) => (
-                <a key={k.slug} href={`/paylasimlar/konu/${k.slug}/`}>{k.ad}</a>
-              ))}
-            </nav>
-            <a className="more" href="/paylasimlar/">Tüm paylaşımlar →</a>
-            <GorselDuzelt />
-          </div>
-        </section>
+      <nav className="sutunlar" aria-label="Bölümler">
+        {SUTUNLAR.map((s) => (
+          <a key={s.ad} href={s.href}>
+            <span className="s-ikon"><Ikon ad={s.ikon} /></span>
+            <b>{s.ad}</b>
+            <small>{s.alt}</small>
+          </a>
+        ))}
+      </nav>
 
-        <section className="sec">
-          <h2><a href="/gorsel-yayinlar/">Görsel Yayınlar</a></h2>
-          <div>
-            <VideoGaleri videolar={vKartlar(videolar().slice(0, 3), false)} anaVar={false} kisa />
-            <a className="more" href="/gorsel-yayinlar/">Tüm görsel yayınlar →</a>
-          </div>
-        </section>
+      <section className="wrap blok">
+        <div className="blok-bas">
+          <h2>Fikirler ve notlar</h2>
+          <a className="tumu" href="/makaleler/">Tüm yazılar <Ikon ad="ok" /></a>
+        </div>
+        <div className="not-grid">
+          {Y.map((p) => (
+            <a className="not-kart" key={p.url} href={p.url} target="_blank" rel="noopener">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <span className="nk-foto"><img src={p.gorsel} alt="" loading="lazy" /></span>
+              <span className="ust-satir"><em>{p.kategori}</em><i>|</i>{tarihYazi(p)}</span>
+              <b>{p.title}</b>
+              {p.summary && <small>{p.summary}</small>}
+              <span className="nk-ok"><Ikon ad="ok" /></span>
+            </a>
+          ))}
+        </div>
+      </section>
 
-        <section className="sec">
-          <h2><a href="/makaleler/">Makaleler</a></h2>
-          <div>
-            <div className="liste">
-              {yazilar().slice(0, 2).map((p) => <Paylasim key={p.url} p={p} />)}
-            </div>
-            <a className="more" href="/makaleler/">Tüm makaleler →</a>
-          </div>
-        </section>
+      <section className="wrap blok">
+        <div className="blok-bas">
+          <h2>Konuşmalar ve belgeseller</h2>
+          <a className="tumu" href="/gorsel-yayinlar/">Tüm videolar <Ikon ad="ok" /></a>
+        </div>
+        <VideoOne ana={V[0]} yan={V.slice(1)} />
+      </section>
 
-        <section className="sec">
-          <h2><a href="/madalyalar/">Madalya ve Nişanlar</a></h2>
-          <div>
-            <div className="madalya-sira">
-              {M.map((m) => (
-                <a key={m.i} href={`/madalyalar/#m${m.i}`} title={`${m.ad} · ${m.ulke}`}>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={`/madalyalar/img/${m.foto![0]}`} alt={m.ad} loading="lazy" />
-                  <span>{m.ulke}</span>
-                </a>
-              ))}
-            </div>
-            <a className="more" href="/madalyalar/">Tüm madalyalar ve açıklamaları →</a>
-          </div>
-        </section>
-      </div>
+      <section className="wrap blok">
+        <div className="blok-bas"><h2>Bir yolculuğun kilometre taşları</h2></div>
+        <ol className="yolculuk">
+          {K.map((d) => (
+            <li key={d.yil + d.baslik}>
+              <span className="nokta" />
+              <b>{d.yil}</b>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              {d.gorsel ? <img src={d.gorsel} alt="" loading="lazy" /> : <span className="bos-foto">{d.yil}</span>}
+              <small>{d.baslik}</small>
+            </li>
+          ))}
+        </ol>
+      </section>
     </>
   );
 }
