@@ -765,3 +765,9 @@ h1, h2, h3 { font-weight: 500; letter-spacing: -.01em; }
 .btn:hover { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 .sk-metin p.kh-slogan.uzun { font: 400 19px/1.55 var(--serif); letter-spacing: 0; text-transform: none; color: var(--body); }
 @media (max-width: 720px) { .cipler, .sekme-liste { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .cipler button, .cipler a, .sekme-liste button { white-space: nowrap; flex: none; } }
+
+/* Dikey fotoğraflı sayfa başlığı (Hikâyem) */
+.sayfa-kapak.dikey { min-height: 440px; }
+.dikey .sk-foto { width: auto; top: 32px; bottom: 32px; right: 48px; }
+.dikey .sk-foto img { width: auto; height: 100%; filter: none; }
+.dikey .sk-foto::before { display: none; }
