@@ -1,18 +1,19 @@
 const NAV: [string, string, string][] = [
-  ["/ozgecmis/", "Hikâyem", "/ozgecmis"],
+  ["/hikayem/", "Hikâyem", "/hikayem"],
   ["/makaleler/", "Fikirler", "/makaleler"],
   ["/gorsel-yayinlar/", "Videolar", "/gorsel-yayinlar"],
   ["/ozdemir-bayraktar/", "Hafıza", "/ozdemir-bayraktar"],
 ];
 const MENU: [string, string][] = [
   ["/", "Ana sayfa"],
-  ["/ozgecmis/", "Hikâyem"],
+  ["/hikayem/", "Hikâyem"],
   ["/spor-ve-doga/", "Spor ve doğa"],
   ["/makaleler/", "Fikirler ve notlar"],
   ["/paylasimlar/", "Paylaşımlar"],
   ["/gorsel-yayinlar/", "Konuşmalar ve belgeseller"],
   ["/ozdemir-bayraktar/", "Hafıza · Özdemir Bayraktar"],
   ["/madalyalar/", "Madalya ve nişanlar"],
+  ["/ozgecmis/", "Özgeçmiş"],
   ["/iletisim/", "Bana ulaşın"],
 ];
 
@@ -26,7 +27,7 @@ export default function SiteHeader() {
         </a>
         <nav className="site-nav" aria-label="Ana menü">
           {NAV.map(([href, ad, b]) => (
-            <a key={href} href={href} data-bolum={b} className={b === "/ozgecmis" ? "hakkinda-link" : undefined}>{ad}</a>
+            <a key={href} href={href} data-bolum={b} className={b === "/hikayem" ? "hakkinda-link" : undefined}>{ad}</a>
           ))}
         </nav>
         <div className="bar-sag">
@@ -36,8 +37,8 @@ export default function SiteHeader() {
       </div>
       <div className="menu-panel">
         <nav aria-label="Tüm bölümler">
-          {MENU.map(([href, ad]) => <a key={href} href={href}>{ad}</a>)}
-          <a href="/en/profile/" lang="en" translate="no" className="notranslate">English profile</a>
+          {MENU.map(([href, ad]) => <a key={href} href={href} className={href === "/hikayem/" ? "hakkinda-link" : href === "/ozgecmis/" ? "ozgecmis-link" : undefined}>{ad}</a>)}
+          <a href="/en/story/" lang="en" translate="no" className="notranslate">My story (English)</a>
         </nav>
       </div>
     </header>

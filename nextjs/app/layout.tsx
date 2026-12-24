@@ -26,10 +26,12 @@ const SCRIPT = `(function(){
   if(q==='en'&&cerez()!=='en'){yaz('en');location.replace(location.pathname+location.hash);return;}
   if(q==='tr'&&cerez()==='en'){yaz('');location.replace(location.pathname+location.hash);return;}
   var en=cerez()==='en';
+  // Elle çevrilmiş sayfalar: [Türkçesi, İngilizcesi]
+  var CIFT=[['/hikayem','/en/story'],['/ozgecmis','/en/profile']];
   function cevir(ev){if(ev)ev.preventDefault();yaz(en?'':'en');location.reload();}
-  document.querySelectorAll('.dil-tr,.dil-en').forEach(function(a){var buEn=a.classList.contains('dil-en');a.classList.toggle('on',buEn===en);a.onclick=function(ev){ev.preventDefault();var p=location.pathname;if(buEn&&p.indexOf('/ozgecmis')===0){location.href='/en/profile/';return;}if(!buEn&&p.indexOf('/en/profile')===0){if(en)yaz('');location.href='/ozgecmis/';return;}if(buEn!==en)cevir();};});
-  if(location.pathname.indexOf('/en/profile')===0){document.querySelectorAll('.dil-tr,.dil-en').forEach(function(a){a.classList.toggle('on',a.classList.contains('dil-en'));});}
-  if(en){document.querySelectorAll('.hakkinda-link').forEach(function(a){a.href='/en/profile/';});document.documentElement.classList.add('ceviri');}
+  document.querySelectorAll('.dil-tr,.dil-en').forEach(function(a){var buEn=a.classList.contains('dil-en');a.classList.toggle('on',buEn===en);a.onclick=function(ev){ev.preventDefault();var p=location.pathname;for(var i=0;i<CIFT.length;i++){if(buEn&&p.indexOf(CIFT[i][0])===0){location.href=CIFT[i][1]+'/';return;}if(!buEn&&p.indexOf(CIFT[i][1])===0){if(en)yaz('');location.href=CIFT[i][0]+'/';return;}}if(buEn!==en)cevir();};});
+  if(location.pathname.indexOf('/en/')===0){document.querySelectorAll('.dil-tr,.dil-en').forEach(function(a){a.classList.toggle('on',a.classList.contains('dil-en'));});}
+  if(en){document.querySelectorAll('.hakkinda-link').forEach(function(a){a.href='/en/story/';});document.querySelectorAll('.ozgecmis-link').forEach(function(a){a.href='/en/profile/';});document.documentElement.classList.add('ceviri');}
   if(en){
     // Google Çeviri metinleri değiştirdiğinde etkileşimli bölümlerin bozulmaması için
     var rc=Node.prototype.removeChild,ib=Node.prototype.insertBefore;
@@ -41,7 +43,7 @@ const SCRIPT = `(function(){
   var h=document.querySelector('.site-header'),m=document.querySelector('.menu-btn');
   if(m)m.addEventListener('click',function(){var o=h.classList.toggle('acik');m.setAttribute('aria-expanded',o);document.body.classList.toggle('menu-acik',o);});
   function g(){h&&h.classList.toggle('golge',scrollY>8);}addEventListener('scroll',g,{passive:true});g();
-  var yol=location.pathname;document.querySelectorAll('.site-nav a[data-bolum]').forEach(function(a){if(yol.indexOf(a.dataset.bolum)===0)a.classList.add('on');});
+  var yol=location.pathname;document.querySelectorAll('.site-nav a[data-bolum]').forEach(function(a){if(yol.indexOf(a.dataset.bolum)===0||(yol.indexOf('/en/story')===0&&a.dataset.bolum==='/hikayem'))a.classList.add('on');});
 })();`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

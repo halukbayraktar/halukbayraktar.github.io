@@ -27,7 +27,7 @@ export default function Home() {
           <h1>Bir atölyeden gökyüzüne.</h1>
           <span className="altin-cizgi" />
           <p className="kh-slogan">Teknoloji, havacılık, hayal, emek ve tutku.</p>
-          <a className="cizgi-btn" href="/ozgecmis/">Hikâyemi okuyun <Ikon ad="ok" /></a>
+          <a className="cizgi-btn hakkinda-link" href="/hikayem/">Hikâyemi okuyun <Ikon ad="ok" /></a>
         </div>
       </section>
 
