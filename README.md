@@ -16,7 +16,7 @@ Haluk Bayraktar'ın kişisel sitesi. Jekyll + GitHub Pages.
 ## Aylık yeni tweet'ler
 
 Her ay Chrome'da x.com/haluk açılır, yeni paylaşımlar toplanıp
-`python3 tools/yeni_tweetler_ekle.py yeni.json` ile eklenir. Yeni görseller X'in sunucusundan gösterilir.
+`python3 tools/yeni_tweetler_ekle.py yeni.json` ile eklenir. Yeni görseller derleme sırasında depoya indirilir. Paylaşımlar blog düzeninde gösterilir; elle başlık için `_data/paylasim_basliklari.yml`.
 
 ## İletişim formu
 

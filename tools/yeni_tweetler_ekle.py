@@ -4,8 +4,9 @@
 Kullanım: python3 tools/yeni_tweetler_ekle.py yeni.json
 yeni.json: [{"id": "...", "date": "2026-11-30T10:00:00.000Z", "text": "...",
              "media": ["G1abc..."], "fmt": ["jpg"], "video": false}, ...]
-Görseller ve videolar sitenin kendi sunucusunda tutulur (halukbayraktar.com/video/tw/).
-Sunucu her dakika repoyu çekince tools/sunucu_tweet_medya.py eksik medyayı X'ten indirir.
+Görselleri derleme sırasında tools/tweet_gorsel_indir.py X'ten depoya (paylasimlar/img/) indirir.
+Videolar sunucuda tutulur (halukbayraktar.com/video/tw/, tools/sunucu_tweet_medya.py).
+Başlık önermek için _data/paylasim_basliklari.yml dosyasına "id": "başlık" eklenir.
 Sitede X'e bağlantı verilmez; paylaşımlar sitenin kendi gönderisi gibi görünür.
 LinkedIn / NSosyal paylaşımları için ayrıca "kaynak": "linkedin" | "nsosyal" ve
 "url" (gönderinin adresi) verilir; bunlarda medya eklenmez, sadece metin ve bağlantı.
@@ -15,7 +16,7 @@ Zaten olan id'ler atlanır. Yeni bir yıl gelirse yıl sayfası oluşturulur.
 import json, os, sys, html, re, datetime
 
 KULLANICI = "haluk"
-MEDYA = "https://halukbayraktar.com/video/tw/"
+MEDYA = "/paylasimlar/img/"
 kok = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 yol = os.path.join(kok, "_data", "tweets.json")
 mevcut = json.load(open(yol, encoding="utf-8"))
