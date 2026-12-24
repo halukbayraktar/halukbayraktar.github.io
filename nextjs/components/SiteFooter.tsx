@@ -21,8 +21,6 @@ export default function SiteFooter() {
             <a href="/ozgecmis/" className="ozgecmis-link">Özgeçmiş</a>
             <a href="/madalyalar/">Madalya ve nişanlar</a>
             <a href="/spor-ve-doga/">Spor ve doğa</a>
-            <a href="/en/story/" lang="en" translate="no" className="notranslate">My story (English)</a>
-            <a href="/en/profile/" lang="en" translate="no" className="notranslate">English profile</a>
           </nav>
           <nav className="alt-sutun" aria-label="Yazılar ve konuşmalar">
             <h2>Yazılar ve konuşmalar</h2>

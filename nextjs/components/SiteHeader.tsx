@@ -38,7 +38,6 @@ export default function SiteHeader() {
       <div className="menu-panel">
         <nav aria-label="Tüm bölümler">
           {MENU.map(([href, ad]) => <a key={href} href={href} className={href === "/hikayem/" ? "hakkinda-link" : href === "/ozgecmis/" ? "ozgecmis-link" : undefined}>{ad}</a>)}
-          <a href="/en/story/" lang="en" translate="no" className="notranslate">My story (English)</a>
         </nav>
       </div>
     </header>
