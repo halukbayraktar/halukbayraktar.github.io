@@ -985,3 +985,12 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.005em; }
   .secki-iki { grid-template-columns: minmax(0, 1fr); }
   .secki-ani blockquote { font-size: 23px; }
 }
+/* Marka: Haluk'un Kamarası büyük ve kalın, yanında küçük "Haluk Bayraktar kişisel sayfası" */
+.marka { align-items: center; gap: 18px; }
+.marka-ana { font: 700 36px/1 var(--serif); letter-spacing: -.01em; white-space: nowrap; color: inherit; }
+.marka-kucuk { font: 500 11.5px/1.3 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--mute); padding-left: 18px; border-left: 1px solid var(--line); white-space: nowrap; }
+.site-footer .marka { flex-direction: column; align-items: flex-start; gap: 10px; }
+.site-footer .marka-ana { font-size: 30px; }
+.site-footer .marka-kucuk { border: 0; padding: 0; color: rgba(247, 241, 232, .65); }
+@media (max-width: 900px) { .site-header .marka { flex-direction: column; align-items: flex-start; gap: 6px; } .site-header .marka-kucuk { border: 0; padding: 0; } }
+@media (max-width: 600px) { .marka-ana { font-size: 28px; } .marka-kucuk { font-size: 10px; letter-spacing: .12em; } }
