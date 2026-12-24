@@ -708,3 +708,16 @@ h1, h2, h3 { font-weight: 500; letter-spacing: -.01em; }
 .bos { color: var(--mute); }
 @media (max-width: 1100px) { .fikir-grid { grid-template-columns: 1fr; } .fikir, .fikir:nth-child(2n) { padding: 28px 0; border-left: 0; } .fikir:nth-child(2) { padding-top: 28px; } }
 @media (max-width: 600px) { .fikir { grid-template-columns: 1fr; gap: 14px; } .sekme-liste button { padding: 8px 14px; } }
+
+/* Ana sayfa: Özdemir Bayraktar köşesi */
+.ozdemir-kose { display: grid; grid-template-columns: 300px minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; background: var(--paper-2); border-top: 0; margin-top: 8px; }
+.ok-foto img { width: 100%; height: auto; display: block; filter: grayscale(1) contrast(1.05); }
+.ok-metin h2 { font: 500 clamp(30px, 3vw, 42px)/1.1 var(--serif); margin: 10px 0 0; }
+.ok-metin .altin-cizgi { margin: 18px 0; }
+.ok-giris { font: 400 19px/1.5 var(--serif); color: var(--body); margin: 0 0 24px; }
+.ok-liste { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.ok-liste a { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 15px 0; border-bottom: 1px solid var(--line); font: 500 19px var(--serif); color: var(--ink); text-decoration: none; }
+.ok-liste a:hover { color: var(--acc); }
+.ok-liste svg { width: 22px; height: 11px; flex: none; }
+@media (max-width: 1000px) { .ozdemir-kose { grid-template-columns: 220px minmax(0, 1fr); } .ok-liste { grid-column: 1 / -1; } }
+@media (max-width: 600px) { .ozdemir-kose { grid-template-columns: 1fr; gap: 24px; } .ok-foto { max-width: 220px; } }

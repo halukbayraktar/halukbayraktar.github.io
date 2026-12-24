@@ -26,7 +26,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="bolum">
+      <section className="bolum" id="belgesel">
         <div className="wrap">
           <Baslik ust="Belgesel · YouTube" baslik="Bu Dünyadan Bir Akıncı Geçti" href="https://www.youtube.com/watch?v=pwqI5OOc5EA" linkYazi="YouTube'da izle" />
           <p className="bolum-giris">Özdemir Bayraktar&apos;ın (1949–2021) hayatını anlatan belgesel. {B?.sure} · YouTube&apos;da {izlenme(B?.izlenme)}</p>

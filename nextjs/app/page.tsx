@@ -8,7 +8,7 @@ const SUTUNLAR = [
   { ikon: "ucak" as const, ad: "Teknoloji", alt: "Projeler, vizyon ve gelecek", href: "/paylasimlar/konu/siha/" },
   { ikon: "kitap" as const, ad: "Fikirler", alt: "Yazılar, notlar ve değerlendirmeler", href: "/makaleler/" },
   { ikon: "dag" as const, ad: "Hayat", alt: "Spor, doğa ve kişisel notlar", href: "/paylasimlar/konu/spor/" },
-  { ikon: "insanlar" as const, ad: "Hafıza", alt: "Özdemir Bayraktar ve yol arkadaşlarımız", href: "/ozdemir-bayraktar/" },
+  { ikon: "insanlar" as const, ad: "Hafıza", alt: "Özdemir Bayraktar köşesi", href: "/ozdemir-bayraktar/" },
 ];
 
 export default function Home() {
@@ -57,6 +57,24 @@ export default function Home() {
             </a>
           ))}
         </div>
+      </section>
+
+      <section className="wrap blok ozdemir-kose">
+        <div className="ok-foto"><img src="/ozdemir-bayraktar/portre.jpg" alt="Özdemir Bayraktar" width={600} height={600} loading="lazy" /></div>
+        <div className="ok-metin">
+          <p className="ust-satir"><em>Hafıza</em></p>
+          <h2>Özdemir Bayraktar köşesi</h2>
+          <span className="altin-cizgi" />
+          <p className="ok-giris">Babamın hayatı, ilkeleri, adını yaşatan eserler ve onu tanıyanların anıları.</p>
+          <a className="cizgi-btn" href="/ozdemir-bayraktar/">Köşeyi ziyaret edin <Ikon ad="ok" /></a>
+        </div>
+        <ul className="ok-liste">
+          <li><a href="/ozdemir-bayraktar/hayati/">Hayatı ve ilkeleri <Ikon ad="ok" /></a></li>
+          <li><a href="/ozdemir-bayraktar/onsoz/">Kitap: Bu Dünyadan Bir Akıncı Geçti <Ikon ad="ok" /></a></li>
+          <li><a href="/ozdemir-bayraktar/#belgesel">Belgesel <Ikon ad="ok" /></a></li>
+          <li><a href="/ozdemir-bayraktar/eserler/">Adını yaşatan eserler <Ikon ad="ok" /></a></li>
+          <li><a href="/ozdemir-bayraktar/ani-defteri/">Anı Defteri <Ikon ad="ok" /></a></li>
+        </ul>
       </section>
 
       <section className="wrap blok">
