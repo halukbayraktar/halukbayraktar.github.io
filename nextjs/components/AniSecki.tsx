@@ -3,6 +3,7 @@ import { useState } from "react";
 import type { SeckiAni } from "@/lib/data";
 
 const ILK = 6;
+const KONU: [string, string][] = [["saha", "Askerler ve saha"], ["atolye", "Atölye ve iş arkadaşları"], ["genc", "Stajyerler ve gençler"], ["teknofest", "Teknofest"], ["okul", "Okul ve siyaset"], ["dost", "Dostlar ve zor günler"]];
 
 function Ani({ a, foto }: { a: SeckiAni; foto?: string }) {
   const [acik, setAcik] = useState(false);
@@ -28,12 +29,21 @@ function Ani({ a, foto }: { a: SeckiAni; foto?: string }) {
 /** Onu tanıyanların gözünden: ilk hatıra fotoğraflı ve büyük, kalanlar iki sütun; altıdan sonrası düğmeyle açılır. */
 export default function AniSecki({ liste, foto }: { liste: SeckiAni[]; foto: string }) {
   const [hepsi, setHepsi] = useState(false);
-  const kalan = liste.slice(1);
+  const [konu, setKonu] = useState("");
+  const acik = konu ? liste.filter((a) => a.konu === konu) : liste.slice(1);
   return (
     <div className="secki">
       <Ani a={liste[0]} foto={foto} />
-      <div className="secki-iki">{(hepsi ? kalan : kalan.slice(0, ILK)).map((a) => <Ani key={a.ad + a.yer} a={a} />)}</div>
-      {kalan.length > ILK && !hepsi && <button type="button" className="btn cizgi" onClick={() => setHepsi(true)}>Bütün hatıraları göster ({liste.length})</button>}
+      {hepsi && (
+        <div className="cipler" role="group" aria-label="Hatıraların konusu">
+          <button type="button" aria-pressed={!konu} className={!konu ? "on" : ""} onClick={() => setKonu("")}>Tümü <span>{liste.length}</span></button>
+          {KONU.map(([k, ad]) => (
+            <button key={k} type="button" aria-pressed={konu === k} className={konu === k ? "on" : ""} onClick={() => setKonu(k)}>{ad} <span>{liste.filter((a) => a.konu === k).length}</span></button>
+          ))}
+        </div>
+      )}
+      <div className="secki-iki">{(hepsi ? acik : acik.slice(0, ILK)).map((a) => <Ani key={a.ad + a.alinti} a={a} />)}</div>
+      {acik.length > ILK && !hepsi && <button type="button" className="btn cizgi" onClick={() => setHepsi(true)}>Bütün hatıraları göster ({liste.length})</button>}
     </div>
   );
 }

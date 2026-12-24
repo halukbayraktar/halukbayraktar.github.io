@@ -1,61 +1,289 @@
-# "Onu tanıyanların gözünden" bölümü (Özdemir Bayraktar sayfası). İlk kayıt fotoğrafla birlikte büyük gösterilir.
+# "Onu tanıyanların gözünden" bölümü (Özdemir Bayraktar sayfası). İlk kayıt fotoğrafla birlikte büyük gösterilir,
+# sonraki altısı sayfada açık durur, kalanı düğmeyle açılır. Sırayı değiştirmek için kayıtların yerini değiştirin.
 # ad: mesajdaki isim (gorunen: sayfada farklı yazılacaksa). anlatim: hatıranın bizim kısa özetimiz.
-# alinti: mesajdaki sözler; noktalama ve büyük harf düzeltilebilir, atlanan yere … konur.
+# alinti: mesajdaki sözler, yazım ve noktalama düzeltilmiş. Yazım farkı varsa asil: mesajdaki yazılışı; atlanan yere … konur.
 # Derleme sırasında asıl mesajda aranır, bulunamazsa derleme durur. Mesajın aslı sayfada "Aslını oku" ile açılır.
+# konu: saha | atolye | genc | teknofest | okul | dost
 - kaynak: taziye
-  ad: Ümit Erdağı
-  yer: Keşan
-  alinti: Evlat, şimdi ben bu gece nasıl rahat uyuyayım, ya o çocuklara bir şey olursa.
-  anlatim: Güneydoğu'da üs bölgesindeki bir asker mesajla yardım istemiş. Özdemir Bayraktar oraya gidebilmek için bir saat izin almaya uğraşmış, bunu anlatırken gözleri dolmuş.
+  ad: "Ümit Erdağı"
+  konu: saha
+  yer: "Keşan"
+  alinti: "Evlat, şimdi ben bu gece nasıl rahat uyuyayım, ya o çocuklara bir şey olursa."
+  anlatim: "Güneydoğu'daki bir asker, İHA'yı kendi üs bölgelerine de getirmesini istemiş. Özdemir Bayraktar gidebilmek için bir saattir izin almaya çalıştığını anlatırken gözleri dolmuş."
 - kaynak: taziye
-  ad: Orhan Ergin
-  yer: Şırnak, 2008
-  alinti: Orhanım, bu işe biz gönül verdik… yorulsam bile fark etmem.
-  anlatim: Gece yarısı birlikte tavuk sote yerken bu yaşta yorulup yorulmadığını sormuş.
+  ad: "Orhan Ergin"
+  konu: saha
+  yer: "Şırnak, 2008"
+  alinti: "Orhanım, bu işe biz gönül verdik… yorulsam bile fark etmem herhalde."
+  asil: "Bu işe biz gönül verdik… yorulsam bile farketmem heralde"
+  anlatim: "Gece yarısı birlikte tavuk sote yerken bu yaşta yorulup yorulmadığını sormuş."
 - kaynak: taziye
-  ad: Mehmet Emin Aydınbaş
-  yer: Meclis bahçesi
-  alinti: Bana fırsat versinler, Türkiye'ye ilk insansız hava aracını yapayım.
-  anlatim: İTÜ'den öğrencisi, sonra milletvekili. Onu Meclis bahçesinde elinde bir tomar projeyle, yorgun hâlde görmüş. Dikkate alan yokmuş.
+  ad: "Mehmet Emin Aydınbaş"
+  konu: okul
+  yer: "Meclis bahçesi"
+  alinti: "Bana fırsat versinler, Türkiye'ye ilk insansız hava aracını yapayım."
+  anlatim: "İTÜ'den öğrencisi, sonra milletvekili. Onu Meclis bahçesinde elinde bir tomar projeyle, yorgun hâlde görmüş. Dikkate alan yokmuş."
 - kaynak: taziye
-  ad: Fırat MORKOÇ
-  gorunen: Fırat Morkoç
-  yer: 17 yaşındayken
-  alinti: Sakın yalan söyleme, hiçbir zaman aç kalmazsın.
-  anlatim: Çalıştığı şirkette hararetli bir tartışmanın ardından aldığı öğüdü bugün hâlâ anlatıyor.
+  ad: "Fırat MORKOÇ"
+  gorunen: "Fırat Morkoç"
+  konu: genc
+  yer: "17 yaşındayken"
+  alinti: "Sakın yalan söyleme, hiçbir zaman aç kalmazsın."
+  anlatim: "Çalıştığı şirkette hararetli bir tartışmaya şahit olup korkmuş. O gün aldığı öğüdü hâlâ her yerde anlatıyor."
 - kaynak: taziye
-  ad: İlknur Atasever Deniz
-  yer: Hastanede tanıdığı hemşire
-  alinti: Yaşıyorum hâlâ, korkma, ölürsem duyarsın.
-  anlatim: Son konuşmalarında, telefon açılmayınca korktuğunu söylemiş. Aldığı cevap bu olmuş.
+  ad: "İlknur Atasever Deniz"
+  konu: dost
+  yer: "Esnaf Hastanesi"
+  alinti: "Yaşıyorum hâlâ, korkma, ölürsem duyarsın."
+  anlatim: "Lojmanda kalan hemşirelere babalık etmiş. Son konuşmalarında, telefon açılmayınca korktuğunu söylemiş, bu cevabı almış."
 - kaynak: taziye
-  ad: Harun SÖNMEZ
-  gorunen: Harun Sönmez
-  yer: Teknofest, 2019
-  alinti: Sen işi biliyormuşsun, sen de kaptın harçlığı.
-  anlatim: “Asım'ın Nesli” takımındaki çocuklara harçlık vermiş, onları gezdiren babayı da unutmamış.
+  ad: "Harun SÖNMEZ"
+  gorunen: "Harun Sönmez"
+  konu: teknofest
+  yer: "Teknofest, 2019"
+  alinti: "Sen işi biliyormuşsun, sen de kaptın harçlığı."
+  anlatim: "“Asım'ın Nesli” takımındaki çocuklara harçlık vermiş, elini öpmek isteyen babayı da unutmamış."
 - kaynak: taziye
-  ad: Onur Uyanoğlu
-  yer: Ayasofya Camii'nin açılışı
-  alinti: İsimleri olmasa bile onların her biri bir ebabil evladım.
-  anlatim: Gördüğü rüyayı anlatıp bir SİHA'nın adının Ebabil olmasını istemiş. Gülümseyerek böyle cevap vermiş.
+  ad: "Onur Uyanoğlu"
+  konu: dost
+  yer: "Ayasofya Camii'nin açılışı"
+  alinti: "İsimleri olmasa bile onların her biri bir ebabil evladım."
+  anlatim: "Gördüğü rüyayı anlatıp bir SİHA'nın adının Ebabil olmasını istemiş. Gülümseyerek böyle cevap vermiş."
 - kaynak: taziye
-  ad: Emin Orhan
-  yer: İkitelli, 1990'ların başı
-  alinti: Masa sandalye, gösteriş de yoktu. Ama Özdemir abi vardı.
-  anlatim: Jandarma için parça yapılacak atölyeyi incelemeye gitmiş. Az sayıda makine görmüş ama raporunu olumlu yazmış, parçalar da çok iyi çıkmış.
-- kaynak: taziye
-  ad: Yasin Ulutaş
-  yer: Kalabalık bir odada
-  alinti: Bu nasıl bir vefa, nasıl bir hafıza.
-  anlatim: Soyadını duyunca, yirmi yıl önce siyaset yapan amcasını hemen hatırlamış ve selam göndermiş.
-- kaynak: taziye
-  ad: Kerim Mertdinç
-  yer: Birlikte çalıştıkları iki ay
-  alinti: Hata yaptığımda beni fırçalardı, öğütler verirdi.
-  anlatim: O öğütlerin ne demek olduğunu ancak hayata geçirdiğinde anladığını yazıyor.
+  ad: "AYDIN TEĞMEN"
+  gorunen: "Aydın Teğmen"
+  konu: saha
+  yer: "Hakkâri"
+  alinti: "Mert, eğilmeyen, bükülmeyen, temeli beton gibi sağlam bir çınar."
+  anlatim: "Onunla tanışmayı ömrünün en büyük övünç kaynaklarından biri sayıyor."
 - kaynak: youtube
-  ad: alperendemirbas1801
-  yer: Kani Akman Kışlası, 2016
-  alinti: Aynı sofraya oturduk, aynı yemekten yedik.
-  anlatim: Askerdeyken bir öğle yemeğinde tanımış. Özdemir Bayraktar'ın kurban kestirip etini birliğe getirdiğini duymuş.
+  ad: "huseyinozogul51"
+  konu: saha
+  yer: "Şırnak Akçay, 2007–2008"
+  alinti: "Sizlere hizmet etmek, sizlerle aynı havayı solumak bile onur, gurur verici."
+  anlatim: "Özdemir ve Selçuk Bayraktar'ın çalışmalarına orada şahit olmuş."
+- kaynak: youtube
+  ad: "alperendemirbas1801"
+  konu: saha
+  yer: "Kani Akman Kışlası, 2016"
+  alinti: "Aynı sofraya oturduk, aynı yemekten yedik."
+  anlatim: "Askerdeyken bir öğle yemeğinde tanımış. Özdemir Bayraktar'ın kurban kestirip etini birliğe getirdiğini duymuş."
+- kaynak: taziye
+  ad: "Emin Orhan"
+  konu: atolye
+  yer: "İkitelli, 1990'ların başı"
+  alinti: "Masa sandalye, gösteriş de yoktu. Ama Özdemir abi vardı."
+  anlatim: "Jandarma için parça yapılacak atölyeyi incelemeye gitmiş. Olumlu rapor vermiş, parçalar da dediği gibi çok iyi çıkmış."
+- kaynak: taziye
+  ad: "Celal ÖNEN"
+  gorunen: "Celal Önen"
+  konu: atolye
+  yer: "Metal İş Sanayi Sitesi, 2007"
+  alinti: "Bu on yıl çok önemli! Teknolojinin yumuşak karnı yazılım."
+  anlatim: "Bu on yıl iyi değerlendirilirse muasır medeniyet seviyesine yeniden ulaşılabileceğini ondan dinlemiş."
+- kaynak: taziye
+  ad: "Osman bulut"
+  gorunen: "Osman Bulut"
+  konu: atolye
+  yer: "Metal İş Sanayi Sitesi"
+  alinti: "Benim oyuncak sandığım uçaklar şimdi düşmana korku, dosta güven veriyor."
+  anlatim: "Çocukken cumartesi günleri kapıdan onları izler, oyuncak uçak yaptıklarını sanırmış."
+- kaynak: taziye
+  ad: "Hakan Çavuş"
+  konu: atolye
+  yer: "Hadımköy"
+  alinti: "Saçı başı ağarmış bir adam orada çalışıyor, siz ne yapıyorsunuz, gidip yardım edin."
+  anlatim: "Fabrikanın tedarikçisiymiş. Yere dökülen cıvataları tek tek ölçüp kutularına koyduğunu gören Özdemir Bayraktar, depo çalışanlarına böyle sitem etmiş."
+- kaynak: taziye
+  ad: "Engin yiğci"
+  gorunen: "Engin Yiğci"
+  konu: atolye
+  yer: "CNK Havacılık, 2011"
+  alinti: "Kızıyordu, azarlıyordu ama hepsi bizim daha iyi iş yapmamız içindi."
+  anlatim: "Baykar'ın parçalarını akşam işleyip sabah teslim ediyorlarmış. Hepsini tek tek kontrol eden, Özdemir Bayraktar'ın kendisiymiş."
+- kaynak: taziye
+  ad: "Barış Dumankaya"
+  konu: atolye
+  yer: "İkitelli"
+  alinti: "Bu gencin hayalinin büyüklüğünü anlayın."
+  anlatim: "Hafta sonu orada çalışan genç bir teğmene hayalini sormuş. Teğmen, 60 bin fitte 24 saat kalabilecek bir İHA yapmak istediğini söylemiş."
+- kaynak: taziye
+  ad: "Eyüp Ateş -Ates Sanayi Grubu"
+  gorunen: "Eyüp Ateş"
+  konu: atolye
+  yer: "Ateş Sanayi, 2013"
+  alinti: "Atölye içeride kardeşim, istediğin makineyi kullan."
+  asil: "atöyle içerde kardeşim istediğin makineyi kullan"
+  anlatim: "Yerli otomobil yapma hayalini anlatınca aldığı cevap bu olmuş."
+- kaynak: youtube
+  ad: "serkansafi3292"
+  konu: atolye
+  yer: "Bayrampaşa, 2016"
+  alinti: "O karelerdeki hissiyatını şimdi daha iyi anlıyorum."
+  anlatim: "Fabrikaya ölçüm makinesi kurmaya gittiklerinde onları odasında ağırlayıp eski resimler göstermiş."
+- kaynak: taziye
+  ad: "Cihad calban"
+  gorunen: "Cihad Calban"
+  konu: atolye
+  yer: "Fabrikada"
+  alinti: "Cihad boş ver, ölene kadar yaşayacağım garanti."
+  anlatim: "Ona çok sigara içtiğini söylemiş, gülerek bu cevabı almış."
+- kaynak: taziye
+  ad: "Kerim Mertdinç"
+  konu: atolye
+  yer: "Birlikte çalıştıkları iki ay"
+  alinti: "Hata yaptığımda beni fırçalardı, öğütler verirdi."
+  anlatim: "O öğütlerin ne demek olduğunu ancak hayata geçirdiğinde anladığını yazıyor."
+- kaynak: taziye
+  ad: "Meryem Odabaşı"
+  konu: atolye
+  yer: "Birlikte çalışırken"
+  alinti: "Öğrenelim diye yediğimiz fırçalar."
+  anlatim: "Cuma sonrası toplantıları ve “dede şefkati”ni de unutmamış. Kendisinden “Laz kızı” diye söz ediyor."
+- kaynak: taziye
+  ad: "Burcu Atay"
+  konu: atolye
+  yer: "İlk iş yıllarında"
+  alinti: "Benim için amcayla dede arasında bir yerdeydi."
+  anlatim: "İlk işverenlerinden biriymiş. Rehberliğini ve anlayışını anlatıyor."
+- kaynak: youtube
+  ad: "osimav"
+  konu: atolye
+  yer: "İTÜ ve Uzel"
+  alinti: "Kendi ağabeyimiz gibi bilirdik."
+  anlatim: "Öğrenciyken onu asistan olarak, kardeşi Ömer Bayraktar'ı da sınıf arkadaşı olarak tanımış. Yıllar sonra küçük imalathanesine sohbete gidermiş."
+- kaynak: youtube
+  ad: "Poligonİst"
+  konu: atolye
+  yer: "Telefonda"
+  alinti: "Sende ne güzel şeyler var öyle yav."
+  anlatim: "Özdemir Bayraktar yıllar önce poligonunu arayıp söze böyle girmiş. Geleceği günü heyecanla beklemiş ama gelememiş."
+- kaynak: taziye
+  ad: "Görkem şimşek"
+  gorunen: "Görkem Şimşek"
+  konu: genc
+  yer: "Stajyerken"
+  alinti: "Bir kişiye verilebilecek bütün özgüveni kattın."
+  anlatim: "Fabrikada staj yaparken tanışmış, sonra çalışan olmuş."
+- kaynak: youtube
+  ad: "zafererasyonelbaks3077"
+  konu: genc
+  yer: "Stajda"
+  alinti: "Sayesinde çalıştığım her yerde rakipsiz bir mühendis oldum."
+  anlatim: "Talaşlı imalatı stajda ondan öğrenmiş."
+- kaynak: youtube
+  ad: "yahyaefendioglu1668"
+  konu: genc
+  yer: "Baykar'da staj, 2021"
+  alinti: "O gün o aile ortamını, o birlik duygusunu iliklerime kadar hissettim."
+  anlatim: "18 yaşına girmeden başladığı staj dokuz ay sürmüş. Vefat ettiği gün de oradaymış."
+- kaynak: taziye
+  ad: "Salih Asker"
+  konu: genc
+  yer: "Stajda"
+  alinti: "Çalışkan ve münevver bir insandı."
+  anlatim: "Onu, ilk Akıncı'nın başından ayrılmayan ve akülü arabasıyla her bölümle iç içe olan biri olarak hatırlıyor."
+- kaynak: taziye
+  ad: "Uğur Berber"
+  konu: genc
+  yer: "Telefonda, 2020"
+  alinti: "Ömür boyu unutmayacağım çok kıymetli nasihat ve tavsiyeleri oldu."
+  anlatim: "Onunla bir kez telefonda konuşmuş."
+- kaynak: youtube
+  ad: "BlackStoneLaser"
+  konu: genc
+  yer: "Ziyaretlerinde"
+  alinti: "O samimiyeti ve nasihatleri hep aklımızda."
+  anlatim: "Kendilerini her ziyaretinden geriye bunların kaldığını yazıyor."
+- kaynak: taziye
+  ad: "Yûsuf YILDIZ"
+  gorunen: "Yusuf Yıldız"
+  konu: teknofest
+  yer: "Teknofest, 2019"
+  alinti: "Delikanlı! Burada herkes benim, onun babası olduğumu söylüyor."
+  anlatim: "Onu arkadaşlarına “Selçuk Bayraktar'ı yetiştiren adam” diye anlatırken Özdemir Bayraktar yanlarına gelmiş. Sonraki karşılaşmalarında onu hemen tanımış."
+- kaynak: taziye
+  ad: "Batuhan Dede"
+  konu: teknofest
+  yer: "Teknofest, 2019"
+  alinti: "Sizin gibi gençlere ihtiyaç var."
+  anlatim: "Gönüllüyken tanışmak için yanına gitmiş. Sabahtan akşama kadar emek verdikleri için teşekkür edip ona yemek ısmarlamış."
+- kaynak: taziye
+  ad: "Yahya Şen"
+  konu: teknofest
+  yer: "İlk Teknofest"
+  alinti: "O fotoğrafı özenle saklıyoruz."
+  anlatim: "Özdemir Bayraktar çocuklarıyla içtenlikle fotoğraf çektirmiş, onlara harçlık vermiş."
+- kaynak: taziye
+  ad: "Sait Altınkaynak"
+  konu: teknofest
+  yer: "Teknofest, Atatürk Havalimanı"
+  alinti: "Sanki dedesini ziyarete gitmiş gibiydik."
+  asil: "sanki dedesini ziyaret gitmiş gibiydik"
+  anlatim: "Oğluyla elini öpmeye gitmiş. Ayrıldıktan sonra oğlunun elinde harçlığı görmüş."
+- kaynak: taziye
+  ad: "Serap Gürsoy"
+  konu: teknofest
+  yer: "Teknofest"
+  alinti: "Sanki babaları, dedeleri gibi."
+  anlatim: "Bütün Deneyap çocuklarına harçlık dağıtmış. Oğlu o parayı hatıra diye saklıyormuş."
+- kaynak: taziye
+  ad: "Erol Toğa"
+  konu: teknofest
+  yer: "Teknofest"
+  alinti: "Zorda kalırsan beni bul."
+  anlatim: "Babasını kaybettiğini söyleyip ondan hayat hakkında birkaç cümle istemiş."
+- kaynak: youtube
+  ad: "Bil0001"
+  konu: okul
+  yer: "İTÜ ve Sarıyer, yaklaşık 40 yıl"
+  alinti: "O bir beyefendi, o bir mücahit, o bir vatansever, o iyi bir mümindi."
+  asil: "O bir beyefendi o bir mücahid o bir vatansever o iyi bir mümindi"
+  anlatim: "Ara sıra Garipçe'deki kabrine dua etmeye gidiyormuş."
+- kaynak: taziye
+  ad: "BARIŞ BOYACI AK PARTİ FATİH Kurucu ilçe Başkan Yd FATİH Belediyesi Eski Meclis Başkanı"
+  gorunen: "Barış Boyacı"
+  konu: okul
+  yer: "Sütlüce'de bir sohbet"
+  alinti: "Evlatlarımla bana destek verin, ben 40.000 fite çıkıp 24 saat uçabilen İHA yapayım."
+  asil: "Evladlarımla Bana Destek Verin, Ben 40 000 Fite Çıkıp 24 Saat Uçabilen İHA YAPAYİM"
+  anlatim: "Bu sözü Recep Tayyip Erdoğan'a söylediğine şahit olmuş."
+- kaynak: taziye
+  ad: "Yasin Ulutaş"
+  konu: okul
+  yer: "Kalabalık bir odada"
+  alinti: "Bu nasıl bir vefa, nasıl bir hafıza."
+  anlatim: "Soyadını duyunca, yirmi yıl önce siyaset yapan amcasını hemen hatırlamış ve selam göndermiş."
+- kaynak: youtube
+  ad: "FehmiRigan"
+  gorunen: "Fehmi Rigan"
+  konu: okul
+  yer: "Haliç Kongre Merkezi, 2019"
+  alinti: "Sen Türk töresi diye yerini verdin, ben de âdettendir diye el öpene para veririm."
+  anlatim: "Bir programda yerini tanımadığı bir büyüğe vermiş, kim olduğunu sonradan öğrenmiş. O harçlığı hâlâ cüzdanında taşıyormuş."
+- kaynak: taziye
+  ad: "Ziya Çakıcı"
+  konu: dost
+  yer: "Balyoz davası günleri"
+  alinti: "En yakınımızdaki arkadaşlarımız bize sırtını dönerken, Özdemir Bey hapishaneye ziyaretimize geldi."
+  anlatim: "Bu sözü Ahmet Zeki Üçok'tan aktarıyor."
+- kaynak: taziye
+  ad: "Elif SAYGI"
+  gorunen: "Elif Saygı"
+  konu: dost
+  yer: "Bir gazi yakını"
+  alinti: "Sen şehit ailesi ve gazilerin manevi babasıydın."
+  anlatim: "Güneydoğu gazisi eniştesinin ve ablasının her şeyi olduğunu yazıyor."
+- kaynak: taziye
+  ad: "Kıbrıstan bir mesaj"
+  gorunen: "Kıbrıs'tan, adını yazmayan biri"
+  konu: dost
+  yer: "Kıbrıs"
+  alinti: "Özdemir amca ettiği iyiliklerin üstünü hep örtmüştür."
+  anlatim: "Adını vermek istemeyen birinden."
+- kaynak: youtube
+  ad: "ahmedadak"
+  konu: dost
+  yer: "Sofrasında"
+  alinti: "Elini öptük, sofrasına oturduk, sohbetini dinledik."
+  anlatim: "Belgeselin altına yazan bir dostu."
