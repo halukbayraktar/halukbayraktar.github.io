@@ -135,3 +135,6 @@ export function blogYazi(t: Tweet): BlogYazi {
   }
   return { baslik, bloklar };
 }
+
+/** Site içi görsel depoda var mı? (Yeni gönderilerinki derleme öncesi iner; inemediyse hiç gösterilmez.) */
+export const dosyaVar = (yol: string) => !yol.startsWith("/") || fs.existsSync(path.join(ROOT, yol));

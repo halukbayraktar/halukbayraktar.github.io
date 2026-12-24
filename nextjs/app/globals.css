@@ -189,11 +189,36 @@ main > .wrap:last-child { padding-bottom: 72px; }
 .by-gorsel:not(.n1) img { aspect-ratio: 4 / 3; object-fit: cover; }
 .by-gorsel.n3 img:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
 .by-gorsel img:only-child { grid-column: 1 / -1; aspect-ratio: auto; }
-.by-video { margin-top: 22px; }
-.by-video video { width: 100%; display: block; background: #000; aspect-ratio: 16 / 9; }
+.by-kapak { position: relative; display: block; margin-top: 22px; background: var(--ink); }
+.by-kapak img { width: 100%; max-height: 620px; object-fit: contain; display: block; }
+.by-kapak.yt img { aspect-ratio: 16 / 9; object-fit: cover; }
+.by-kapak:hover .oynat { background: var(--acc); }
+.by-etiket { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 20px 0 0; }
+.by-etiket a { font: 500 13px/1.4 var(--sans); color: var(--mute); text-decoration: none; border-bottom: 1px solid var(--line); }
+.by-etiket a:hover { color: var(--acc); border-color: var(--acc); }
 .by .kaynak { margin-top: 18px; font-family: var(--sans); }
 .blog-devam { margin: 0; }
-.blog-yan { position: sticky; top: 24px; display: grid; gap: 36px; }
+.blog-yan { position: sticky; top: 0; display: grid; gap: 34px; max-height: 100vh; overflow-y: auto; scrollbar-width: thin; padding: 24px 6px 24px 0; margin-top: -24px; }
+.yan-etiket { border-bottom: 1px solid var(--line); }
+.yan-etiket details { border-top: 1px solid var(--line); }
+.yan-etiket summary { list-style: none; display: flex; justify-content: space-between; cursor: pointer; padding: 12px 0; font: 600 12px/1.4 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--mute); }
+.yan-etiket summary::-webkit-details-marker { display: none; }
+.yan-etiket summary::after { content: "+"; font-weight: 400; font-size: 17px; line-height: 1; }
+.yan-etiket details[open] summary::after { content: "–"; }
+.yan-etiket summary:hover { color: var(--acc); }
+.yan-etiket details div { padding-bottom: 12px; }
+.yan-etiket a { display: flex; justify-content: space-between; gap: 10px; padding: 5px 0; font-size: 16.5px; line-height: 1.3; text-decoration: none; color: var(--body); }
+.yan-etiket a span { color: var(--mute); font-size: 15px; }
+.yan-etiket a:hover, .yan-etiket a.on { color: var(--acc); }
+.tum-etiket { font: 500 14px var(--sans); color: var(--ink); text-underline-offset: 4px; margin-top: -14px; }
+.etiket-dizin { padding-top: 44px; padding-bottom: 72px; }
+.etiket-dizin section { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 32px; padding: 30px 0; border-top: 1px solid var(--line); }
+.etiket-dizin section:first-child { border-top: 0; padding-top: 0; }
+.etiket-dizin h2 { font: 500 27px/1.15 var(--serif); }
+.etiket-dizin section div { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 0 40px; }
+.etiket-dizin a { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--body); font-size: 18px; line-height: 1.3; }
+.etiket-dizin a span { color: var(--mute); font-size: 16px; }
+.etiket-dizin a:hover { color: var(--acc); }
 .konular { display: flex; flex-direction: column; }
 .konular h2 { color: var(--mute); margin-bottom: 10px; }
 .konular a { display: flex; justify-content: space-between; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); text-decoration: none; font-size: 17px; line-height: 1.3; color: var(--body); }
@@ -205,7 +230,10 @@ main > .wrap:last-child { padding-bottom: 72px; }
 .yil-ayrac { font: 500 30px/1 var(--serif); margin: 0 0 32px; padding-bottom: 12px; border-bottom: 2px solid var(--ink); }
 @media (max-width: 960px) {
   .blog { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-top: 0; }
-  .blog-yan { position: static; order: -1; gap: 0; border-bottom: 1px solid var(--line); }
+  .blog-yan { position: static; order: -1; gap: 0; max-height: none; overflow: visible; padding: 0; margin: 0; min-width: 0; }
+  .tum-etiket { margin-top: 14px; }
+  .etiket-dizin { padding-top: 28px; }
+  .etiket-dizin section { grid-template-columns: 1fr; gap: 12px; }
   .konular, .blog-yillar { display: flex; flex-direction: row; gap: 0 20px; overflow-x: auto; scrollbar-width: none; border-top: 1px solid var(--line); }
   .konular h2 { display: none; }
   .konular a { border: 0; padding: 12px 0; white-space: nowrap; flex: none; }

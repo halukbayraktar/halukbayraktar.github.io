@@ -1,13 +1,30 @@
-import { blogYazi } from "@/lib/blog";
-import { konular, tarihYazi, tweets, VIDEO_URL, yillar, type Tweet } from "@/lib/data";
+import { blogYazi, dosyaVar } from "@/lib/blog";
+import { etiketGruplari, tweetEtiketleri } from "@/lib/etiket";
+import { konular, tarihYazi, tweets, yillar, type Tweet } from "@/lib/data";
 
 const KAYNAK: Record<string, string> = { linkedin: "LinkedIn'de gör", nsosyal: "NSosyal'de gör" };
+
+const YOUTUBE = /(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:[^"]*?&amp;)?v=|live\/|embed\/|shorts\/))([\w-]{11})/;
+
+function Kapak({ href, img, ad, yt = false }: { href: string; img: string; ad: string; yt?: boolean }) {
+  return (
+    <a className={`by-kapak${yt ? " yt" : ""}`} href={href} target="_blank" rel="noopener" aria-label={ad}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={img} alt="" loading="lazy" data-sil="1" />
+      <span className="oynat buyuk" />
+    </a>
+  );
+}
 
 /** Bir sosyal medya gönderisini blog yazısı olarak gösterir. */
 export function BlogYazisi({ p }: { p: Tweet }) {
   const { baslik, bloklar } = blogYazi(p);
   const konu = p.konu !== "genel" ? konular().find((k) => k.slug === p.konu) : undefined;
-  const gorseller = p.images || [];
+  const gorseller = (p.images || []).filter(dosyaVar);
+  const etiketler = tweetEtiketleri(p.id);
+  // Videolu gönderide videonun kapağı, yalnızca YouTube bağlantısı olanlarda YouTube kapağı gösterilir.
+  const kapak = `/paylasimlar/img/${p.id}-kapak.jpg`;
+  const yt = !gorseller.length && !p.video ? p.html.match(YOUTUBE)?.[1] : undefined;
   return (
     <article className={`by${baslik ? "" : " basliksiz"}`} id={`p${p.id}`}>
       <div className="ust-satir">
@@ -21,34 +38,59 @@ export function BlogYazisi({ p }: { p: Tweet }) {
           {gorseller.map((g) => <img key={g} src={g} alt="" loading="lazy" data-sil="1" />)}
         </div>
       )}
-      {p.video && (
-        <div className="by-video" style={{ display: "none" }}>
-          <img src={`${VIDEO_URL}tw/${p.id}.jpg`} alt="" hidden data-goster="1" />
-          <video controls playsInline preload="none" poster={`${VIDEO_URL}tw/${p.id}.jpg`} src={`${VIDEO_URL}tw/${p.id}.mp4`} />
-        </div>
-      )}
+      {p.video && dosyaVar(kapak) && <Kapak href={p.url} img={kapak} ad="Videoyu X'te izle" />}
+      {yt && <Kapak href={`https://www.youtube.com/watch?v=${yt}`} img={`https://i.ytimg.com/vi/${yt}/hqdefault.jpg`} ad="Videoyu YouTube'da izle" yt />}
       <div className="by-metin">
         {bloklar.map((b, i) => b.tur === "ul"
           ? <ul key={i}>{b.satirlar.map((s, j) => <li key={j} dangerouslySetInnerHTML={{ __html: s }} />)}</ul>
           : <p key={i} dangerouslySetInnerHTML={{ __html: b.satirlar.join("<br>") }} />)}
       </div>
+      {etiketler.length > 0 && (
+        <p className="by-etiket">{etiketler.map((e) => <a key={e.slug} href={`/paylasimlar/etiket/${e.slug}/`}>{e.ad}</a>)}</p>
+      )}
       <a className="kaynak" href={p.url} target="_blank" rel="noopener">{KAYNAK[p.kaynak || ""] || "X'te gör"} ↗</a>
     </article>
   );
 }
 
-/** Konu ve yıl dizini. */
-export function BlogYan({ konu, yil }: { konu?: string; yil?: number }) {
+/** Gönderileri yıl başlıklarıyla alt alta dizer. */
+export function YilliAkis({ liste }: { liste: Tweet[] }) {
+  const yillar = [...new Set(liste.map((p) => p.year))];
+  return (
+    <section className="blog-akis">
+      {yillar.map((y) => (
+        <div key={y}>
+          <div className="yil-ayrac">{y}</div>
+          {liste.filter((p) => p.year === y).map((p) => <BlogYazisi key={p.id} p={p} />)}
+        </div>
+      ))}
+    </section>
+  );
+}
+
+/** Konu, yıl ve etiket dizini. */
+export function BlogYan({ konu, yil, etiket }: { konu?: string; yil?: number; etiket?: string }) {
   const T = tweets();
   return (
     <aside className="blog-yan">
       <nav className="konular" aria-label="Konular">
         <h2>Konular</h2>
-        <a href="/paylasimlar/" className={!konu && !yil ? "on" : undefined}>Tümü<span>{T.length}</span></a>
+        <a href="/paylasimlar/" className={!konu && !yil && !etiket ? "on" : undefined}>Tümü<span>{T.length}</span></a>
         {konular().filter((k) => k.sayi > 0).map((k) => (
           <a key={k.slug} href={`/paylasimlar/konu/${k.slug}/`} className={konu === k.slug ? "on" : undefined}>{k.ad}<span>{k.sayi}</span></a>
         ))}
       </nav>
+      <div className="yan-etiket">
+        {etiketGruplari().map((g) => (
+          <details key={g.grup} open={g.etiketler.some((e) => e.slug === etiket)}>
+            <summary>{g.grup}</summary>
+            <div>{g.etiketler.map((e) => (
+              <a key={e.slug} href={`/paylasimlar/etiket/${e.slug}/`} className={e.slug === etiket ? "on" : undefined}>{e.ad}<span>{e.liste.length}</span></a>
+            ))}</div>
+          </details>
+        ))}
+      </div>
+      <a className="tum-etiket" href="/paylasimlar/etiketler/">Tüm etiketler</a>
       <nav className="konular blog-yillar" aria-label="Yıllar">
         <h2>Yıllar</h2>
         {yillar().map((y) => <a key={y} href={`/paylasimlar/${y}/`} className={yil === y ? "on" : undefined}>{y}</a>)}
