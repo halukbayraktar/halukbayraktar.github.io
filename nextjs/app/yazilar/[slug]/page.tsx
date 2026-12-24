@@ -16,7 +16,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     <article className="yazi">
       <header className="yazi-bas">
         <div className="wrap okuma">
-          <a className="geri" href="/makaleler/">← Makaleler</a>
+          <a className="geri" href="/makaleler/">← Fikirler ve notlar</a>
           <p className="ust">{meta.date_tr} · {meta.kaynak}</p>
           <h1>{meta.title}</h1>
         </div>
@@ -27,7 +27,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <p className="kaynak-link">Yayının aslı: <a href={meta.kaynak_url} target="_blank" rel="noopener">{kaynakAd}</a>
             {meta.kaynak2_url && <> · <a href={meta.kaynak2_url} target="_blank" rel="noopener">{meta.kaynak2_ad}</a></>}</p>
         )}
-        <a className="btn cizgi" href="/makaleler/">← Tüm makaleler</a>
+        <a className="btn cizgi" href="/makaleler/">← Tüm yazılar</a>
       </div>
     </article>
   );

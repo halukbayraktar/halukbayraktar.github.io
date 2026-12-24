@@ -7,7 +7,7 @@ export default function Page() {
   const T = tweets();
   return (
     <>
-      <SayfaBas ust="Arşiv" baslik="Paylaşımlar" giris={`2010'dan bugüne ${T.length.toLocaleString("tr")} paylaşım. Bir yıl ya da konu seçin.`} />
+      <SayfaBas ust="Arşiv" baslik="Paylaşımlar" gorsel="/images/kapak/paylasimlar.jpg" giris={`2010'dan bugüne ${T.length.toLocaleString("tr")} paylaşım. Bir yıl ya da konu seçin.`} />
       <div className="wrap arsiv">
         <KonuMenu aktif="hepsi" />
         <section>

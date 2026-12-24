@@ -9,7 +9,7 @@ export default function Page() {
   const K = videoKonular().map((k) => ({ ...k, n: V.filter((v) => (v.konu || []).includes(k.kod)).length }));
   return (
     <>
-      <SayfaBas ust="Video arşivi" baslik="Görsel Yayınlar" giris="Belgeseller, röportajlar ve konuşmalar. Konuya göre süzebilirsiniz." />
+      <SayfaBas ust="Video arşivi" baslik="Konuşmalar ve belgeseller" giris="Belgeseller, röportajlar ve konuşmalar." gorsel="/images/kapak/videolar.jpg" />
       <div className="wrap" id="gorsel">
         <VideoGaleri videolar={vKartlar(V)} konular={K} filtre />
       </div>

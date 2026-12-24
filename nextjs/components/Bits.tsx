@@ -13,15 +13,22 @@ export function Baslik({ ust, baslik, href, linkYazi, h1 = false }: { ust?: stri
   );
 }
 
-export function SayfaBas({ ust, baslik, giris, geri }: { ust?: string; baslik: string; giris?: React.ReactNode; geri?: [string, string] }) {
+export function SayfaBas({ ust, baslik, giris, geri, gorsel }: { ust?: string; baslik: string; giris?: React.ReactNode; geri?: [string, string]; gorsel?: string }) {
   return (
-    <header className="sayfa-bas">
-      <div className="wrap">
+    <header className={`sayfa-kapak sayfa-bas${gorsel ? " fotolu" : ""}`}>
+      <div className="sk-metin">
         {geri && <a className="geri" href={geri[0]}>← {geri[1]}</a>}
-        {ust && <p className="ust">{ust}</p>}
+        {ust && <p className="sk-ust">{ust}</p>}
         <h1>{baslik}</h1>
-        {giris && <p className="giris">{giris}</p>}
+        <span className="altin-cizgi" />
+        {giris && <p className={`kh-slogan${typeof giris !== "string" || giris.length > 70 ? " uzun" : ""}`}>{giris}</p>}
       </div>
+      {gorsel && (
+        <div className="sk-foto" aria-hidden="true">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={gorsel} alt="" />
+        </div>
+      )}
     </header>
   );
 }

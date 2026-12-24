@@ -9,7 +9,7 @@ export default function Page() {
   const ulkeSayisi = new Set(M.map((m) => m.ulke)).size;
   return (
     <>
-      <SayfaBas ust="Devlet nişanları" baslik="Madalya ve Nişanlar"
+      <SayfaBas ust="Devlet nişanları" baslik="Madalya ve nişanlar" gorsel="/images/kapak/madalyalar.jpg"
         giris={`Farklı ülkelerin devlet başkanları ve kurumları tarafından takdim edilen ${M.length} madalya ve nişan, yeniden eskiye.`} />
       <div className="wrap madalya-duzen">
         <nav className="madalya-dizin" aria-label="Madalyalar">

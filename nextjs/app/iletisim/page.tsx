@@ -6,7 +6,7 @@ export const metadata = { title: "Bana Ulaşın", description: "Haluk Bayraktar'
 export default function Page() {
   return (
     <>
-      <SayfaBas ust="İletişim" baslik="Bana Ulaşın" giris="Mesajınızı aşağıdaki formla iletebilirsiniz." />
+      <SayfaBas ust="İletişim" baslik="Bana ulaşın" giris="Mesajınızı aşağıdaki formla iletebilirsiniz." gorsel="/images/kapak/iletisim.jpg" />
       <div className="wrap iletisim-duzen">
         <IletisimFormu />
         <aside className="iletisim-yan">
