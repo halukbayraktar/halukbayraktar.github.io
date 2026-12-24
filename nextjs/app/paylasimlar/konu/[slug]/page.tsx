@@ -1,5 +1,6 @@
 import { GorselDuzelt, SayfaBas } from "@/components/Bits";
 import { BlogYan, YilliAkis } from "@/components/Blog";
+import DevamiAc from "@/components/DevamiAc";
 import { konular, tweetsYeni } from "@/lib/data";
 
 export const dynamicParams = false;
@@ -21,6 +22,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <BlogYan konu={slug} />
       </div>
       <GorselDuzelt />
+      <DevamiAc />
     </>
   );
 }
