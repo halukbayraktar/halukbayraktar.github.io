@@ -1,10 +1,11 @@
 import { Baslik } from "@/components/Bits";
 import EserGrid from "@/components/EserGrid";
 import Galeri from "@/components/Galeri";
+import AniSecki from "@/components/AniSecki";
 import AniDefteri from "@/components/AniDefteri";
 import YtOynat from "@/components/YtOynat";
 import { Kapak, OzBas, galeriListesi } from "@/components/Ozdemir";
-import { ESER_TURLERI, eserler, ilkParagraflar, include, izlenme, videolar } from "@/lib/data";
+import { ESER_TURLERI, aniSecki, eserler, ilkParagraflar, include, izlenme, videolar } from "@/lib/data";
 
 export const metadata = { title: "Özdemir Bayraktar", description: "Özdemir Bayraktar (1 Şubat 1949 – 18 Ekim 2021) · Bu Dünyadan Bir Akıncı Geçti" };
 
@@ -62,6 +63,14 @@ export default function Page() {
           <Baslik ust="Onun adına" baslik="Adını yaşatan eserler" href="/ozdemir-bayraktar/eserler/" linkYazi={`Tüm eserleri gör (${E.length})`} />
           <p className="bolum-giris">Özdemir Bayraktar&apos;ın adı bugün okullarda, bilim merkezlerinde, atölyelerde ve gençlerin buluştuğu yerlerde yaşıyor.</p>
           <EserGrid eserler={E.slice(0, 4)} turler={ESER_TURLERI} tekSira />
+        </div>
+      </section>
+
+      <section className="bolum" id="gozunden">
+        <div className="wrap">
+          <Baslik baslik="Onu tanıyanların gözünden" />
+          <p className="bolum-giris">Taziye defterine ve belgeselin altına yazılan hatıralardan.</p>
+          <AniSecki liste={aniSecki()} foto="/ozdemir-bayraktar/galeri/037-img_8608.jpg" />
         </div>
       </section>
 

@@ -12,3 +12,7 @@ Sunucu (halukbayraktar.com) kurulumu:
 
 Koruma: bağlantı içeren yorum reddedilir, IP başına 10 dakikada 5 / günde 30 yorum, bot tuzağı alanı.
 Yorum silme: `POST /api/yorum/sil {"id":..,"anahtar":..}` (yorum gizlenir, veritabanında kalır).
+
+Anı Defteri: `/ozdemir-bayraktar/ani-defteri/` sayfasındaki "Siz de bir anı bırakın" formu da bu servisi kullanır.
+Bu kayıtlar `000-ani-defteri.jpg` adıyla saklanır; servis dosyanın varlığını denetlediği için
+`ozdemir-bayraktar/galeri/000-ani-defteri.jpg` silinmemelidir (galeride görünmez, listesi `_data/ozdemir_galeri.yml`).

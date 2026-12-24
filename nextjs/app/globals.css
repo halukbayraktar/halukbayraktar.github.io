@@ -957,6 +957,34 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.005em; }
 .alt-ust { grid-template-columns: 1.4fr repeat(4, minmax(0, 1fr)); }
 @media (max-width: 1100px) { .alt-ust { grid-template-columns: 1fr 1fr; } }
 
+/* ---------- Anı Defteri ---------- */
+.secki-ani { margin: 0; }
+.secki-ani blockquote { margin: 0 0 18px; font: 600 25px/1.32 var(--serif); color: var(--ink); text-wrap: pretty; font-variant-numeric: lining-nums; }
+.secki-ani figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; font-size: 14px; color: var(--mute); }
+.secki-ani figcaption b { font-weight: 500; color: var(--ink); }
+.secki-ani button, .mesaj-devam { font: 500 14px var(--sans); color: var(--acc); background: none; border: 0; border-bottom: 1px solid; padding: 0 0 1px; cursor: pointer; }
+.secki-ani button { margin-left: auto; }
+.secki-ani button:hover, .mesaj-devam:hover { color: var(--ink); }
+.secki-ani.bas { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: center; margin-bottom: 64px; }
+.secki-ani.bas img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.secki-ani.bas blockquote { font-size: clamp(28px, 3vw, 42px); line-height: 1.2; margin-bottom: 28px; }
+.secki-iki { display: grid; grid-template-columns: 1fr 1fr; gap: 0 64px; }
+.secki-iki .secki-ani { padding: 28px 0 32px; border-top: 1px solid var(--line); }
+.secki-ani .anlatim { margin: 0 0 16px; color: var(--body); font-size: 17px; }
+.secki-tam { margin: 0 0 18px; padding-top: 16px; border-top: 1px solid var(--line); font: 400 16.5px/1.7 var(--sans); color: var(--body); white-space: pre-line; overflow-wrap: anywhere; }
+
+.ani-defteri > .ani-git { margin-right: 12px; }
+.ani-birak { margin-bottom: 56px; padding-bottom: 48px; border-bottom: 1px solid var(--line); }
+.ani-birak h2 { font-size: 34px; }
+.ani-birak > p { max-width: 36em; margin: 12px 0 24px; color: var(--body); }
+.ani-form { max-width: none; }
+.ani-form label small { justify-self: end; font-size: 13px; color: var(--mute); font-variant-numeric: tabular-nums; }
+@media (max-width: 960px) {
+  .secki-ani.bas { grid-template-columns: minmax(0, 1fr); gap: 28px; margin-bottom: 40px; }
+  .secki-ani.bas img { aspect-ratio: 4 / 3; object-position: 50% 32%; }
+  .secki-iki { grid-template-columns: minmax(0, 1fr); }
+  .secki-ani blockquote { font-size: 23px; }
+}
 /* Marka: Haluk'un Kamarası büyük ve kalın, yanında küçük "Haluk Bayraktar kişisel sayfası" */
 .marka { align-items: center; gap: 18px; }
 .marka-ana { font: 700 36px/1 var(--serif); letter-spacing: -.01em; white-space: nowrap; color: inherit; }
