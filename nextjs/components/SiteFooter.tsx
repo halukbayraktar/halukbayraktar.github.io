@@ -5,7 +5,7 @@ export default function SiteFooter() {
       <div className="wrap genis">
         <div className="alt-ust">
           <div className="alt-marka">
-            <a className="marka" href="/"><span className="marka-ad">Haluk Bayraktar</span><span className="marka-alt">Haluk&apos;un Kamarası</span></a>
+            <a className="marka" href="/"><span className="marka-ana">Haluk&apos;un Kamarası</span><span className="marka-kucuk">Haluk Bayraktar kişisel sayfası</span></a>
             <p>Teknoloji, havacılık, hayal, emek ve tutku.</p>
             <nav className="sosyal" aria-label="Sosyal medya">
               <a href="https://x.com/haluk" title="X (Twitter) · @haluk" aria-label="X" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.9-6.4L6.3 22H3.2l7.3-8.3L1 2h6.4l4.4 5.8L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z" /></svg></a>

@@ -21,9 +21,9 @@ export default function SiteHeader() {
   return (
     <header className="site-header">
       <div className="bar">
-        <a className="marka" href="/" aria-label="Haluk Bayraktar, ana sayfa">
-          <span className="marka-ad">Haluk Bayraktar</span>
-          <span className="marka-alt">Haluk&apos;un Kamarası</span>
+        <a className="marka" href="/" aria-label="Haluk'un Kamarası, ana sayfa">
+          <span className="marka-ana">Haluk&apos;un Kamarası</span>
+          <span className="marka-kucuk">Haluk Bayraktar kişisel sayfası</span>
         </a>
         <nav className="site-nav" aria-label="Ana menü">
           {NAV.map(([href, ad, b]) => (
