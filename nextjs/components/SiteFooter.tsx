@@ -34,6 +34,7 @@ export default function SiteFooter() {
             <a href="/ozdemir-bayraktar/onsoz/">Kitap ve önsöz</a>
             <a href="/ozdemir-bayraktar/#belgesel">Belgesel</a>
             <a href="/ozdemir-bayraktar/eserler/">Adını yaşatan eserler</a>
+            <a href="/ozdemir-bayraktar/onu-taniyanlar/">Onu tanıyanların gözünden</a>
             <a href="/ozdemir-bayraktar/ani-defteri/">Anı Defteri</a>
           </nav>
           <nav className="alt-sutun" aria-label="İletişim">

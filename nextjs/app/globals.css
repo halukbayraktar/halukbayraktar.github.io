@@ -994,3 +994,4 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.005em; }
 .site-footer .marka-kucuk { border: 0; padding: 0; color: rgba(247, 241, 232, .65); }
 @media (max-width: 900px) { .site-header .marka { flex-direction: column; align-items: flex-start; gap: 6px; } .site-header .marka-kucuk { border: 0; padding: 0; } }
 @media (max-width: 600px) { .marka-ana { font-size: 28px; } .marka-kucuk { font-size: 10px; letter-spacing: .12em; } }
+.ani-dugme { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
