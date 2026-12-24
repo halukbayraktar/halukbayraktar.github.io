@@ -1,10 +1,10 @@
 import { Baslik } from "@/components/Bits";
 import EserGrid from "@/components/EserGrid";
 import Galeri from "@/components/Galeri";
-import AniDefteri from "@/components/AniDefteri";
+import AniSecki from "@/components/AniSecki";
 import YtOynat from "@/components/YtOynat";
 import { Kapak, OzBas, galeriListesi } from "@/components/Ozdemir";
-import { ESER_TURLERI, eserler, ilkParagraflar, include, izlenme, videolar } from "@/lib/data";
+import { ESER_TURLERI, aniSayilari, aniSecki, eserler, ilkParagraflar, include, izlenme, videolar } from "@/lib/data";
 
 export const metadata = { title: "Özdemir Bayraktar", description: "Özdemir Bayraktar (1 Şubat 1949 – 18 Ekim 2021) · Bu Dünyadan Bir Akıncı Geçti" };
 
@@ -12,6 +12,7 @@ export default function Page() {
   const E = eserler();
   const B = videolar().find((v) => v.id === "pwqI5OOc5EA");
   const G = galeriListesi();
+  const A = aniSayilari();
   return (
     <>
       <section className="oz-hero">
@@ -67,9 +68,13 @@ export default function Page() {
 
       <section className="bolum" id="ani-defteri">
         <div className="wrap">
-          <Baslik ust="Özdemir Bayraktar" baslik="Anı Defteri" href="/ozdemir-bayraktar/ani-defteri/" linkYazi="Tümünü oku" />
-          <p className="bolum-giris">Vefatının ardından yazılan mesajlardan son ikisi.</p>
-          <AniDefteri ozet />
+          <Baslik baslik="Anı Defteri" />
+          <p className="bolum-giris">Onu tanıyanların anlattıklarından ve vefatının ardından yazılanlardan.</p>
+          <AniSecki liste={aniSecki().slice(0, 3)} foto="/ozdemir-bayraktar/galeri/037-img_8608.jpg" />
+          <div className="ani-dugme">
+            <a className="btn" href="/ozdemir-bayraktar/ani-defteri/#ani-birak">Siz de bir anı bırakın</a>
+            <a className="btn cizgi" href="/ozdemir-bayraktar/ani-defteri/">Tümünü oku ({(A.taziye + A.youtube).toLocaleString("tr")} mesaj)</a>
+          </div>
         </div>
       </section>
     </>

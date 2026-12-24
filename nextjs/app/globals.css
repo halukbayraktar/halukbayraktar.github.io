@@ -546,7 +546,7 @@ dialog::backdrop { background: rgba(10, 9, 7, .88); }
 .mesaj figcaption b { color: var(--ink); font-weight: 500; }
 .mesaj-foto { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; text-decoration: none; font-size: 13px; color: var(--acc); }
 .mesaj-foto img { width: 52px; height: 52px; object-fit: cover; }
-.ad-daha, .ani-defteri > .btn { margin-top: 20px; }
+.ad-daha { margin-top: 20px; }
 .ad-kaynak { margin-top: 14px; font-size: 14px; }
 .ad-bos { color: var(--mute); }
 @media (max-width: 640px) { .ad-arac { flex-direction: column; } }
@@ -956,3 +956,49 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.005em; }
 @media (max-width: 600px) { .alt-ust { grid-template-columns: 1fr 1fr; } }
 .alt-ust { grid-template-columns: 1.4fr repeat(4, minmax(0, 1fr)); }
 @media (max-width: 1100px) { .alt-ust { grid-template-columns: 1fr 1fr; } }
+
+/* ---------- Anı Defteri ---------- */
+.secki-ani { margin: 0; }
+.secki-ani blockquote { margin: 0 0 18px; font: 600 25px/1.32 var(--serif); color: var(--ink); text-wrap: pretty; font-variant-numeric: lining-nums; }
+.secki-ani blockquote.tam { font: 400 17px/1.7 var(--sans); color: var(--body); white-space: pre-line; }
+.secki-ani figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; font-size: 14px; color: var(--mute); }
+.secki-ani figcaption b { font-weight: 500; color: var(--ink); }
+.secki-ani button, .mesaj-devam { font: 500 14px var(--sans); color: var(--acc); background: none; border: 0; border-bottom: 1px solid; padding: 0 0 1px; cursor: pointer; }
+.secki-ani button { margin-left: auto; }
+.secki-ani button:hover, .mesaj-devam:hover { color: var(--ink); }
+.secki-ani.bas { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: center; margin-bottom: 64px; }
+.secki-ani.bas img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.secki-ani.bas blockquote:not(.tam) { font-size: clamp(28px, 3vw, 42px); line-height: 1.2; margin-bottom: 28px; }
+.secki-iki { display: grid; grid-template-columns: 1fr 1fr; gap: 0 64px; }
+.secki-iki .secki-ani { padding: 28px 0 32px; border-top: 1px solid var(--line); }
+.ani-dugme { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+
+.ani-birak { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: start; }
+.ani-birak > div > p { max-width: 30em; margin-top: 20px; color: var(--body); }
+.ani-form { max-width: none; }
+.ani-form input, .ani-form textarea { background: var(--paper); }
+.ani-form label small { justify-self: end; font-size: 13px; color: var(--mute); font-variant-numeric: tabular-nums; }
+
+.defter { display: grid; grid-template-columns: 270px minmax(0, 760px); gap: 72px; align-items: start; }
+.defter-yan { position: sticky; top: 24px; }
+.defter-yan .b-baslik { font-size: 34px; margin-bottom: 20px; }
+.defter-yan button { display: flex; justify-content: space-between; gap: 12px; width: 100%; text-align: left; font: 400 15px/1.4 var(--sans); color: var(--body); background: none; border: 0; padding: 7px 0; cursor: pointer; }
+.defter-yan button span { color: var(--mute); font-size: 13.5px; font-variant-numeric: tabular-nums; }
+.defter-yan button:hover { color: var(--acc); }
+.defter-yan button.on { color: var(--ink); font-weight: 600; }
+.defter-kaynak button { font-size: 16.5px; padding: 11px 0; border-top: 1px solid var(--line); }
+.defter-konu { padding-top: 14px; border-top: 1px solid var(--line); }
+.defter .ad-arac { margin: 0 0 20px; }
+.defter .mesaj blockquote { white-space: pre-line; overflow-wrap: anywhere; }
+.defter .mesaj blockquote.kisa { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 9; overflow: hidden; }
+.mesaj-devam { margin-bottom: 12px; }
+@media (max-width: 960px) {
+  .secki-ani.bas, .ani-birak, .defter { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .secki-ani.bas { margin-bottom: 40px; }
+  .secki-ani.bas img { aspect-ratio: 4 / 3; object-position: 50% 32%; }
+  .secki-iki { grid-template-columns: minmax(0, 1fr); }
+  .secki-ani blockquote { font-size: 23px; }
+  .defter-yan { position: static; min-width: 0; }
+  .defter-konu { display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; padding: 8px 0; border-bottom: 1px solid var(--line); }
+  .defter-konu button { width: auto; flex: none; white-space: nowrap; }
+}
