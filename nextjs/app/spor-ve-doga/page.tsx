@@ -32,7 +32,7 @@ export default function Page() {
   ];
   return (
     <>
-      <SayfaBas geri={["/ozgecmis/", "Hikâyem"]} baslik="Spor ve doğa" gorsel="/paylasimlar/img/1962080855146234075-Gzq2CpQW4AAQYNP.jpg"
+      <SayfaBas geri={["/hikayem/", "Hikâyem"]} baslik="Spor ve doğa" gorsel="/paylasimlar/img/1962080855146234075-Gzq2CpQW4AAQYNP.jpg"
         giris="Koşu, açık su, bisiklet ve patika. Denizde, ormanda ve dağda geçen yılların kısa özeti." />
       <div className="wrap spor">
         <section className="spor-ozet" aria-label={`${Y[Y.length - 1].yil}–${Y[0].yil} toplamı`}>

@@ -15,7 +15,7 @@ export default function SiteFooter() {
           </div>
           <nav className="alt-sutun" aria-label="Bölümler">
             <h2>Bölümler</h2>
-            <a href="/ozgecmis/">Hikâyem</a>
+            <a href="/hikayem/" className="hakkinda-link">Hikâyem</a>
             <a href="/makaleler/">Fikirler ve notlar</a>
             <a href="/paylasimlar/">Paylaşımlar</a>
             <a href="/gorsel-yayinlar/">Konuşmalar ve belgeseller</a>
@@ -31,6 +31,8 @@ export default function SiteFooter() {
           <nav className="alt-sutun" aria-label="İletişim">
             <h2>İletişim</h2>
             <a href="/iletisim/">Bana ulaşın</a>
+            <a href="/ozgecmis/" className="ozgecmis-link">Özgeçmiş</a>
+            <a href="/en/story/" lang="en" translate="no" className="notranslate">My story (English)</a>
             <a href="/en/profile/" lang="en" translate="no" className="notranslate">English profile</a>
           </nav>
         </div>

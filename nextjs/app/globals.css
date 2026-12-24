@@ -872,3 +872,34 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.005em; }
   .spor-ozet nav { grid-column: 1 / -1; margin: 0; }
 }
 @media (max-width: 600px) { .spor-et { grid-template-columns: 1fr; gap: 16px; } .spor-yil h2 { font-size: 34px; } }
+
+/* ---------- Hikâyem ---------- */
+.hikaye { display: grid; grid-template-columns: 210px minmax(0, 720px); gap: 80px; justify-content: center; align-items: start; }
+.hikaye-dizin { position: sticky; top: 32px; padding-top: 6px; }
+.hikaye-dizin nav { border-left: 1px solid var(--line); padding-left: 18px; margin-bottom: 28px; }
+.hikaye-dizin nav a { display: block; padding: 5px 0; font-size: 14px; line-height: 1.4; color: var(--mute); text-decoration: none; }
+.hikaye-dizin nav a:hover { color: var(--acc); }
+.hikaye .govde h2, .hikaye .govde h3 { font-variant-numeric: lining-nums; }
+.hikaye .govde h2 { font-size: 40px; line-height: 1.12; margin: 72px 0 18px; scroll-margin-top: 24px; }
+.hikaye .govde h2:first-child { margin-top: 0; }
+.hikaye .govde h3 { font-size: 27px; margin: 38px 0 10px; }
+.hikaye .govde ul { list-style: none; margin: 0 0 1.4em; padding: 0; }
+.hikaye .govde li { padding: 13px 0; border-top: 1px solid var(--line); }
+.hikaye .govde li:last-child { border-bottom: 1px solid var(--line); }
+.hikaye .govde li strong { color: var(--ink); font-weight: 600; }
+.hikaye .govde blockquote { font: italic 500 27px/1.4 var(--serif); border-left-color: var(--gold); margin: 1.3em 0; }
+.hikaye .govde figure { margin: 34px 0; }
+.hikaye .govde figure img { width: 100%; margin: 0; }
+.hikaye .govde figure.dikey img { width: auto; max-height: 560px; }
+.hikaye-ek { display: flex; flex-wrap: wrap; gap: 14px 32px; margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--line); }
+.hikaye-ek a { font-size: 15.5px; }
+@media (max-width: 1080px) {
+  .hikaye { grid-template-columns: minmax(0, 720px); gap: 32px; }
+  .hikaye-dizin { position: static; padding: 0; }
+  .hikaye-dizin nav { display: none; }
+}
+@media (max-width: 720px) {
+  .hikaye .govde h2 { font-size: 32px; margin-top: 52px; }
+  .hikaye .govde blockquote { font-size: 23px; }
+}
+@media print { .hikaye { display: block; } .hikaye-dizin, .hikaye-ek { display: none; } .hikaye .govde figure { break-inside: avoid; } }
