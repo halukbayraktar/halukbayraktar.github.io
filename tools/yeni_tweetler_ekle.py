@@ -3,7 +3,8 @@
 
 Kullanım: python3 tools/yeni_tweetler_ekle.py yeni.json
 yeni.json: [{"id": "...", "date": "2026-11-30T10:00:00.000Z", "text": "...",
-             "media": ["G1abc..."], "fmt": ["jpg"], "video": false}, ...]
+             "media": ["G1abc..."], "fmt": ["jpg"], "video": false,
+             "kapak": "https://pbs.twimg.com/...jpg"}, ...]   (kapak: videonun poster adresi, soru işaretinden öncesi)
 Görselleri derleme sırasında tools/tweet_gorsel_indir.py X'ten depoya (paylasimlar/img/) indirir.
 Videolar sunucuda tutulur (halukbayraktar.com/video/tw/, tools/sunucu_tweet_medya.py).
 Başlık önermek için _data/paylasim_basliklari.yml dosyasına "id": "başlık" eklenir.
@@ -58,6 +59,8 @@ for t in json.load(open(sys.argv[1], encoding="utf-8")):
     if kaynak != "x":
         mevcut[-1]["kaynak"] = kaynak
         mevcut[-1]["video"] = False
+    if t.get("video") and t.get("kapak"):
+        mevcut[-1]["kapak"] = t["kapak"].split("?")[0].removesuffix(".jpg") + ".jpg"
     if t.get("text"):
         imzalar.add(imza(html.escape(t["text"])))
     if xm:

@@ -1,0 +1,133 @@
+# Paylaşımlardaki ince etiketler. Site derlenirken her paylaşım bu kelimelerle taranır; yeni paylaşımlar da kendiliğinden etiketlenir.
+# esle: aranan kelimeler (küçük harf ve Türkçe karaktersiz yazılır; sondaki * kelimenin devam edebileceğini gösterir, @ hesap adıdır)
+# haric: eşleşmeden önce metinden çıkarılan ifadeler. En az 3 paylaşımda geçmeyen etiket gösterilmez.
+# yayinda: false olan grup sitede görünmez.
+- grup: Kişiler
+  yayinda: false
+  etiketler:
+    - { slug: ozdemir-bayraktar, ad: Özdemir Bayraktar, esle: [ozdemir bayraktar, ozdemir bey, ozdemir abi, babam, babami, babamin, babamiz, babamizi, babamizin], haric: [ozdemir bayraktar bilim*, ozdemir bayraktar havacilik*, ozdemir bayraktar milli*] }
+    - { slug: selcuk-bayraktar, ad: Selçuk Bayraktar, esle: [selcuk bayraktar, "@selcuk"] }
+    - { slug: nuri-demirag, ad: Nuri Demirağ, esle: [demirag] }
+    - { slug: vecihi-hurkus, ad: Vecihi Hürkuş, esle: [vecihi hurkus] }
+    - { slug: ataturk, ad: Mustafa Kemal Atatürk, esle: [mustafa kemal, ataturk], haric: [ataturk havaliman*, ataturk kultur*] }
+    - { slug: recep-tayyip-erdogan, ad: Recep Tayyip Erdoğan, esle: [tayyip erdogan, "@rterdogan", cumhurbaskanimiz, cumhurbaskanimizin, cumhurbaskanimiza], haric: [merhum cumhurbaskanimiz] }
+    - { slug: mehmet-fatih-kacir, ad: Mehmet Fatih Kacır, esle: [fatih kacir, "@mfatihkacir"] }
+    - { slug: mustafa-varank, ad: Mustafa Varank, esle: [varank, "@varank"] }
+    - { slug: hasan-mandal, ad: Hasan Mandal, esle: [hasan mandal, "@profhasanmandal"] }
+    - { slug: alper-gezeravci, ad: Alper Gezeravcı, esle: [gezeravci] }
+    - { slug: volodimir-zelenski, ad: Volodimir Zelenski, esle: [zelensk*, "@zelenskyyua"] }
+    - { slug: necmettin-erbakan, ad: Necmettin Erbakan, esle: [erbakan] }
+    - { slug: ibrahim-bodur, ad: İbrahim Bodur, esle: [ibrahim bodur] }
+    - { slug: melih-gulova, ad: Şehit Yarbay Melih Gülova, esle: [gulova] }
+    - { slug: ali-babacan, ad: Ali Babacan, esle: [babacan] }
+    - { slug: kemal-kilicdaroglu, ad: Kemal Kılıçdaroğlu, esle: [kilicdaroglu, "@kilicdarogluk"] }
+- grup: Ürünler ve projeler
+  etiketler:
+    - { slug: bayraktar-tb2, ad: Bayraktar TB2, esle: [tb2] }
+    - { slug: bayraktar-tb3, ad: Bayraktar TB3, esle: [tb3] }
+    - { slug: taktik-iha, ad: Bayraktar Taktik İHA, esle: [tb1, bayraktar taktik*, taktik blok*] }
+    - { slug: akinci, ad: AKINCI, esle: [akinci], haric: [bir akinci gecti] }
+    - { slug: kizilelma, ad: KIZILELMA, esle: [kizilelma, kizil elma] }
+    - { slug: mini-iha, ad: Bayraktar Mini İHA, esle: [mini iha, bayraktar mini, mini insansiz*, gozcu] }
+    - { slug: malazgirt, ad: Malazgirt, esle: [malazgirt iha*, malazgirt bayraktar, malazgirt doner*, malazgirt] }
+    - { slug: kemankes, ad: KEMANKEŞ, esle: [kemankes] }
+    - { slug: toyca, ad: TOYCA, esle: [toyca*] }
+    - { slug: sivrisinek, ad: SİVRİSİNEK, esle: [sivrisinek] }
+    - { slug: k2, ad: K2 Kamikaze İHA, esle: [k2] }
+    - { slug: skydagger, ad: Skydagger ve FPV, esle: [skydagger, "@skydaggerdrones", fpv] }
+    - { slug: cakir, ad: ÇAKIR, esle: [cakir] }
+    - { slug: fergani, ad: Fergani Uzay ve Uluğ Bey, esle: [fergani, "@fergani", "@ferganispace_", frg100d4, ulug bey] }
+    - { slug: deneyap, ad: Deneyap Atölyeleri, esle: [deneyap*, "@deneyapturkiye"] }
+    - { slug: bilim-merkezleri, ad: Bilim merkezleri, esle: [bilim merkez*, bilim uskudar, "@bilimuskudar", bilim turkiye, bilim taskent, bilim kyiv, bilim biskek, bilim erzurum, kesif kampus*] }
+    - { slug: piaggio, ad: Piaggio Aerospace, esle: [piaggio, "@piaggioa"] }
+    - { slug: baykar-okullari, ad: Baykar okulları, esle: [baykar fen lisesi, "@baykarfenlisesi", "@baykar_mtal", baykar milli teknoloji mesleki*] }
+    - { slug: tcg-anadolu, ad: TCG Anadolu, esle: [tcg anadolu] }
+    - { slug: celik-kubbe, ad: ÇELİKKUBBE, esle: [celik kubbe, celikkubbe] }
+    - { slug: kaan, ad: KAAN, esle: [kaan] }
+    - { slug: gokturk, ad: Göktürk uyduları, esle: [gokturk*] }
+    - { slug: f-35, ad: F-35 ve F-16, esle: [f-35, f35, f-16, f16] }
+    - { slug: heron-predator, ad: Heron ve Predator, esle: [heron, heronlar, predator] }
+- grup: Ülkeler
+  etiketler:
+    - { slug: azerbaycan, ad: Azerbaycan, esle: [azerbaycan*, azerbaijan*, karabag*, susa, baku] }
+    - { slug: ukrayna, ad: Ukrayna, esle: [ukrayna*, ukrain*, kyiv, kiev] }
+    - { slug: filistin, ad: Filistin, esle: [filistin*, gazze*, palestin*, gaza, kudus*] }
+    - { slug: israil, ad: İsrail, esle: [israil*, israel*] }
+    - { slug: abd, ad: ABD, esle: [abd, amerika*, usa, american] }
+    - { slug: rusya, ad: Rusya, esle: [rusya*, russia*] }
+    - { slug: cin, ad: Çin, esle: [cin, cinli, china, chinese] }
+    - { slug: italya, ad: İtalya, esle: [italya*, italy, italian] }
+    - { slug: polonya, ad: Polonya, esle: [polonya*, poland, polish] }
+    - { slug: suriye, ad: Suriye, esle: [suriye*, syria*] }
+    - { slug: libya, ad: Libya, esle: [libya*] }
+    - { slug: katar, ad: Katar, esle: [katar, qatar] }
+    - { slug: suudi-arabistan, ad: Suudi Arabistan, esle: [suudi*, saudi] }
+    - { slug: kktc, ad: Kıbrıs ve KKTC, esle: [kktc, kibris*] }
+    - { slug: arnavutluk, ad: Arnavutluk, esle: [arnavutluk*, albania*, shqip*] }
+    - { slug: ozbekistan, ad: Özbekistan, esle: [ozbekistan*, taskent, semerkant] }
+    - { slug: kirgizistan, ad: Kırgızistan, esle: [kirgiz*, biskek] }
+    - { slug: burkina-faso, ad: Burkina Faso, esle: [burkina*] }
+    - { slug: afrika, ad: Afrika, esle: [afrika*, africa*] }
+    - { slug: almanya, ad: Almanya, esle: [almanya*, german*, berlin] }
+    - { slug: ingiltere, ad: İngiltere, esle: [ingiltere*, birlesik krallik*, ingiliz, uk, london, londra] }
+    - { slug: fransa, ad: Fransa, esle: [fransa*, france] }
+    - { slug: romanya, ad: Romanya, esle: [romanya*, romania*] }
+    - { slug: japonya, ad: Japonya, esle: [japonya*, japan*] }
+    - { slug: hindistan, ad: Hindistan, esle: [hindistan*, india*] }
+    - { slug: iran, ad: İran, esle: [iran, iranli] }
+    - { slug: irak, ad: Irak, esle: [irak] }
+- grup: Etkinlikler
+  etiketler:
+    - { slug: teknofest-2018, ad: TEKNOFEST 2018, esle: [teknofest 2018], yil: 2018, yilEsle: [teknofest] }
+    - { slug: teknofest-2019, ad: TEKNOFEST 2019, esle: [teknofest 2019], yil: 2019, yilEsle: [teknofest] }
+    - { slug: teknofest-2020, ad: TEKNOFEST 2020, esle: [teknofest 2020], yil: 2020, yilEsle: [teknofest] }
+    - { slug: teknofest-2021, ad: TEKNOFEST 2021, esle: [teknofest 2021], yil: 2021, yilEsle: [teknofest] }
+    - { slug: teknofest-2022, ad: TEKNOFEST 2022, esle: [teknofest 2022, teknofest karadeniz, teknofest az*], yil: 2022, yilEsle: [teknofest] }
+    - { slug: teknofest-2023, ad: TEKNOFEST 2023, esle: [teknofest 2023], yil: 2023, yilEsle: [teknofest] }
+    - { slug: teknofest-2024, ad: TEKNOFEST 2024, esle: [teknofest 2024, teknofest akdeniz], yil: 2024, yilEsle: [teknofest] }
+    - { slug: teknofest-2025, ad: TEKNOFEST 2025, esle: [teknofest 2025], yil: 2025, yilEsle: [teknofest] }
+    - { slug: teknofest-2026, ad: TEKNOFEST 2026, esle: [teknofest 2026, teknofest guneydogu], yil: 2026, yilEsle: [teknofest] }
+    - { slug: saha-expo, ad: SAHA EXPO, esle: [saha expo*, sahaexpo*, "@sahaexpo", saha 2026, saha 2028, saha 2024] }
+    - { slug: idef, ad: IDEF, esle: [idef*] }
+    - { slug: iac, ad: Uluslararası Astronotik Kongresi, esle: [iac*, uluslararasi astronotik*, international astronautical*] }
+    - { slug: robocup, ad: RoboCup 2011, esle: [robocup*, robo cup*] }
+    - { slug: take-off, ad: Take Off, esle: [take off, takeoff] }
+    - { slug: efes, ad: EFES Tatbikatı, esle: [efes 20*, efes20*, efes tatbikat*] }
+    - { slug: ramazan, ad: Ramazan ve bayramlar, esle: [ramazan*, kadir gecesi, kurban bayram*, bayraminiz*, iftar*] }
+    - { slug: milli-bayramlar, ad: Milli bayramlar, esle: [30 agustos*, 29 ekim*, 19 mayis*, 23 nisan*, cumhuriyet bayram*, zafer bayram*, cumhuriyetimizin*] }
+    - { slug: 15-temmuz, ad: 15 Temmuz, esle: [15 temmuz*, darbe*, turkey united, coup, demokrasi*], haric: ["11-15 temmuz"] }
+- grup: Alt konular
+  etiketler:
+    - { slug: yerli-ve-milli, ad: Yerli ve milli üretim, esle: [yerli, yerlilik*, millilik*, millilesme*, yerlilesme*, ozgun*, disa bagimli*, bagimsizlig*, tam bagimsiz*] }
+    - { slug: milli-teknoloji-hamlesi, ad: Milli Teknoloji Hamlesi, esle: [milli teknoloji hamle*] }
+    - { slug: ihracat, ad: İhracat, esle: [ihracat*, ihrac, export*] }
+    - { slug: yapay-zeka, ad: Yapay zekâ ve otonomi, esle: [yapay zeka*, artificial intelligence, otonom*, autonomous] }
+    - { slug: motor, ad: Motor teknolojileri, esle: [motor, motoru*, motorlar*, motorun*, turbin*, engine*] }
+    - { slug: cip-elektronik, ad: Çip ve elektronik, esle: [cip, yonga*, transistor*, elektronik*, islemci*, arduino, raspberry pi, moore] }
+    - { slug: yazilim, ad: Yazılım, esle: [yazilim*, kodlama*, software, acik kaynak*, open source, ubuntu, linux, windows, firmware, siber*] }
+    - { slug: robotik, ad: Robotik, esle: [robot*, humanoid*] }
+    - { slug: telefon-ve-cihazlar, ad: Telefon ve cihazlar, esle: [iphone*, ipad*, ios, android, jailbreak*, tablet*, apple, samsung, nokia, blackberry] }
+    - { slug: sosyal-medya, ad: İnternet ve sosyal medya, esle: [twitter*, facebook*, whatsapp*, telegram*, instagram*, nsosyal*, "@youtube", google*, internet*] }
+    - { slug: girisimcilik, ad: Girişimcilik, esle: [girisim*, startup*, start-up*, entrepreneur*, t3 girisim*] }
+    - { slug: egitim, ad: Eğitim ve burs, esle: [egitim*, burs, bursu*, burslar*, universite*, ogrenci*, okul*, lise*, ogretmen*] }
+    - { slug: arge, ad: Ar-Ge ve mühendislik, esle: [ar-ge*, arge*, muhendis*, inovasyon*, innovation*, tasarim*] }
+    - { slug: sanayi-ve-uretim, ad: Sanayi ve üretim, esle: [sanayi, sanayici*, sanayimiz*, sanayinin, imalat*, fabrika*, uretim*, kumelen*] }
+    - { slug: ekonomi, ad: Ekonomi, esle: [ekonomi*, enflasyon*, cari acik*, dolar, faiz*, butce*, yatirim*] }
+    - { slug: ham-madde-enerji, ad: Enerji ve kritik madenler, esle: [nukleer*, enerji*, reaktor*, nadir element*, nadir metal*, nadir toprak*, petrol*, bor, dogalgaz*] }
+    - { slug: havacilik-tarihi, ad: Havacılık tarihi, esle: [demirag, hurkus, vecihi*, tomtas, havacilik tarih*, ucak fabrika*, tayyare*, gok okulu, osmanli hava*] }
+    - { slug: tarih, ad: Tarih, esle: [osmanli*, fatih sultan*, selcuklu*, canakkale zafer*, kurtulus savas*, malazgirt*, mimar sinan, abdulhamid han*, ayasofya*, istiklal*] }
+    - { slug: savunma-politikasi, ad: Savunma ve strateji, esle: [nato*, ambargo*, savunma butce*, caydirici*, mavi vatan*, hava savunma*, muharebe*, doktrin*, jeopolitik*, strateji*] }
+    - { slug: teror, ad: Terörle mücadele, esle: [teror*, pkk*, afrin, sirnak*, hakkari*, gabar*, cudi*] }
+    - { slug: iftiralar, ad: İftira ve cevaplar, esle: [iftira*, yalan*, dezenformasyon*, carpit*, tekzip*] }
+    - { slug: sehitler, ad: Şehitlerimiz, esle: [sehit*, sehid*] }
+    - { slug: deprem, ad: Deprem, esle: [deprem*, earthquake*, konteyner kent*, konut seferberlig*] }
+    - { slug: saglik-pandemi, ad: Sağlık ve pandemi, esle: [covid*, korona*, kovid*, pandemi*, solunum cihaz*, asi karsit*, saglik*, kalp*] }
+    - { slug: yuzme, ad: Yüzme, esle: [yuzme*, yuzerek*, yuzucu*, kulac*, swim*] }
+    - { slug: kosu-bisiklet, ad: "Koşu, bisiklet ve triatlon", esle: [kosu, kosmaya*, kostuk*, maraton*, triatlon*, triathlon*, pedal*, bisiklet*, trail, ultra*, 2 kita*, 2kita*] }
+    - { slug: mac-ve-takimlar, ad: Maçlar ve takımlar, esle: [mac, maci*, futbol*, basketbol*, euroleague*, voleybol*, fenerbahce*, sampiyon*, 12 dev adam, bizim cocuklar] }
+    - { slug: istanbul, ad: İstanbul ve Sarıyer, esle: [bogaz, bogazi*, sariyer*, garipce*, topkapi*, uskudar*, trafik*] }
+    - { slug: doga-ve-deniz, ad: Doğa ve deniz, esle: [deniz, denizi*, denizde*, balik*, orman*, ruzgar*, yelken*, dag, daglar*, vadi*, hava durumu] }
+    - { slug: kitap-ve-kultur, ad: Kitap ve kültür, esle: [kitap*, kitab*, siir*, belgesel*, tiyatro*, muzik*, film*, sergi*] }
+    - { slug: hayata-dair, ad: Hayata dair, esle: [hayat, hayatta*, hayatin*, hayatim*, insan, insanoglu*, basari*, sabir*, tecrube*, baba, evlat*, dua*] }
+    - { slug: yayin-ve-soylesi, ad: Yayın ve söyleşiler, esle: [canli yayin*, yayin*, roportaj*, soylesi*, programinda*, radyo*, "@haberturktv", "@teke_tek", interview*, webinar*, panel*] }
+    - { slug: basindan, ad: Basından, basin: true, esle: [haberi, "@hurriyet", "@milliyetcomtr", "@zamancomtr", daily sabah, haberturk, hurriyet, milliyet] }

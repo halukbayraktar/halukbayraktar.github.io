@@ -13,7 +13,7 @@ function yml<T>(name: string): T {
 
 export type Tweet = {
   id: string; date: string; year: number; html: string; images: string[];
-  video: boolean; url: string; type: string; konu: string; kaynak?: string; gun_yok?: boolean;
+  video: boolean; url: string; type: string; konu: string; kaynak?: string; gun_yok?: boolean; kapak?: string;
 };
 export type Yazi = {
   date: string; year: number; title: string; summary?: string; url: string;

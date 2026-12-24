@@ -33,10 +33,9 @@ export function SayfaBas({ ust, baslik, giris, geri, gorsel }: { ust?: string; b
   );
 }
 
-/** Yüklenemeyen tweet görsellerini kaldırır, videoları kapak yüklenince gösterir. */
+/** Yüklenemeyen gönderi görsellerini kaldırır (silinmiş YouTube videosunun 120 px'lik boş kapağı dahil). */
 export function GorselDuzelt() {
-  const js = `(function(){document.querySelectorAll('img[data-sil]').forEach(function(i){function s(){i.remove();}if(i.complete&&i.naturalWidth===0)s();else i.addEventListener('error',s);});
-document.querySelectorAll('img[data-goster]').forEach(function(i){function g(){i.parentNode.style.display='';}if(i.complete&&i.naturalWidth>0)g();else i.addEventListener('load',g);});})();`;
+  const js = `(function(){document.querySelectorAll('img[data-sil]').forEach(function(i){var k=i.closest('.by-kapak');function s(){(k||i).remove();}function b(){if(i.naturalWidth===0||(k&&i.naturalWidth<=120))s();}if(i.complete)b();else{i.addEventListener('load',b);i.addEventListener('error',s);}});})();`;
   return <script dangerouslySetInnerHTML={{ __html: js }} />;
 }
 
