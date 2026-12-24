@@ -97,3 +97,16 @@ export type Durak = { yil: string | number; etiket?: string; baslik: string; met
 export const kilometreTaslari = () => yml<Durak[]>("kilometre_taslari.yml");
 export const tarihYazi = (p: { date: string; year: number; gun_yok?: boolean }) =>
   p.gun_yok ? `${AYLAR[parseInt(p.date.slice(5, 7), 10)]} ${p.year}` : `${parseInt(p.date.slice(8, 10), 10)} ${AYLAR[parseInt(p.date.slice(5, 7), 10)]} ${p.year}`;
+
+export type SporYili = {
+  yil: number; baslik: string; ozet: string; not?: string;
+  toplam: {
+    aktivite: number; gun: number; saat: number; kosu: number; kosu_sayi: number; yuzme: number; yuzme_sayi: number;
+    bisiklet: number; bisiklet_sayi: number; kuvvet_sayi: number;
+  };
+  etkinlikler: {
+    tarih: string; ad: string; yer: string; tur: string; metin?: string; sonuc: [string, string][];
+    foto: string; konum?: string; paylasim: string;
+  }[];
+};
+export const spor = () => yml<SporYili[]>("spor.yml");

@@ -7,6 +7,7 @@ const NAV: [string, string, string][] = [
 const MENU: [string, string][] = [
   ["/", "Ana sayfa"],
   ["/ozgecmis/", "Hikâyem"],
+  ["/spor-ve-doga/", "Spor ve doğa"],
   ["/makaleler/", "Fikirler ve notlar"],
   ["/paylasimlar/", "Paylaşımlar"],
   ["/gorsel-yayinlar/", "Konuşmalar ve belgeseller"],
