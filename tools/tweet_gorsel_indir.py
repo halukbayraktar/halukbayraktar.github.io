@@ -15,8 +15,10 @@ for t in json.load(open(os.path.join(kok, "_data", "tweets.json"), encoding="utf
         if os.path.exists(p) or not re.fullmatch(r"[\w-]+\.(jpg|png|webp)", a):
             continue
         ad, tur = a.rsplit(".", 1)
+        istek = urllib.request.Request("https://pbs.twimg.com/media/%s?format=%s&name=medium" % (ad, tur),
+                                       headers={"User-Agent": "Mozilla/5.0"})  # varsayılan Python kimliğine 403 dönüyor
         try:
-            with urllib.request.urlopen("https://pbs.twimg.com/media/%s?format=%s&name=medium" % (ad, tur), timeout=60) as r:
+            with urllib.request.urlopen(istek, timeout=60) as r:
                 veri = r.read()
             open(p, "wb").write(veri)
             print("indi", a, len(veri))
