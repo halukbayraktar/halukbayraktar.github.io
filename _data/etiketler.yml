@@ -3,7 +3,6 @@
 # haric: eşleşmeden önce metinden çıkarılan ifadeler. En az 3 paylaşımda geçmeyen etiket gösterilmez.
 # yayinda: false olan grup sitede görünmez.
 - grup: Kişiler
-  yayinda: false
   etiketler:
     - { slug: ozdemir-bayraktar, ad: Özdemir Bayraktar, esle: [ozdemir bayraktar, ozdemir bey, ozdemir abi, babam, babami, babamin, babamiz, babamizi, babamizin], haric: [ozdemir bayraktar bilim*, ozdemir bayraktar havacilik*, ozdemir bayraktar milli*] }
     - { slug: selcuk-bayraktar, ad: Selçuk Bayraktar, esle: [selcuk bayraktar, "@selcuk"] }
@@ -19,8 +18,6 @@
     - { slug: necmettin-erbakan, ad: Necmettin Erbakan, esle: [erbakan] }
     - { slug: ibrahim-bodur, ad: İbrahim Bodur, esle: [ibrahim bodur] }
     - { slug: melih-gulova, ad: Şehit Yarbay Melih Gülova, esle: [gulova] }
-    - { slug: ali-babacan, ad: Ali Babacan, esle: [babacan] }
-    - { slug: kemal-kilicdaroglu, ad: Kemal Kılıçdaroğlu, esle: [kilicdaroglu, "@kilicdarogluk"] }
 - grup: Ürünler ve projeler
   etiketler:
     - { slug: bayraktar-tb2, ad: Bayraktar TB2, esle: [tb2] }
