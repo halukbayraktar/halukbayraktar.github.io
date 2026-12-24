@@ -1,5 +1,6 @@
 import { GorselDuzelt, SayfaBas } from "@/components/Bits";
 import { BlogYan, YilliAkis } from "@/components/Blog";
+import DevamiAc from "@/components/DevamiAc";
 import { etiketler } from "@/lib/etiket";
 
 export const dynamicParams = false;
@@ -20,6 +21,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <BlogYan etiket={slug} />
       </div>
       <GorselDuzelt />
+      <DevamiAc />
     </>
   );
 }
