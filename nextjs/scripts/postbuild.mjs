@@ -68,6 +68,20 @@ for (const [k, h] of yonler) {
   fs.writeFileSync(d, `<!DOCTYPE html><html lang="tr"><meta charset="utf-8"><title>Yönlendiriliyor…</title><link rel="canonical" href="${SITE}${h}"><meta http-equiv="refresh" content="0; url=${h}"><meta name="robots" content="noindex"><a href="${h}">Yönlendiriliyor…</a><script>location="${h}"</script></html>`);
 }
 
+// Elle yapılmış çeviriler: _data/ceviriler.yml → /dil/<kod>.json
+const ceviriler = yaml.load(fs.readFileSync(path.join(ROOT, "_data", "ceviriler.yml"), "utf8"));
+const DIL_KODLARI = ["en", "fr", "ar", "ru", "uk", "it", "ja", "id", "es"];
+fs.mkdirSync(path.join(OUT, "dil"), { recursive: true });
+for (const kod of DIL_KODLARI) {
+  const s = {};
+  for (const c of ceviriler) {
+    const deger = c.ayni ? c.tr : c[kod];
+    if (!deger) throw new Error(`ceviriler.yml: "${c.tr}" için ${kod} çevirisi yok.`);
+    s[c.tr.replace(/[\u2018\u2019]/g, "'")] = deger;
+  }
+  fs.writeFileSync(path.join(OUT, "dil", `${kod}.json`), JSON.stringify(s));
+}
+
 // sitemap.xml
 const adresler = [];
 (function tara(rel) {
