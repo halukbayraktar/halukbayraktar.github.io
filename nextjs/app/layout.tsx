@@ -43,6 +43,7 @@ const SCRIPT = `(function(){
   var h=document.querySelector('.site-header'),m=document.querySelector('.menu-btn');
   if(m)m.addEventListener('click',function(){var o=h.classList.toggle('acik');m.setAttribute('aria-expanded',o);document.body.classList.toggle('menu-acik',o);});
   function g(){h&&h.classList.toggle('golge',scrollY>8);}addEventListener('scroll',g,{passive:true});g();
+  var yk=document.querySelector('.yukari');if(yk){var ykG=function(){yk.classList.toggle('gorunur',scrollY>700&&document.documentElement.scrollHeight>innerHeight*2);};addEventListener('scroll',ykG,{passive:true});ykG();yk.onclick=function(){scrollTo({top:0,behavior:'smooth'});};}
   var yol=location.pathname;document.querySelectorAll('.site-nav a[data-bolum]').forEach(function(a){if(yol.indexOf(a.dataset.bolum)===0||(yol.indexOf('/en/story')===0&&a.dataset.bolum==='/hikayem'))a.classList.add('on');});
 })();`;
 
@@ -54,6 +55,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteHeader />
         <main id="icerik">{children}</main>
         <SiteFooter />
+        <button type="button" className="yukari" aria-label="Sayfanın başına dön" title="Başa dön">
+          <svg viewBox="0 0 16 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M8 19V2M2 8l6-6 6 6" /></svg>
+        </button>
         <div id="google_translate_element" hidden />
         <script dangerouslySetInnerHTML={{ __html: SCRIPT }} />
         <script data-goatcounter="https://halukbayraktar.goatcounter.com/count" async src="https://gc.zgo.at/count.js" />
