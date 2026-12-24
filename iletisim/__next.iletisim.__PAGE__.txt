@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/27-iy_t9p5aj7.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:"/_next/static/chunks/1u19kkvzbieek.js"
+b:I[99092,["$3","$a"],"default"]
+c:I[97367,["$3"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3"],"$12"]
+14:I[27201,["$3"],"IconMark"]
+:HL["/images/kapak/iletisim.jpg","image"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","header",null,{"className":"sayfa-kapak sayfa-bas fotolu","children":[["$","div",null,{"className":"sk-metin","children":["$undefined",["$","p",null,{"className":"sk-ust","children":"İletişim"}],["$","h1",null,{"children":"Bana ulaşın"}],["$","span",null,{"className":"altin-cizgi"}],["$","p",null,{"className":"kh-slogan","children":"Mesajınızı aşağıdaki formla iletebilirsiniz."}]]}],["$","div",null,{"className":"sk-foto","aria-hidden":"true","children":["$","img",null,{"src":"/images/kapak/iletisim.jpg","alt":""}]}]]}],["$","div",null,{"className":"wrap iletisim-duzen","children":[["$","$Lb",null,{}],["$","aside",null,{"className":"iletisim-yan","children":[["$","h2",null,{"children":"Sosyal medya"}],["$","a",null,{"href":"https://x.com/haluk","target":"_blank","rel":"noopener","children":"X · @haluk ↗"}],["$","a",null,{"href":"https://nsosyal.com/halukbayraktar","target":"_blank","rel":"noopener","children":"NSosyal · @halukbayraktar ↗"}],["$","a",null,{"href":"https://www.linkedin.com/in/halukbayraktar","target":"_blank","rel":"noopener","children":"LinkedIn ↗"}]]}]]}]],[["$","script","script-0",{"src":"/_next/static/chunks/1u19kkvzbieek.js","async":true}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$8"}}]]
+1:[["children",{"s":"iletisim","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f7f1e8"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Bana Ulaşın · Haluk'un Kamarası"}],["$","meta","1",{"name":"description","content":"Haluk Bayraktar'a mesaj gönderin."}],["$","meta","2",{"property":"og:title","content":"Bana Ulaşın · Haluk'un Kamarası"}],["$","meta","3",{"property":"og:description","content":"Haluk Bayraktar'a mesaj gönderin."}],["$","meta","4",{"property":"og:site_name","content":"Haluk'un Kamarası"}],["$","meta","5",{"property":"og:locale","content":"tr_TR"}],["$","meta","6",{"property":"og:image","content":"https://halukbayraktar.com/images/halukprofil.jpg"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:site","content":"@haluk"}],["$","meta","10",{"name":"twitter:title","content":"Bana Ulaşın · Haluk'un Kamarası"}],["$","meta","11",{"name":"twitter:description","content":"Haluk Bayraktar'a mesaj gönderin."}],["$","meta","12",{"name":"twitter:image","content":"https://halukbayraktar.com/images/halukprofil.jpg"}],["$","link","13",{"rel":"icon","href":"/images/favicon.png"}],["$","$L14","14",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$8"}},"u":"$@16","b":"cfacdQlghzUdaSXw3eBDo"}
+e:null
+16:true
+8:300
+8:C
+6:"$undefined"
+15:"$undefined"
+f:"$undefined"

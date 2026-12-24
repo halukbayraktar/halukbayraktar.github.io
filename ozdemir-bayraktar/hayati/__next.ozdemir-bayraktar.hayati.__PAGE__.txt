@@ -1,0 +1,57 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/27-iy_t9p5aj7.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+11:"ViewportBoundary"
+12:I[97367,["$3"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3"],"$13"]
+15:"$Sreact.suspense"
+16:I[27201,["$3"],"IconMark"]
+:HL["/ozdemir-bayraktar/portre.jpg","image"]
+7:X
+7:C
+8:X
+c:Te2f,    <p class="hayat-giris">Milli SİHA'ların öncü ismi, girişimci, yüksek mühendis ve sanayici.</p>
+    <p>Hayatını, sağlığını, varlığını ülkemizin tam bağımsızlığı için son 20 yılını işyerinde yaşayarak, gerek arazide gerek bilgisayar gerek de tezgâh başında Milli SİHA'larımıza vakfetti.</p>
+    <p>1949 yılında aslen Trabzon Sürmeneli olan Balıkçı Lütfi Reis'in oğlu olarak Sarıyer'in Garipçe köyünde doğan Özdemir Bayraktar, Kabataş Erkek Lisesi'nden mezun oldu.</p>
+    <p>1967'de İstanbul Teknik Üniversitesi Makine Mühendisliği bölümüne giren Özdemir Bayraktar, başarılı bir eğitim döneminin ardından 1972 yılında mezun oldu. Mezuniyetinin ardından 2 yıl boyunca İTÜ Motorlar Kürsüsü Profesörü İsmail Hakkı Öz'ün araştırma asistanlığı görevini yürüterek içten yanmalı motorlar konusunda yüksek lisans çalışmasını tamamladı.</p>
+    <p>Türkiye'nin sanayi sektöründe öncü rol üstlenen birçok fabrikanın (Burdur Traktör, İstanbul Segman, Uzel vb.) kuruluş ve yeni yatırımlar aşamasında teknik yönetici görevlerinde çalıştı.</p>
+    <p>İstanbul Üniversitesi İktisat Fakültesi mezunu olan ve Türkiye Sınai Kalkınma Bankası'nda bilgisayar programcısı olarak çalışan Canan Bayraktar ile dünya evine girdi. Özdemir ve Canan Bayraktar çiftinin bu evlilikten Haluk, Selçuk ve Ahmet adında 3 çocukları dünyaya geldi.</p>
+    <p>1984 yılında otomotiv sektörüne yönelik yerlileştirme çalışmalarına katkı sunmak maksadıyla Baykar Makina'yı kurdu. Tek bir matkap makinası ile kurduğu Baykar'da hassas talaşlı imalat sektörüne yönelik birçok özgün makina tasarımı ve imalatı, parça işleme aparat tasarım süreçlerini yönetti.</p>
+    <p>Baykar'ın milli ve özgün İnsansız Hava Aracı teknolojisi geliştirmesi atılımında öncü rol üstlenen Özdemir Bayraktar, bu projelerin hayata geçirilmesinde tasarım aşamasından prototip aşamasına, imalat aşamasından yatırım planlamasına kadar her aşamada aktif ve lider olarak yer aldı.</p>
+    <p>Baykar tarafından TSK için geliştirilen ilk insansız hava aracı olan Bayraktar Mini İHA Ar-Ge çalışmalarının yapıldığı 2005-2009 yılları arasında Güneydoğu Anadolu bölgesinde askerler ile birlikte gerçekleştirilen çalışmalara liderlik yaptı.</p>
+    <p>Baykar tarafından milli ve özgün olarak geliştirilen tüm ürünlerin tasarımlarını çizen Özdemir Bayraktar, Bayraktar TB2 ve Bayraktar AKINCI TİHA'ya karakterini veren özgün tasarımların da sahibidir. Hayatı boyunca sahip olduğu mühendislik yeteneğini her zaman güncel teknolojilerle harmanladı. Çalışma hayatında her zaman azmi, kararlılığı, inancı ve geliştirme şevki hiç kaybolmadı.</p>
+    <p>Özdemir Bayraktar, Baykar tarafından milli ve özgün olarak geliştirilen Bayraktar TB2 SİHA'ların Karabağ'ın Ermenistan işgalinden kurtulmasına sunduğu katkı nedeniyle 2021'de Azerbaycan Cumhuriyeti Cumhurbaşkanı İlham Aliyev tarafından Karabağ Nişanı'na layık görüldü.</p>
+    <p>Havacılığa olan merakı dolayısıyla hususi pilot sertifikası bulunan Özdemir Bayraktar, Türkiye'nin insansız hava araçları serüveninin öncü ismi olarak bilinmektedir. Milli Teknoloji Hamlesi idealinin mimarlarından olan Özdemir Bayraktar, yürüttüğü tüm projelerde hayatı boyunca hak bildiği değerlerden en ufak bir taviz vermeden "kalite detaydadır" anlayışıyla titiz bir şekilde çalışmıştır.</p>
+    <p>18 Ekim 2021'de, 72 yaşındayken hayata veda etti.</p>
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","section",null,{"className":"oz-hero","children":["$","div",null,{"className":"wrap oz-hero-ic","children":[["$","img",null,{"className":"portre","src":"/ozdemir-bayraktar/portre.jpg","alt":"Özdemir Bayraktar","width":600,"height":600}],["$","div",null,{"className":"metin","children":[["$","a",null,{"className":"geri","href":"/ozdemir-bayraktar/","children":"← Özdemir Bayraktar"}],[["$","div",null,{"className":"tarih-ust","children":"1 Şubat 1949 – 18 Ekim 2021"}],["$","h1",null,{"children":"Özdemir Bayraktar"}],["$","p",null,{"className":"alt-baslik","children":"Milli Teknoloji Hamlesi idealinin mimarlarından"}]]]}]]}]}],["$","div",null,{"className":"wrap okuma govde hayat-metni","dangerouslySetInnerHTML":{"__html":"$c"}}],"$Ld","$Le"],null,"$Lf"]}],"p":"$@10","v":null,"s":"$8"}}]]
+9:[["children",{"s":"hayati","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"ozdemir-bayraktar","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f7f1e8"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hayatı · Özdemir Bayraktar · Haluk'un Kamarası"}],["$","meta","1",{"name":"description","content":"Özdemir Bayraktar'ın hayat hikâyesi (1949 – 2021): Garipçe'den Baykar'a, Milli SİHA'ların öncü ismi."}],["$","meta","2",{"property":"og:title","content":"Hayatı · Özdemir Bayraktar · Haluk'un Kamarası"}],["$","meta","3",{"property":"og:description","content":"Özdemir Bayraktar'ın hayat hikâyesi (1949 – 2021): Garipçe'den Baykar'a, Milli SİHA'ların öncü ismi."}],["$","meta","4",{"property":"og:site_name","content":"Haluk'un Kamarası"}],["$","meta","5",{"property":"og:locale","content":"tr_TR"}],["$","meta","6",{"property":"og:image","content":"https://halukbayraktar.com/images/halukprofil.jpg"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:site","content":"@haluk"}],["$","meta","10",{"name":"twitter:title","content":"Hayatı · Özdemir Bayraktar · Haluk'un Kamarası"}],["$","meta","11",{"name":"twitter:description","content":"Özdemir Bayraktar'ın hayat hikâyesi (1949 – 2021): Garipçe'den Baykar'a, Milli SİHA'ların öncü ismi."}],["$","meta","12",{"name":"twitter:image","content":"https://halukbayraktar.com/images/halukprofil.jpg"}],["$","link","13",{"rel":"icon","href":"/images/favicon.png"}],["$","$L16","14",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$8"}},"u":"$@18","b":"cfacdQlghzUdaSXw3eBDo"}
+1a:I[97367,["$3"],"OutletBoundary"]
+d:["$","section",null,{"className":"bolum acik","children":["$","div",null,{"className":"wrap","children":[["$","a",null,{"className":"infografik","href":"/ozdemir-bayraktar/hayati/infografik.jpg","target":"_blank","rel":"noopener","children":["$","img",null,{"src":"/ozdemir-bayraktar/hayati/infografik.jpg","alt":"Özdemir Bayraktar hayat çizgisi infografiği: 1949 doğum, 1972-1984 İTÜ ve sanayi yılları, 1984 Baykar Makina, 2005-2009 Mini İHA, 2021 Karabağ Nişanı","loading":"lazy","width":1600,"height":1194}]}],["$","p",null,{"className":"not","children":"Büyütmek için görsele dokunun."}]]}]}]
+19:T4ed,
+    <li>Hakkı üstün tutmak yaşam gayemizdir.</li>
+    <li>Birilerinin yurtdışına bağımlı olma zorunluluğu, milletimize olan sorumluluğumuzun önüne geçemez.</li>
+    <li>Ülkemiz İHA teknolojilerinde tam bağımsızlık ve dünya liderliği hedefine ulaşana kadar çalışmalarımız tüm varlığımızla durmaksızın devam edecektir.</li>
+    <li>Ülkemiz için insansız uçağı ilk yapan bizler olmalıyız; çünkü Türkiye'nin buna ihtiyacı var. "Güçlü ordu, güçlü Türkiye" gerekiyor coğrafyamızda.</li>
+    <li>Biz durumdan vazife çıkardık.</li>
+    <li>Osmanlı fethettiği topraklardan gençleri alır, yetiştirir, sonra yeniçeri yapardı. Amerika şimdi bize yetiştirtiyor; tam iş yapacakları zaman gençlerimiz gidip oraya hizmet ediyor.</li>
+    <li>Yığınakta yapılan hata savaşın sonuna kadar devam eder.</li>
+    <li>Şehit olmak için layık olmak lazım.</li>
+    <li>Ölene kadar yaşama garantim var.</li>
+    <li>Nefsin izzeti yoktur, ancak yaptığın işin izzeti vardır.</li>
+    <li>Sen önden koştur, istim arkadan gelsin.</li>
+    <li>Ateşe dayanabildiğin ölçüde harama girebilirsin.</li>
+    <li>Çırağın eli ağır, ustanın kulağı sağır; sen istediğin kadar bağır.</li>
+  e:["$","section",null,{"className":"bolum sozler","children":["$","div",null,{"className":"wrap","children":[["$","p",null,{"className":"ust","children":"Kendi sözleriyle"}],["$","h2",null,{"className":"b-baslik","children":"Özdemir Bayraktar'ın sözleri"}],["$","ul",null,{"dangerouslySetInnerHTML":{"__html":"$19"}}],["$","a",null,{"className":"btn cizgi","href":"/ozdemir-bayraktar/","children":"← Özdemir Bayraktar sayfasına dön"}]]}]}]
+f:["$","$L1a",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]
+18:true
+8:300
+1b:null
+8:C
+a:"$undefined"
+6:"$undefined"
+17:"$undefined"
+10:"$undefined"

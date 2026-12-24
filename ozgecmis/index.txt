@@ -1,0 +1,206 @@
+1:"$Sreact.fragment"
+14:"/_next/static/chunks/27-iy_t9p5aj7.js"
+15:I[68027,["$14"],"default",1]
+:HL["/_next/static/chunks/3oclzmrxfyi4y.css","style"]
+:HL["/_next/static/media/01d6212a423b17a1-s.p.1pvupmngxrt5z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/97ea1d7b8ac40ba2-s.p.1-qpv3jvnkkyl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/9eff0a3f1ba11d74-s.p.3aak_kra40y8r.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/ec33ee2db8337cf3-s.p.3fktc8x8zr9e8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+10:X
+11:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L12","p":false,"v":null}}]]
+e:[["children",{"s":"ozgecmis","h":512,"d":{"r":"$Lf","p":false,"v":"$10"},"c":"$Q11"}]]
+0:{"P":null,"c":["","ozgecmis",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3oclzmrxfyi4y.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/27-iy_t9p5aj7.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"tr","className":"TST7QW_variable _8LNpCW_variable dpxSnW_variable _5acH7a_variable","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","a",null,{"className":"atla","href":"#icerik","children":"İçeriğe geç"}],["$","header",null,{"className":"site-header","children":[["$","nav",null,{"className":"dil-serit notranslate","translate":"no","dir":"ltr","aria-label":"Dil seçimi","children":[["$","a","tr",{"href":"?lang=tr","data-dil":"tr","lang":"tr","title":"Türkçe","aria-label":"Türkçe","aria-current":"true","children":[["$","span",null,{"className":"ds-ad","children":"Türkçe"}],["$","span",null,{"className":"ds-kisa","children":"TR"}]]}],["$","a","en",{"href":"?lang=en","data-dil":"en","lang":"en","title":"English","aria-label":"English","aria-current":"$undefined","children":[["$","span",null,{"className":"ds-ad","children":"English"}],["$","span",null,{"className":"ds-kisa","children":"EN"}]]}],["$","a","fr",{"href":"?lang=fr","data-dil":"fr","lang":"fr","title":"Français","aria-label":"Français","aria-current":"$undefined","children":[["$","span",null,{"className":"ds-ad","children":"Français"}],["$","span",null,{"className":"ds-kisa","children":"FR"}]]}],["$","a","ar",{"href":"?lang=ar","data-dil":"ar","lang":"ar","title":"العربية","aria-label":"العربية","aria-current":"$undefined","children":[["$","span",null,{"className":"ds-ad","children":"العربية"}],["$","span",null,{"className":"ds-kisa","children":"AR"}]]}],["$","a","ru",{"href":"?lang=ru","data-dil":"ru","lang":"ru","title":"Русский","aria-label":"Русский","aria-current":"$undefined","children":[["$","span",null,{"className":"ds-ad","children":"Русский"}],["$","span",null,{"className":"ds-kisa","children":"RU"}]]}],["$","a","uk",{"href":"?lang=uk","data-dil":"uk","lang":"uk","title":"Українська","aria-label":"Українська","aria-current":"$undefined","children":[["$","span",null,{"className":"ds-ad","children":"Українська"}],["$","span",null,{"className":"ds-kisa","children":"UA"}]]}],["$","a","it",{"href":"?lang=it","data-dil":"it","lang":"it","title":"Italiano","aria-label":"Italiano","aria-current":"$undefined","children":[["$","span",null,{"className":"ds-ad","children":"Italiano"}],["$","span",null,{"className":"ds-kisa","children":"IT"}]]}],["$","a","ja",{"href":"?lang=ja","data-dil":"ja","lang":"ja","title":"日本語","aria-label":"日本語","aria-current":"$undefined","children":[["$","span",null,{"className":"ds-ad","children":"日本語"}],["$","span",null,{"className":"ds-kisa","children":"JA"}]]}],["$","a","id",{"href":"?lang=id","data-dil":"id","lang":"id","title":"Indonesia","aria-label":"Indonesia","aria-current":"$undefined","children":[["$","span",null,{"className":"ds-ad","children":"Indonesia"}],["$","span",null,{"className":"ds-kisa","children":"ID"}]]}],["$","a","es",{"href":"?lang=es","data-dil":"es","lang":"es","title":"Español","aria-label":"Español","aria-current":"$undefined","children":[["$","span",null,{"className":"ds-ad","children":"Español"}],["$","span",null,{"className":"ds-kisa","children":"ES"}]]}]]}],["$","div",null,{"className":"bar","children":[["$","a",null,{"className":"marka","href":"/","aria-label":"Haluk'un Kamarası, ana sayfa","children":[["$","span",null,{"className":"marka-ana","children":"Haluk'un Kamarası"}],["$","span",null,{"className":"marka-kucuk","children":"Haluk Bayraktar kişisel sayfası"}]]}],["$","nav",null,{"className":"site-nav","aria-label":"Ana menü","children":[["$","a","/hikayem/",{"href":"/hikayem/","data-bolum":"/hikayem","className":"hakkinda-link","children":"Hikâyem"}],["$","a","/makaleler/",{"href":"/makaleler/","data-bolum":"/makaleler","className":"$undefined","children":"Fikirler"}],["$","a","/gorsel-yayinlar/",{"href":"/gorsel-yayinlar/","data-bolum":"/gorsel-yayinlar","className":"$undefined","children":"Videolar"}],["$","a","/ozdemir-bayraktar/",{"href":"/ozdemir-bayraktar/","data-bolum":"/ozdemir-bayraktar","className":"$undefined","children":"Hafıza"}]]}],["$","div",null,{"className":"bar-sag","children":["$","button",null,{"className":"menu-btn","type":"button","aria-label":"Menü","aria-expanded":"false","children":[["$","span",null,{}],["$","span",null,{}],["$","span",null,{}]]}]}]]}],["$","div",null,{"className":"menu-panel","children":["$","nav",null,{"aria-label":"Tüm bölümler","children":[["$","a","/",{"href":"/","className":"$undefined","children":"Ana sayfa"}],["$","a","/hikayem/",{"href":"/hikayem/","className":"hakkinda-link","children":"Hikâyem"}],["$","a","/spor-ve-doga/",{"href":"/spor-ve-doga/","className":"$undefined","children":"Spor ve doğa"}],["$","a","/makaleler/",{"href":"/makaleler/","className":"$undefined","children":"Fikirler ve notlar"}],["$","a","/paylasimlar/",{"href":"/paylasimlar/","className":"$undefined","children":"Paylaşımlar"}],"$L2","$L3","$L4","$L5","$L6"]}]}]]}],"$L7","$L8","$L9","$La","$Lb","$Lc","$Ld"]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":"$L13","p":false,"v":null}},"m":"$undefined","G":["$15",["$L16"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"cfacdQlghzUdaSXw3eBDo"}
+17:I[39756,["$14"],"default"]
+18:I[37457,["$14"],"default"]
+1a:I[59388,["$14"],"default"]
+1d:"ViewportBoundary"
+1e:I[97367,["$14"],"$1d"]
+20:"MetadataBoundary"
+21:I[97367,["$14"],"$20"]
+22:"$Sreact.suspense"
+2:["$","a","/gorsel-yayinlar/",{"href":"/gorsel-yayinlar/","className":"$undefined","children":"Konuşmalar ve belgeseller"}]
+3:["$","a","/ozdemir-bayraktar/",{"href":"/ozdemir-bayraktar/","className":"$undefined","children":"Hafıza · Özdemir Bayraktar"}]
+4:["$","a","/madalyalar/",{"href":"/madalyalar/","className":"$undefined","children":"Madalya ve nişanlar"}]
+5:["$","a","/ozgecmis/",{"href":"/ozgecmis/","className":"ozgecmis-link","children":"Özgeçmiş"}]
+6:["$","a","/iletisim/",{"href":"/iletisim/","className":"$undefined","children":"Bana ulaşın"}]
+7:["$","main",null,{"id":"icerik","children":["$","$L17",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L18",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"mesaj-sayfa","children":["$","div",null,{"className":"wrap dar","children":[["$","p",null,{"className":"ust","children":"404"}],["$","h1",null,{"children":["Sayfa ",["$","em",null,{"children":"bulunamadı."}]]}],["$","p",null,{"children":"Aradığınız sayfa taşınmış ya da kaldırılmış olabilir."}],["$","a",null,{"className":"btn","href":"/","children":"Ana sayfaya dön →"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]
+8:["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"wrap genis","children":[["$","div",null,{"className":"alt-ust","children":[["$","div",null,{"className":"alt-marka","children":[["$","a",null,{"className":"marka","href":"/","children":[["$","span",null,{"className":"marka-ana","children":"Haluk'un Kamarası"}],["$","span",null,{"className":"marka-kucuk","children":"Haluk Bayraktar kişisel sayfası"}]]}],["$","p",null,{"children":"Teknoloji, havacılık, hayal, emek ve tutku."}],["$","nav",null,{"className":"sosyal","aria-label":"Sosyal medya","children":[["$","a",null,{"href":"https://x.com/haluk","title":"X (Twitter) · @haluk","aria-label":"X","target":"_blank","rel":"noopener","children":["$","svg",null,{"viewBox":"0 0 24 24","children":["$","path",null,{"d":"M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.9-6.4L6.3 22H3.2l7.3-8.3L1 2h6.4l4.4 5.8L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z"}]}]}],["$","a",null,{"href":"https://nsosyal.com/halukbayraktar","title":"NSosyal · @halukbayraktar","aria-label":"NSosyal","target":"_blank","rel":"noopener","children":["$","svg",null,{"viewBox":"0 0 24 24","children":["$","path",null,{"d":"M5 3h4.2l5.6 9.6V3H19v18h-4.2L9.2 11.4V21H5z"}]}]}],["$","a",null,{"href":"https://www.linkedin.com/in/halukbayraktar","title":"LinkedIn","aria-label":"LinkedIn","target":"_blank","rel":"noopener","children":["$","svg",null,{"viewBox":"0 0 24 24","children":["$","path",null,{"d":"M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"}]}]}]]}]]}],["$","nav",null,{"className":"alt-sutun","aria-label":"Hikâyem","children":[["$","h2",null,{"children":"Hikâyem"}],["$","a",null,{"href":"/hikayem/","className":"hakkinda-link","children":"Hikâyem"}],["$","a",null,{"href":"/ozgecmis/","className":"ozgecmis-link","children":"Özgeçmiş"}],["$","a",null,{"href":"/madalyalar/","children":"Madalya ve nişanlar"}],["$","a",null,{"href":"/spor-ve-doga/","children":"Spor ve doğa"}]]}],["$","nav",null,{"className":"alt-sutun","aria-label":"Yazılar ve konuşmalar","children":[["$","h2",null,{"children":"Yazılar ve konuşmalar"}],["$","a",null,{"href":"/makaleler/","children":"Fikirler ve notlar"}],["$","a",null,{"href":"/gorsel-yayinlar/","children":"Konuşmalar ve belgeseller"}],["$","a",null,{"href":"/paylasimlar/","children":"Paylaşımlar"}],["$","a",null,{"href":"/paylasimlar/etiketler/","children":"Paylaşım etiketleri"}]]}],["$","nav",null,{"className":"alt-sutun","aria-label":"Hafıza","children":[["$","h2",null,{"children":"Hafıza"}],["$","a",null,{"href":"/ozdemir-bayraktar/","children":"Özdemir Bayraktar"}],["$","a",null,{"href":"/ozdemir-bayraktar/hayati/","children":"Hayatı"}],["$","a",null,{"href":"/ozdemir-bayraktar/onsoz/","children":"Kitap ve önsöz"}],["$","a",null,{"href":"/ozdemir-bayraktar/#belgesel","children":"Belgesel"}],["$","a",null,{"href":"/ozdemir-bayraktar/eserler/","children":"Adını yaşatan eserler"}],["$","a",null,{"href":"/ozdemir-bayraktar/onu-taniyanlar/","children":"Onu tanıyanların gözünden"}],["$","a",null,{"href":"/ozdemir-bayraktar/ani-defteri/","children":"Anı Defteri"}]]}],["$","nav",null,{"className":"alt-sutun","aria-label":"İletişim","children":[["$","h2",null,{"children":"İletişim"}],["$","a",null,{"href":"/iletisim/","children":"Bana ulaşın"}],["$","a",null,{"href":"https://x.com/haluk","target":"_blank","rel":"noopener","children":"X · @haluk"}],["$","a",null,{"href":"https://nsosyal.com/halukbayraktar","target":"_blank","rel":"noopener","children":"NSosyal"}],["$","a",null,{"href":"https://www.linkedin.com/in/halukbayraktar","target":"_blank","rel":"noopener","children":"LinkedIn"}]]}]]}],["$","div",null,{"className":"alt-son","children":[["$","span",null,{"children":["© ",2026," Haluk Bayraktar"]}],["$","a",null,{"href":"#","children":"Yukarı ↑"}]]}]]}]}]
+9:["$","button",null,{"type":"button","className":"yukari","aria-label":"Sayfanın başına dön","title":"Başa dön","children":["$","svg",null,{"viewBox":"0 0 16 20","fill":"none","stroke":"currentColor","strokeWidth":"1.5","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M8 19V2M2 8l6-6 6 6"}]}]}]
+a:["$","div",null,{"id":"google_translate_element","hidden":true}]
+19:T15f7,(function(){
+  var KODLAR=["tr","en","fr","ar","ru","uk","it","ja","id","es"],kok=document.documentElement;
+  function cerez(){var m=document.cookie.match(/googtrans=\/tr\/(\w+)/);return m&&KODLAR.indexOf(m[1])>0?m[1]:'tr';}
+  function yaz(v){v=v==='tr'?'':v;var h=location.hostname,s=v?'/tr/'+v:'',e=v?'':'; expires=Thu, 01 Jan 1970 00:00:00 GMT';
+    document.cookie='googtrans='+s+'; path=/'+e;document.cookie='googtrans='+s+'; path=/; domain=.'+h+e;}
+  // Elle çevrilmiş sayfalar: [Türkçesi, İngilizcesi]
+  var CIFT=[['/hikayem','/en/story'],['/ozgecmis','/en/profile']];
+  function sec(v){yaz(v);var p=location.pathname;
+    for(var i=0;i<CIFT.length;i++){if(v==='en'&&p.indexOf(CIFT[i][0])===0){p=CIFT[i][1]+'/';break;}if(v!=='en'&&p.indexOf(CIFT[i][1])===0){p=CIFT[i][0]+'/';break;}}
+    if(p===location.pathname&&!location.search)location.reload();else location.replace(p+location.hash);}
+  var q=new URLSearchParams(location.search).get('lang');
+  if(q&&KODLAR.indexOf(q)>=0&&q!==cerez()){sec(q);return;}
+  var enSayfa=location.pathname.indexOf('/en/')===0,dil=enSayfa?'en':cerez();
+  document.querySelectorAll('.dil-serit a').forEach(function(a){var k=a.dataset.dil;if(k===dil)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');a.onclick=function(ev){ev.preventDefault();if(k!==dil)sec(k);};});
+  if(dil==='en'){document.querySelectorAll('.hakkinda-link').forEach(function(a){a.href='/en/story/';});document.querySelectorAll('.ozgecmis-link').forEach(function(a){a.href='/en/profile/';});}
+  if(dil!=='tr'){
+    kok.classList.add('ceviri');kok.lang=dil;if(dil==='ar')kok.dir='rtl';
+    // Çeviri metinleri değiştirdiğinde etkileşimli bölümlerin bozulmaması için
+    var rc=Node.prototype.removeChild,ib=Node.prototype.insertBefore;
+    Node.prototype.removeChild=function(c){if(c.parentNode!==this)return c;return rc.apply(this,arguments);};
+    Node.prototype.insertBefore=function(n,r){if(r&&r.parentNode!==this)return n;return ib.apply(this,arguments);};
+    var sozluk=fetch('/dil/'+dil+'.json').then(function(r){return r.ok?r.json():{};}).catch(function(){return {};});
+    var AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+    var tarihRe=new RegExp('^(?:(\\d{1,2}) )?('+AY.join('|')+') (\\d{4})$');
+    var yalin=function(t){return t.replace(/\s+/g,' ').trim().replace(/[\u2018\u2019]/g,"'");};
+    var cevir=function(S,t){
+      var k=yalin(t),m;if(!k)return null;if(Object.prototype.hasOwnProperty.call(S,k))return S[k];
+      if((m=k.match(tarihRe))){var o={month:'long',year:'numeric',timeZone:'UTC'};if(m[1])o.day='numeric';
+        return new Intl.DateTimeFormat(dil==='ar'?'ar-u-nu-latn-ca-gregory':dil==='en'?'en-GB':dil,o).format(new Date(Date.UTC(+m[3],AY.indexOf(m[2]),+(m[1]||1))));}
+      if(S['# dk']&&(m=k.match(/^(\d+) dk$/)))return S['# dk'].replace('#',m[1]);
+      return null;};
+    var basladi=false;
+    var isle=function(S,bolge){
+      if(bolge.closest('.notranslate'))return;
+      var w=document.createTreeWalker(bolge,NodeFilter.SHOW_TEXT,{acceptNode:function(n){return n.parentElement.closest('script,style,noscript,.notranslate')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT;}}),L=[],n;
+      while((n=w.nextNode()))L.push(n);
+      L.forEach(function(n){var c=cevir(S,n.data);if(c===null)return;
+        var p=n.parentElement;
+        // Yanında başka metin varsa yalnız bu parça işaretlenir, kalanını Google çevirir
+        if(p.childNodes.length>1&&yalin(p.textContent)!==yalin(n.data)){var s=document.createElement('span');p.insertBefore(s,n);s.appendChild(n);p=s;}
+        n.data=n.data.replace(/^(\s*)[\s\S]*?(\s*)$/,function(_,a,b){return a+c+b;});
+        p.classList.add('notranslate');p.setAttribute('translate','no');});
+      bolge.querySelectorAll('[aria-label],[title]').forEach(function(e){['aria-label','title'].forEach(function(a){var v=e.getAttribute(a),c=v&&cevir(S,v);if(c)e.setAttribute(a,c);});});
+    };
+    window.dilUygula=function(){if(basladi)return;basladi=true;sozluk.then(function(S){
+      isle(S,document.body);
+      // Süzgeç ya da "Devamı" ile sonradan gelen parçalar
+      new MutationObserver(function(M){M.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType===1&&n.isConnected&&n.tagName!=='FONT')isle(S,n);});});}).observe(document.getElementById('icerik'),{childList:true,subtree:true});
+      if(enSayfa)return;
+      window.gtInit=function(){new google.translate.TranslateElement({pageLanguage:'tr',includedLanguages:dil,autoDisplay:false},'google_translate_element');};
+      var sc=document.createElement('script');sc.src='https://translate.google.com/translate_a/element.js?cb=gtInit';document.head.appendChild(sc);
+    });};
+  }
+  var h=document.querySelector('.site-header'),m=document.querySelector('.menu-btn');
+  if(m)m.addEventListener('click',function(){var o=h.classList.toggle('acik');m.setAttribute('aria-expanded',o);document.body.classList.toggle('menu-acik',o);});
+  function g(){h&&h.classList.toggle('golge',scrollY>8);}addEventListener('scroll',g,{passive:true});g();
+  var yk=document.querySelector('.yukari');if(yk){var ykG=function(){yk.classList.toggle('gorunur',scrollY>700&&document.documentElement.scrollHeight>innerHeight*2);};addEventListener('scroll',ykG,{passive:true});ykG();yk.onclick=function(){scrollTo({top:0,behavior:'smooth'});};}
+  var yol=location.pathname;document.querySelectorAll('.site-nav a[data-bolum]').forEach(function(a){if(yol.indexOf(a.dataset.bolum)===0||(yol.indexOf('/en/story')===0&&a.dataset.bolum==='/hikayem'))a.classList.add('on');});
+})();b:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$19"}}]
+c:["$","$L1a",null,{}]
+d:["$","script",null,{"data-goatcounter":"https://halukbayraktar.goatcounter.com/count","async":true,"src":"https://gc.zgo.at/count.js"}]
+f:["$","$1","c",{"children":[null,["$","$L17",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L18",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+1b:T319e,<article class="profil">
+
+  <div class="profil-arac">
+    <button type="button" class="btn" onclick="window.print()">PDF olarak indir</button>
+    <a class="btn ikincil" href="/hikayem/">Hikâyem</a>
+    <a class="btn ikincil" href="/madalyalar/">Madalya ve nişanlar</a>
+  </div>
+
+  <header class="profil-bas">
+    <div>
+      <p class="ust">Özgeçmiş</p>
+      <h1>Haluk Bayraktar</h1>
+      <p class="unvan">Baykar · Genel Müdür (CEO)<br>Piaggio Aerospace · Yönetim Kurulu Başkanı<br>LBA Systems (Leonardo–Baykar ortak girişimi) · Yönetim Kurulu Başkanı<br>SAHA İstanbul · Yönetim Kurulu Başkanı<br>T3 Vakfı ve TEKNOFEST · Kurucularından</p>
+      <p class="giris-metin">2004'te küçük bir aile atölyesine katılan ve onu dünyanın en büyük silahlı insansız hava aracı ihracatçısına dönüştürmeye katkı veren bir endüstri mühendisi. Haluk Bayraktar yirmi yılı aşkın süredir otonom teknoloji, sanayi stratejisi ve gençlerin eğitimi alanlarında çalışıyor; babasından devraldığı basit bir inançla: kendi teknolojisini üreten millet, kendi geleceğini yazar.</p>
+    </div>
+    <img class="dikey" src="/images/halukprofil.jpg" alt="Haluk Bayraktar çocuklarıyla">
+  </header>
+
+  <section class="kunye">
+    <div><span>Doğum</span>4 Ekim 1978, İstanbul</div>
+    <div><span>Eğitim</span>ODTÜ (lisans, 2000) · Columbia Üniversitesi (yüksek lisans, 2002)</div>
+    <div><span>Baykar'da</span>2004'ten beri · 2010'dan beri CEO</div>
+  </section>
+  <p class="kunye-baslik">Onun yönetiminde Baykar</p>
+  <section class="kunye rakam">
+    <div><b>Dünya 1.si</b><span>Üç yıl üst üste en büyük SİHA ihracatçısı (2023–2025)</span></div>
+    <div><b>38 ülke</b><span>TB2 ihracat sözleşmesi · AKINCI için 16 ülke</span></div>
+    <a href="/madalyalar/"><b>17 nişan</b><span>9 ülkeden devlet nişanı ve madalya · tümü →</span></a>
+  </section>
+
+  <section class="bolum">
+    <h2>Çocukluk ve eğitim</h2>
+    <p>Lütfü Haluk Bayraktar, 4 Ekim 1978'de İstanbul'da doğdu. Babası, Baykar'ı 1984'te otomotiv parçaları üreten bir firma olarak kuran makine mühendisi <a href="/ozdemir-bayraktar/">Özdemir Bayraktar</a> (1949–2021), annesi Canan Bayraktar'dır. Tezgâhların, çizimlerin ve babasının atölyesinde geçen uzun gecelerin arasında büyüdü; kardeşleri Selçuk ve Ahmet ile birlikte bu atölyeyi asıl okulları olarak anar.</p>
+    <p>2000 yılında Ankara'da Orta Doğu Teknik Üniversitesi Endüstri Mühendisliği bölümünden mezun oldu. 2002'de New York'ta Columbia Üniversitesi Endüstri Mühendisliği ve Yöneylem Araştırması bölümünde finans mühendisliği yüksek lisansını tamamladı. Türkiye'ye dönüşünün ardından 2004'te, Baykar'daki işiyle birlikte Boğaziçi Üniversitesi'nde doktora çalışmalarına başladı.</p>
+  </section>
+
+  <section class="bolum">
+    <h2>Baykar'ı büyütmek</h2>
+    <figure class="yan"><img src="/images/baykar1.jpg" alt="Baykar'ın İstanbul'daki üretim tesisi"><figcaption>Baykar'ın İstanbul'daki üretim tesisi</figcaption></figure>
+    <p>Haluk Bayraktar, Baykar'a 2004'te mühendislik müdürü olarak katıldı. Şirket o yıllarda hâlâ bir otomotiv tedarikçisiydi ve insansız hava aracı çalışmaları yeni başlıyordu. Türkiye'nin ilk milli insansız hava sistemlerinin kavramsal tasarımdan prototipe, testten üretime ve operatör eğitimine kadar her aşamasında yer aldı; ardından proje yönetimi, lojistik destek ve iş geliştirme birimlerini yönetti. Ocak 2010'dan bu yana şirketin genel müdürü ve CEO'sudur.</p>
+    <p>Onun yönetiminde Baykar, on kişiden az çalışanı olan bir firmadan Türkiye'nin önde gelen teknoloji şirketlerinden birine dönüştü. Bayraktar Mini İHA, Bayraktar TB2, Bayraktar AKINCI, gemi tabanlı Bayraktar TB3 ve Aralık 2022'de ilk uçuşunu yapan insansız savaş uçağı Bayraktar KIZILELMA bu dönemde geliştirildi. Şirket, Ar-Ge'sini kendi kaynaklarıyla finanse etmesi ve ürettiğinin büyük bölümünü ihraç etmesiyle tanınır.</p>
+    <p>Baykar birkaç yıldır üst üste Türkiye'nin savunma ve havacılık ihracat lideri, üç yıldır da dünyanın en büyük SİHA ihracatçısıdır. Bayraktar TB2 için 38, Bayraktar AKINCI için 16 ülkeyle ihracat sözleşmesi var.</p>
+  </section>
+
+  <section class="bolum">
+    <h2>Avrupa'ya açılım</h2>
+    <p>Baykar, P.180 Avanti uçağıyla tanınan köklü İtalyan uçak üreticisi Piaggio Aerospace'i İtalyan hükümetinin onayıyla 2025'te bünyesine kattı. Haluk Bayraktar Temmuz 2025'ten bu yana Piaggio Aerospace'in Yönetim Kurulu Başkanıdır. Hedef; şirketin sanayi mirasını korumak, uçak üretimini yeniden canlandırmak ve İtalya'da insansız sistem üretimini başlatmak.</p>
+    <h3>LBA Systems</h3>
+    <p>LBA Systems, Baykar ile İtalya'nın önde gelen havacılık ve savunma grubu Leonardo'nun eşit ortaklıkla kurduğu şirkettir. Mart 2025'te imzalanan mutabakat zaptının ardından Haziran 2025'te Paris Air Show'da duyuruldu. Merkezi İtalya'da Villanova d'Albenga'dadır (Savona). TB2, AKINCI ve KIZILELMA gibi Baykar platformlarını Leonardo'nun elektronik sistemleri ve faydalı yükleriyle birleştirerek Avrupa ve uluslararası pazarlar için insansız hava sistemleri tasarlar, geliştirir, üretir ve destekler. İnsanlı-insansız ortak harekât, sürü teknolojisi ve Avrupalı müşteriler için gereken nitelendirme ve sertifikasyon da çalışma alanları arasındadır.</p>
+    <p>Haluk Bayraktar 2026'da LBA Systems Yönetim Kurulu Başkanı oldu; şirketin CEO'su Giovanni Basile'dir. Şirket Temmuz 2026'da tam operasyonel hâle geldi.</p>
+  </section>
+
+  <section class="bolum">
+    <h2>Ukrayna ve uluslararası iş birlikleri</h2>
+    <figure class="yan"><img src="/madalyalar/img/liyakat-1-1.jpg" alt="Kiev'de Devlet Başkanı Zelenskiy ile, Ağustos 2022"><figcaption>Kiev'de Devlet Başkanı Zelenskiy ile, Ağustos 2022</figcaption></figure>
+    <p>Haluk Bayraktar, Türkiye ile Ukrayna arasındaki stratejik sanayi iş birliğinin kurulmasında öncü rol oynadı. Ukrayna ilk Bayraktar TB2 sistemlerini 2019'da aldı; Baykar daha sonra AKINCI programı için Ukrayna motorlarını seçti.</p>
+    <p>Rusya'nın 2022'de Ukrayna'ya kapsamlı saldırısının ardından Baykar'ın Rusya'ya teknoloji vermediğini ve vermeyeceğini açıkça söyledi; Ukrayna'nın egemenliğine ve toprak bütünlüğüne güçlü destek verdi. Birçok Avrupa ülkesinde vatandaşlar Ukrayna için bağışla TB2 almak istediğinde Baykar uçakları hediye etti ve toplanan paranın insani yardıma gönderilmesini istedi. Bayraktar TB2, Ukrayna direnişinin tanınmış bir sembolü hâline geldi.</p>
+  </section>
+
+  <section class="bolum">
+    <h2>Gelecek nesil için teknoloji</h2>
+    <p>Haluk Bayraktar, Baykar'daki görevinin yanında Türkiye Teknoloji Takımı (T3) Vakfı'nın kurucuları arasında yer aldı ve 2018–2023 arasında vakfın yönetim kurulu başkanlığını yaptı. Vakfın amacı, teknolojiyi yalnızca tüketen değil, tasarlayıp üreten bir nesil yetiştirmektir.</p>
+    <ul>
+      <li><b>Deneyap Teknoloji Atölyeleri:</b> ortaokul öğrencilerinin robotik, kodlama, yapay zekâ, elektronik, siber güvenlik ve tasarım öğrendiği, bugün Türkiye'nin dört bir yanına yayılmış atölyeler.</li>
+      <li><b>TEKNOFEST:</b> ilk kez 2018'de İstanbul'da düzenlenen havacılık, uzay ve teknoloji festivali. İkinci yılında 1,7 milyonu aşkın ziyaretçiye ulaştı; 2026'ya kadar Türkiye'de ve yurt dışında 13,5 milyonu aşkın kişi ziyaret etti. Teknoloji yarışmaları her yıl yüz binlerce genci bir araya getiriyor.</li>
+      <li><b>Bilim Üsküdar:</b> 2018'de açılan, vizyonunu oluşturmasına katkı verdiği İstanbul'un ilk bilim merkezi.</li>
+      <li><b>T3 Girişim Merkezi</b> ve gençlerin projelerini ürüne ve şirkete dönüştürmesini destekleyen "1001 Teknoloji Takımı" programı.</li>
+    </ul>
+  </section>
+
+  <section class="bolum">
+    <h2>SAHA İstanbul ve sanayi iş birliği</h2>
+    <p>Haluk Bayraktar, Savunma, Havacılık ve Uzay Kümelenmesi Derneği SAHA İstanbul'un kurucularındandır ve 2015'ten bu yana yönetim kurulu başkanıdır. Savunma, havacılık ve uzayda yüzlerce firma ile üniversiteyi bir araya getiren SAHA, Türkiye'nin en büyük sanayi kümesidir; SAHA 2026 fuarı 120'den fazla ülkeden 1.700'ü aşkın katılımcıyı ağırladı. Onun döneminde SAHA EXPO savunma ve havacılık fuarı, Endüstriyel Yetkinlik Değerlendirme ve Destek Programı (EYDEP), sektör yöneticileri için Mini MBA ve çeşitli iş birliği ve inovasyon ağı programları başlatıldı.</p>
+    <p>2020'de COVID-19 salgınının başında kümeyi ülkenin mücadelesine destek için seferber etti. Baykar; Aselsan, Biosys ve Arçelik ile birlikte yerli yoğun bakım solunum cihazlarının seri üretimi projesinde yer aldı; ilk cihazlar yaklaşık bir ay içinde Sağlık Bakanlığı'na teslim edildi. Türkiye bu cihazları daha sonra ihtiyaç sahibi ülkelere ihraç etti ve bağışladı.</p>
+  </section>
+
+  <section class="bolum">
+    <h2>Kamu görevleri ve sivil toplum</h2>
+    <p>Ekim 2018'den Şubat 2025'e kadar Cumhurbaşkanlığı kararıyla atandığı TÜBİTAK Yönetim Kurulu'nda, kurumun en üst karar organında görev yaptı. Yönetim Kurulu; TÜBİTAK'ın çalışma ilkelerini, programlarını ve öncelikli alanlarını belirler, yıllık çalışma programını ve bütçesini onaylar, araştırma merkezi ve enstitü müdürlerini atar. Kurulda sanayinin sesi olarak, destek programlarının KOBİ'lere, okullara ve kamu kurumlarına daha geniş ölçekte ulaşması için çalıştı.</p>
+    <p>Hastalıkların nedenlerini araştıran, toplum sağlığını güçlendirmeye ve ihtiyaç sahiplerinin sağlık hizmetine ve sosyal desteğe eşit erişimine çalışan bilimsel bir vakıf olan Cansağlığı Vakfı'nın kurucusu ve Mütevelli Heyeti üyesidir. Sivil yapay zekâ ve otonom sistemler üzerinde çalışan Cezeri AI girişiminin de kurucu ortağıdır; Türkiye'nin en yüksek gelir vergisi ödeyen kişileri arasında yer almıştır.</p>
+  </section>
+
+  <section class="bolum">
+    <h2>Devlet nişanları</h2>
+    <p>Haluk Bayraktar, ülkelerin güvenliğine, teknolojisine ve ikili ilişkilerine katkılarından dolayı dokuz ülkeden 17 nişan ve madalya aldı. 2022'de Ukrayna'nın 1. Derece Liyakat Nişanı'nı alan ilk Türk vatandaşı, 2023'te Kosova'nın Üstün Hizmet Madalyası'nı alan ilk sivil oldu.</p>
+    <table class="nisanlar">
+      <thead><tr><th>Yıl</th><th>Nişan</th><th>Ülke</th></tr></thead>
+      <tbody>
+        <tr><td>2026</td><td>Sudan İki Nil Nişanı</td><td>Sudan</td></tr><tr><td>2025</td><td>Sarauniya Mangou Egemenlik Madalyası</td><td>Nijer</td></tr><tr><td>2025</td><td>Askeri İşbirliği Alanında Başarılı Hizmet Madalyası</td><td>Azerbaycan</td></tr><tr><td>2024</td><td>1. Derece Ukrayna Ulusal Güvenlik ve Savunma Konseyi Nişanı</td><td>Ukrayna</td></tr><tr><td>2024</td><td>Askeri Kardeşliğin Yıldızı Madalyası</td><td>Ukrayna</td></tr><tr><td>2023</td><td>Etiyopya Federal Demokratik Cumhuriyeti Onur Madalyası</td><td>Etiyopya</td></tr><tr><td>2023</td><td>Kosova Üstün Hizmet Madalyası</td><td>Kosova</td></tr><tr><td>2023</td><td>Daneker Devlet Nişanı</td><td>Kırgızistan</td></tr><tr><td>2023</td><td>Mali Ulusal Nişanı</td><td>Mali</td></tr><tr><td>2023</td><td>Ukrayna Sınır Muhafızları Madalyası</td><td>Ukrayna</td></tr><tr><td>2023</td><td>Ordre de l'Étalon (Officier)</td><td>Burkina Faso</td></tr><tr><td>2023</td><td>Ustalık, Onur ve Cesaret Madalyası</td><td>Ukrayna</td></tr><tr><td>2022</td><td>1. Derece Devlet Liyakat Nişanı</td><td>Ukrayna</td></tr><tr><td>2021</td><td>Antonov Madalyası</td><td>Ukrayna</td></tr><tr><td>2021</td><td>Azerbaycan Cumhuriyeti Madalyası</td><td>Azerbaycan</td></tr><tr><td>2021</td><td>Karabağ Nişanı</td><td>Azerbaycan</td></tr><tr><td>2020</td><td>3. Derece Liyakat Nişanı</td><td>Ukrayna</td></tr>
+      </tbody>
+    </table>
+    <p class="not">Her nişanın fotoğrafları ve ayrıntıları: <a href="/madalyalar/">Madalya ve nişanlar</a>.</p>
+  </section>
+
+  <section class="bolum">
+    <h2>Kişisel</h2>
+    <p>Haluk Bayraktar balık tutmayı sever; televizyon programlarında ve üniversite konferanslarında milli teknoloji, mühendislik ve girişimcilik üzerine sık sık konuşur. En çok da eşi ve çocuklarıyla vakit geçirmekten keyif alır.</p>
+  </section>
+
+  <footer class="profil-son">
+    <p>halukbayraktar.com · Son güncelleme 2026</p>
+  </footer>
+</article>
+12:["$","$1","c",{"children":[["$","div",null,{"className":"wrap profil-kap","dangerouslySetInnerHTML":{"__html":"$1b"}}],null,"$L1c"]}]
+13:["$","$1","h",{"children":[null,["$","$L1e",null,{"children":"$L1f"}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":"$L23"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+16:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3oclzmrxfyi4y.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+24:I[97367,["$14"],"OutletBoundary"]
+10:C
+1c:["$","$L24",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
+1f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f7f1e8"}]]
+26:I[27201,["$14"],"IconMark"]
+23:[["$","title","0",{"children":"Özgeçmiş · Haluk'un Kamarası"}],["$","meta","1",{"name":"description","content":"Haluk Bayraktar: Baykar CEO'su; Piaggio Aerospace, LBA Systems (Leonardo–Baykar ortak girişimi) ve SAHA İstanbul Yönetim Kurulu Başkanı, T3 Vakfı ve TEKNOFEST'in kurucularından."}],["$","meta","2",{"property":"og:title","content":"Özgeçmiş · Haluk'un Kamarası"}],["$","meta","3",{"property":"og:description","content":"Haluk Bayraktar: Baykar CEO'su; Piaggio Aerospace, LBA Systems (Leonardo–Baykar ortak girişimi) ve SAHA İstanbul Yönetim Kurulu Başkanı, T3 Vakfı ve TEKNOFEST'in kurucularından."}],["$","meta","4",{"property":"og:site_name","content":"Haluk'un Kamarası"}],["$","meta","5",{"property":"og:locale","content":"tr_TR"}],["$","meta","6",{"property":"og:image","content":"https://halukbayraktar.com/images/halukprofil.jpg"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:site","content":"@haluk"}],["$","meta","10",{"name":"twitter:title","content":"Özgeçmiş · Haluk'un Kamarası"}],["$","meta","11",{"name":"twitter:description","content":"Haluk Bayraktar: Baykar CEO'su; Piaggio Aerospace, LBA Systems (Leonardo–Baykar ortak girişimi) ve SAHA İstanbul Yönetim Kurulu Başkanı, T3 Vakfı ve TEKNOFEST'in kurucularından."}],["$","meta","12",{"name":"twitter:image","content":"https://halukbayraktar.com/images/halukprofil.jpg"}],["$","link","13",{"rel":"icon","href":"/images/favicon.png"}],["$","$L26","14",{}]]
+25:null
