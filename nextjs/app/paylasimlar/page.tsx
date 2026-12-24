@@ -1,5 +1,6 @@
 import { GorselDuzelt, SayfaBas } from "@/components/Bits";
 import { BlogYan, BlogYazisi } from "@/components/Blog";
+import DevamiAc from "@/components/DevamiAc";
 import { tweets, tweetsYeni } from "@/lib/data";
 
 export const metadata = { title: "Paylaşımlar", description: "Haluk Bayraktar'ın X, NSosyal ve LinkedIn paylaşımları, yıllara ve konulara göre." };
@@ -20,6 +21,7 @@ export default function Page() {
         <BlogYan />
       </div>
       <GorselDuzelt />
+      <DevamiAc />
     </>
   );
 }
