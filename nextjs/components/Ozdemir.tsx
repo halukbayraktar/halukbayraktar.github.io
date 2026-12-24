@@ -19,7 +19,7 @@ export function Kapak() {
       <img src="/ozdemir-bayraktar/kapak-tr.jpg" alt="Özdemir Bayraktar · Bu Dünyadan Bir Akıncı Geçti kitap kapağı" />
       <div className="indir">
         <a className="btn" href="https://www.dropbox.com/scl/fi/2p6dhgkm1spk3kdq8iyou/OZDEMIR_BAYRAKTAR_DIJITAL_CIFT.pdf?rlkey=kvwsbnp2wtlyz953v2dlomcql&dl=0">Kitabı indir · Türkçe (PDF)</a>
-        <a className="btn cizgi" href="https://www.dropbox.com/scl/fi/7jtup5a2u854t10rxp7yt/Ozdemir-Bayraktar-Kitap-Eng.pdf?rlkey=vw3othhp7lgbjr9z40be3hkq3&dl=0">Download the book · English (PDF)</a>
+        <a className="btn cizgi" href="https://www.dropbox.com/scl/fi/7jtup5a2u854t10rxp7yt/Ozdemir-Bayraktar-Kitap-Eng.pdf?rlkey=vw3othhp7lgbjr9z40be3hkq3&dl=0">Kitabı indir · İngilizce (PDF)</a>
       </div>
     </div>
   );
