@@ -1,5 +1,3 @@
-import { konular } from "@/lib/data";
-
 export default function SiteFooter() {
   const yil = new Date().getFullYear();
   return (
@@ -28,10 +26,6 @@ export default function SiteFooter() {
             <a href="/gorsel-yayinlar/">Konuşmalar ve belgeseller</a>
             <a href="/paylasimlar/">Paylaşımlar</a>
             <a href="/paylasimlar/etiketler/">Paylaşım etiketleri</a>
-          </nav>
-          <nav className="alt-sutun" aria-label="Paylaşım konuları">
-            <h2>Paylaşım konuları</h2>
-            {konular().filter((k) => k.sayi > 0).map((k) => <a key={k.slug} href={`/paylasimlar/konu/${k.slug}/`}>{k.ad}</a>)}
           </nav>
           <nav className="alt-sutun" aria-label="Hafıza">
             <h2>Hafıza</h2>
