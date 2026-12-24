@@ -9,7 +9,7 @@ export default function Hikaye({ dosya, en = false }: { dosya: string; en?: bool
   const bolumler = [...html.matchAll(/<h2 id="([^"]+)">([^<]+)<\/h2>/g)].map((m) => [m[1], m[2].split(":")[0]]);
   return (
     <div lang={en ? "en" : undefined} className={en ? "notranslate" : undefined} translate={en ? "no" : undefined}>
-      <SayfaBas baslik={meta.title} giris={meta.giris} gorsel="/images/kapak/hikayem.jpg" />
+      <SayfaBas baslik={meta.title} giris={meta.giris} gorsel="/images/halukprofil.jpg" dikey />
       <div className="wrap hikaye">
         <aside className="hikaye-dizin">
           <nav aria-label={en ? "Sections" : "Bölümler"}>
