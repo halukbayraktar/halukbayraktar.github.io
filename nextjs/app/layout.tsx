@@ -1,0 +1,60 @@
+import type { Metadata, Viewport } from "next";
+import { EB_Garamond, Inter } from "next/font/google";
+import "./globals.css";
+import SiteHeader from "@/components/SiteHeader";
+import SiteFooter from "@/components/SiteFooter";
+
+const serif = EB_Garamond({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "600"], style: ["normal", "italic"], variable: "--font-serif", display: "swap" });
+const sans = Inter({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "600"], variable: "--font-sans", display: "swap" });
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://halukbayraktar.com"),
+  title: { default: "Haluk'un Kamarası", template: "%s · Haluk'un Kamarası" },
+  description: "Teknoloji, havacılık ve ruh.",
+  icons: { icon: "/images/favicon.png" },
+  openGraph: { siteName: "Haluk'un Kamarası", images: ["/images/halukprofil.jpg"], locale: "tr_TR", type: "website" },
+  twitter: { card: "summary", site: "@haluk" },
+};
+export const viewport: Viewport = { themeColor: "#f7f1e8", width: "device-width", initialScale: 1 };
+
+// Dil düğmesi (Google Çeviri çerezi), mobil menü ve başlık gölgesi. Önceki sitedeki davranışın aynısı.
+const SCRIPT = `(function(){
+  function cerez(){var m=document.cookie.match(/googtrans=\\/tr\\/(\\w+)/);return m?m[1]:'tr';}
+  function yaz(v){var h=location.hostname,s=v?'/tr/'+v:'',e=v?'':'; expires=Thu, 01 Jan 1970 00:00:00 GMT';
+    document.cookie='googtrans='+s+'; path=/'+e;document.cookie='googtrans='+s+'; path=/; domain=.'+h+e;}
+  var q=new URLSearchParams(location.search).get('lang');
+  if(q==='en'&&cerez()!=='en'){yaz('en');location.replace(location.pathname+location.hash);return;}
+  if(q==='tr'&&cerez()==='en'){yaz('');location.replace(location.pathname+location.hash);return;}
+  var en=cerez()==='en';
+  function cevir(ev){if(ev)ev.preventDefault();yaz(en?'':'en');location.reload();}
+  document.querySelectorAll('.dil-tr,.dil-en').forEach(function(a){var buEn=a.classList.contains('dil-en');a.classList.toggle('on',buEn===en);a.onclick=function(ev){ev.preventDefault();if(buEn!==en)cevir();};});
+  if(en){document.querySelectorAll('.hakkinda-link').forEach(function(a){a.href='/en/profile/';});document.documentElement.classList.add('ceviri');}
+  if(en){
+    // Google Çeviri metinleri değiştirdiğinde etkileşimli bölümlerin bozulmaması için
+    var rc=Node.prototype.removeChild,ib=Node.prototype.insertBefore;
+    Node.prototype.removeChild=function(c){if(c.parentNode!==this)return c;return rc.apply(this,arguments);};
+    Node.prototype.insertBefore=function(n,r){if(r&&r.parentNode!==this)return n;return ib.apply(this,arguments);};
+    window.gtInit=function(){new google.translate.TranslateElement({pageLanguage:'tr',includedLanguages:'en',autoDisplay:false},'google_translate_element');};
+    var sc=document.createElement('script');sc.src='https://translate.google.com/translate_a/element.js?cb=gtInit';document.head.appendChild(sc);
+  }
+  var h=document.querySelector('.site-header'),m=document.querySelector('.menu-btn');
+  if(m)m.addEventListener('click',function(){var o=h.classList.toggle('acik');m.setAttribute('aria-expanded',o);document.body.classList.toggle('menu-acik',o);});
+  function g(){h&&h.classList.toggle('golge',scrollY>8);}addEventListener('scroll',g,{passive:true});g();
+  var yol=location.pathname;document.querySelectorAll('.site-nav a[data-bolum]').forEach(function(a){if(yol.indexOf(a.dataset.bolum)===0)a.classList.add('on');});
+})();`;
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="tr" className={`${serif.variable} ${sans.variable}`}>
+      <body>
+        <a className="atla" href="#icerik">İçeriğe geç</a>
+        <SiteHeader />
+        <main id="icerik">{children}</main>
+        <SiteFooter />
+        <div id="google_translate_element" hidden />
+        <script dangerouslySetInnerHTML={{ __html: SCRIPT }} />
+        <script data-goatcounter="https://halukbayraktar.goatcounter.com/count" async src="https://gc.zgo.at/count.js" />
+      </body>
+    </html>
+  );
+}

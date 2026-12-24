@@ -1,0 +1,26 @@
+# Ana sayfadaki "Bir yolculuğun kilometre taşları" şeridi. Sıra = sayfadaki sıra.
+# gorsel boşsa kutuda yalnızca yıl görünür.
+- yil: 1984
+  baslik: "Özdemir Bayraktar Baykar'ı kurdu"
+  gorsel: "/ozdemir-bayraktar/galeri/k/001-9e074578.jpg"
+- yil: 2004
+  baslik: "Baykar'a katıldım, Mini İHA çalışmaları"
+  gorsel: "/gorsel-yayinlar/poster/2005-mini-iha-demo-kapanis.jpg"
+- yil: 2014
+  baslik: "Bayraktar TB2 envantere girdi"
+  gorsel: "/images/bss10.jpg"
+- yil: 2015
+  baslik: "SAHA İstanbul kuruldu"
+  gorsel: "/images/saha2.jpg"
+- yil: 2018
+  baslik: "İlk TEKNOFEST"
+  gorsel: "/images/Teknofest93.jpg"
+- yil: 2022
+  baslik: "KIZILELMA ilk uçuş"
+  gorsel: "/images/haluk-kizilelma.jpg"
+- yil: 2025
+  baslik: "Piaggio Aerospace Baykar bünyesinde"
+  gorsel: ""
+- yil: 2026
+  baslik: "LBA Systems tam operasyonel"
+  gorsel: ""
