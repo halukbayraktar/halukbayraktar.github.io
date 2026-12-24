@@ -771,3 +771,46 @@ h1, h2, h3 { font-weight: 500; letter-spacing: -.01em; }
 .dikey .sk-foto { width: auto; top: 32px; bottom: 32px; right: 48px; }
 .dikey .sk-foto img { width: auto; height: 100%; filter: none; }
 .dikey .sk-foto::before { display: none; }
+
+/* ===== Yazı tipi tablosu (24 Aralık 2026, Haluk Bey'in tablosu) =====
+   Başlıklar Cormorant Garamond, metinler Inter. */
+body { font: 400 18px/1.7 var(--sans); }
+h1, h2, h3 { font-weight: 600; letter-spacing: -.005em; }
+/* Marka */
+.marka-ad { font: 600 30px/1 var(--serif); letter-spacing: .12em; }
+.marka-alt { font: italic 500 24px/1 var(--serif); }
+.site-footer .marka-ad { font-size: 24px; }
+.site-footer .marka-alt { font-size: 20px; }
+/* Menü */
+.site-nav a { font: 500 13px/1 var(--sans); letter-spacing: .14em; }
+.dil { font: 500 13px/1 var(--sans); letter-spacing: .1em; }
+.menu-panel a { font: 600 26px/1.3 var(--serif); }
+/* Ana açılış başlığı */
+.kh-metin h1 { font: 500 clamp(48px, 7.2vw, 104px)/.95 var(--serif); letter-spacing: -.02em; }
+/* Bölüm başlıkları */
+.blok-bas h2, .bolum-bas h2, .bolum-bas h1, .ok-metin h2, .yazi-bas h1, .b-baslik, .etiket-dizin h2 { font: 600 44px/1.1 var(--serif); letter-spacing: -.01em; }
+.sk-metin h1 { font-weight: 600; }
+/* Makale başlıkları */
+.not-kart b, .f-metin h2, .vo-metin h3, .by h2, .kart-satir h3 { font: 600 32px/1.12 var(--serif); letter-spacing: -.005em; }
+.not-kart b { font-size: 28px; }
+/* Kısa başlıklar (liste öğeleri) */
+.vid b, .belgesel b, .vo-yan b, .eser b, .cv-satir b, .yolculuk strong, .ok-liste a, .sutunlar b { font-family: var(--serif); font-weight: 600; }
+.vid b, .belgesel b, .eser b, .cv-satir b, .ok-liste a { font-size: 22px; }
+.yolculuk strong { font-size: 23px; }
+.yolculuk b { font-weight: 600; font-size: 44px; }
+/* Uzun yazılar */
+.govde, .govde p, .onsoz > div p, .onsoz .govde p, .by-metin, .ozgecmis .ozet, .hayat-giris, .kart-satir .txt, .sozler li, .mesaj blockquote, .gb-yazi, .ok-giris, .sk-metin p.kh-slogan.uzun { font: 400 18px/1.7 var(--sans) !important; }
+.hayat-giris, .ozgecmis .ozet { color: var(--ink) !important; }
+.f-metin p, .vo-metin p, .not-kart small, .sutunlar small, .yolculuk small, .vo-yan small, .alt-baslik, .baslik-alt, .profil-bas .unvan { font-family: var(--sans); font-style: normal; font-size: 16px; line-height: 1.6; }
+.devam { font: 500 15px var(--sans); }
+.ek, .ara-kutu input, .vdlg p { font-family: var(--sans); }
+/* Tarih ve kategoriler */
+.ust, .etiket, .ust-satir, .sk-ust, .yolculuk em, .kart-satir .tarih, .tarih-ust { font-family: var(--sans) !important; font-size: 12px !important; font-weight: 500 !important; }
+/* Mobil */
+@media (max-width: 720px) {
+  .kh-metin h1 { font-size: 48px; }
+  .marka-ad { font-size: 20px; letter-spacing: .08em; }
+  .marka-alt { font-size: 18px; }
+  .blok-bas h2, .bolum-bas h2, .bolum-bas h1, .ok-metin h2, .yazi-bas h1, .b-baslik { font-size: 34px; }
+  .not-kart b, .f-metin h2, .vo-metin h3, .by h2, .kart-satir h3 { font-size: 26px; }
+}
