@@ -654,16 +654,22 @@ h1, h2, h3 { font-weight: 500; letter-spacing: -.01em; }
 @media (max-width: 1100px) { .video-one { grid-template-columns: 1fr 1fr; gap: 28px; } .vo-metin { padding: 0; } .vo-yan { grid-column: 1 / -1; border: 0; padding: 0; flex-direction: row; } .vo-yan a { flex: 1; } }
 @media (max-width: 700px) { .video-one { grid-template-columns: 1fr; } .vo-yan { flex-direction: column; } }
 
-.yolculuk { list-style: none; margin: 10px 0 0; padding: 0; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 18px; position: relative; }
-.yolculuk::before { content: ""; position: absolute; left: 3%; right: 3%; top: 6px; height: 1.5px; background: var(--gold); }
-.yolculuk li { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; }
-.yolculuk .nokta { width: 13px; height: 13px; border-radius: 50%; background: var(--paper); border: 2px solid var(--gold); position: relative; z-index: 1; }
-.yolculuk b { font: 600 22px/1 var(--serif); margin: 14px 0 12px; }
-.yolculuk img, .bos-foto { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
-.bos-foto { display: grid; place-items: center; background: var(--paper-2); border: 1px solid var(--line); font: italic 400 26px var(--serif); color: var(--mute); }
-.yolculuk small { margin-top: 10px; font: 400 16.5px/1.3 var(--serif); color: var(--ink); }
-@media (max-width: 1000px) { .yolculuk { grid-template-columns: repeat(4, 1fr); row-gap: 34px; } .yolculuk::before { display: none; } }
-@media (max-width: 560px) { .yolculuk { grid-template-columns: repeat(2, 1fr); } }
+.yolculuk { list-style: none; margin: 10px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 44px 0; }
+.yolculuk li { position: relative; padding: 0 28px 0 0; }
+.yolculuk li::before { content: ""; position: absolute; left: 0; right: 0; top: 6px; height: 1.5px; background: var(--gold); opacity: .55; }
+.yolculuk .nokta { display: block; width: 13px; height: 13px; border-radius: 50%; background: var(--paper); border: 2px solid var(--gold); position: relative; z-index: 1; }
+.yolculuk b { display: block; font: 500 40px/1 var(--serif); letter-spacing: -.02em; color: var(--ink); margin: 18px 0 12px; }
+.yolculuk em { display: block; font: 600 11.5px/1 var(--sans); font-style: normal; letter-spacing: .16em; text-transform: uppercase; color: var(--acc); margin-bottom: 10px; }
+.yolculuk strong { display: block; font: 500 21px/1.2 var(--serif); color: var(--ink); margin-bottom: 8px; }
+.yolculuk small { display: block; font: 400 16px/1.45 var(--serif); color: var(--body); }
+@media (max-width: 1000px) { .yolculuk { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) {
+  .yolculuk { grid-template-columns: 1fr; gap: 0; border-left: 1.5px solid rgba(176, 136, 80, .55); margin-left: 6px; }
+  .yolculuk li { padding: 0 0 30px 24px; }
+  .yolculuk li::before { display: none; }
+  .yolculuk .nokta { position: absolute; left: -7.5px; top: 4px; }
+  .yolculuk b { font-size: 30px; margin: 0 0 8px; }
+}
 
 /* Fikirler ve notlar sayfası */
 .sayfa-kapak { position: relative; display: flex; align-items: center; min-height: 300px; max-width: 1440px; margin: 0 auto; overflow: hidden; }

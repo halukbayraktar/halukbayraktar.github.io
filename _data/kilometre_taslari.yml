@@ -1,26 +1,42 @@
-# Ana sayfadaki "Bir yolculuğun kilometre taşları" şeridi. Sıra = sayfadaki sıra.
-# gorsel boşsa kutuda yalnızca yıl görünür.
-- yil: 1984
-  baslik: "Özdemir Bayraktar Baykar'ı kurdu"
-  gorsel: "/ozdemir-bayraktar/galeri/k/001-9e074578.jpg"
-- yil: 2004
-  baslik: "Baykar'a katıldım, Mini İHA çalışmaları"
-  gorsel: "/gorsel-yayinlar/poster/2005-mini-iha-demo-kapanis.jpg"
-- yil: 2014
-  baslik: "Bayraktar TB2 envantere girdi"
-  gorsel: "/images/bss10.jpg"
-- yil: 2015
-  baslik: "SAHA İstanbul kuruldu"
-  gorsel: "/images/saha2.jpg"
-- yil: 2018
-  baslik: "İlk TEKNOFEST"
-  gorsel: "/images/Teknofest93.jpg"
-- yil: 2022
-  baslik: "KIZILELMA ilk uçuş"
-  gorsel: "/images/haluk-kizilelma.jpg"
-- yil: 2025
-  baslik: "Piaggio Aerospace Baykar bünyesinde"
-  gorsel: ""
-- yil: 2026
-  baslik: "LBA Systems tam operasyonel"
-  gorsel: ""
+# Ana sayfadaki "Bir yolculuğun kilometre taşları" şeridi (soldan sağa, iki sıra hâlinde 5'er).
+# yil: yazıldığı gibi gösterilir. etiket: altın renkli küçük başlık. baslik + metin: kısa tutun.
+- yil: "1984"
+  etiket: Kökler
+  baslik: Babamın atölyesi
+  metin: Özdemir Bayraktar Baykar'ı küçük bir atölye olarak kurdu. Asıl okulum orası oldu.
+- yil: "2000–02"
+  etiket: Eğitim
+  baslik: ODTÜ ve Columbia
+  metin: ODTÜ'de endüstri mühendisliği, ardından Columbia'da finans mühendisliği yüksek lisansı.
+- yil: "2004"
+  etiket: Ar-Ge
+  baslik: İlk milli mini İHA
+  metin: Baykar'a mühendislik müdürü olarak katıldım; insansız hava aracı çalışmaları yeni başlıyordu.
+- yil: "2010"
+  etiket: Liderlik
+  baslik: Baykar'ın başında
+  metin: Genel müdürlüğü üstlendim. Ar-Ge'yi kendi kaynaklarımızla finanse etme yolunu seçtik.
+- yil: "2014"
+  etiket: Ar-Ge
+  baslik: Bayraktar TB2
+  metin: Milli SİHA envantere girdi; tasarımdan üretime her aşaması bizim ekibimizindi.
+- yil: "2015"
+  etiket: Sanayi
+  baslik: SAHA İstanbul
+  metin: Savunma, havacılık ve uzayda Türkiye'nin en büyük sanayi kümesini kurduk.
+- yil: "2018"
+  etiket: Gençler
+  baslik: TEKNOFEST ve Deneyap
+  metin: T3 Vakfı ile Deneyap atölyelerini ve TEKNOFEST'i başlattık; festival 13,5 milyonu aşkın ziyaretçiye ulaştı.
+- yil: "2022"
+  etiket: Ar-Ge
+  baslik: KIZILELMA uçtu
+  metin: İnsansız savaş uçağımız Aralık 2022'de ilk uçuşunu yaptı.
+- yil: "2023–25"
+  etiket: İhracat
+  baslik: Dünya lideri
+  metin: Üç yıl üst üste dünyanın en büyük SİHA ihracatçısı; 37 ülke, 2025'te 2,2 milyar dolar.
+- yil: "2025"
+  etiket: Avrupa
+  baslik: İtalya'ya açılım
+  metin: Piaggio Aerospace Baykar'a katıldı; Leonardo ile ortak şirketimiz LBA Systems kuruldu.
