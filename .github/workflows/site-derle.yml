@@ -21,6 +21,17 @@ jobs:
           node-version: 22
           cache: npm
           cache-dependency-path: nextjs/package-lock.json
+      - name: Yeni paylaşım görsellerini depoya indir
+        continue-on-error: true
+        run: |
+          python3 tools/tweet_gorsel_indir.py
+          git add paylasimlar/img
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Paylaşımlar: yeni görseller"
+          git pull -q --rebase origin master
+          git push -q origin HEAD:master
       - name: Bağımlılıklar
         working-directory: nextjs
         run: npm ci

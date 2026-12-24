@@ -93,9 +93,6 @@ export function yaziDosyalari(): string[] {
   return fs.readdirSync(path.join(ROOT, "yazilar")).filter((f) => f.endsWith(".html")).map((f) => f.replace(/\.html$/, ""));
 }
 
-/** Tweet metnindeki çift satır boşluklarını paragraf boşluğuna çevirir. */
-export const tweetHtml = (h: string) => h.replaceAll("<br><br>", "<br><span class='pb'></span>");
-
 export type Durak = { yil: number; baslik: string; gorsel?: string };
 export const kilometreTaslari = () => yml<Durak[]>("kilometre_taslari.yml");
 export const tarihYazi = (p: { date: string; year: number; gun_yok?: boolean }) =>
