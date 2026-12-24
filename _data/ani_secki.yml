@@ -1,38 +1,61 @@
-# Anı Defteri'nin başındaki seçki. İlk kayıt fotoğrafla birlikte büyük gösterilir;
-# Özdemir Bayraktar sayfasında ilk üçü görünür.
-# alinti: mesajın içinden harfi harfine bir bölüm. Derleme sırasında asıl mesajda aranır, bulunamazsa derleme durur.
+# "Onu tanıyanların gözünden" bölümü (Özdemir Bayraktar sayfası). İlk kayıt fotoğrafla birlikte büyük gösterilir.
+# ad: mesajdaki isim (gorunen: sayfada farklı yazılacaksa). anlatim: hatıranın bizim kısa özetimiz.
+# alinti: mesajdaki sözler; noktalama ve büyük harf düzeltilebilir, atlanan yere … konur.
+# Derleme sırasında asıl mesajda aranır, bulunamazsa derleme durur. Mesajın aslı sayfada "Aslını oku" ile açılır.
 - kaynak: taziye
   ad: Ümit Erdağı
-  yer: Keşan'da görevliyken
-  alinti: >-
-    gözleri doldu sesi titreyerek devam etti konuşmasına "Evlat şimdi ben bu gece nasıl rahat uyuyayım ya o çocuklara bir şey olursa".
+  yer: Keşan
+  alinti: Evlat, şimdi ben bu gece nasıl rahat uyuyayım, ya o çocuklara bir şey olursa.
+  anlatim: Güneydoğu'da üs bölgesindeki bir asker mesajla yardım istemiş. Özdemir Bayraktar oraya gidebilmek için bir saat izin almaya uğraşmış, bunu anlatırken gözleri dolmuş.
+- kaynak: taziye
+  ad: Orhan Ergin
+  yer: Şırnak, 2008
+  alinti: Orhanım, bu işe biz gönül verdik… yorulsam bile fark etmem.
+  anlatim: Gece yarısı birlikte tavuk sote yerken bu yaşta yorulup yorulmadığını sormuş.
 - kaynak: taziye
   ad: Mehmet Emin Aydınbaş
-  yer: İTÜ, 1976
-  alinti: >-
-    Yıl 1976, Òzdemir Ağabey ITÜ Ziraat Makinaları kürsüsünde asistan iken benim mezuniyet projesi danışmanım idi.
+  yer: Meclis bahçesi
+  alinti: Bana fırsat versinler, Türkiye'ye ilk insansız hava aracını yapayım.
+  anlatim: İTÜ'den öğrencisi, sonra milletvekili. Onu Meclis bahçesinde elinde bir tomar projeyle, yorgun hâlde görmüş. Dikkate alan yokmuş.
 - kaynak: taziye
-  ad: Yasin Ulutaş
-  yer: Kalabalık bir odada
-  alinti: >-
-    Adımla pek ilgilenmedi soyadımı sordu Ulutaş dedim, soyadımdan 20 yıl önce siyaset yaptığı amcamı hatırladı direk Recebe Selam söyle dedi. Bu nasıl bir vefa nasıl bir hafıza.
+  ad: Fırat MORKOÇ
+  gorunen: Fırat Morkoç
+  yer: 17 yaşındayken
+  alinti: Sakın yalan söyleme, hiçbir zaman aç kalmazsın.
+  anlatim: Çalıştığı şirkette hararetli bir tartışmanın ardından aldığı öğüdü bugün hâlâ anlatıyor.
+- kaynak: taziye
+  ad: İlknur Atasever Deniz
+  yer: Hastanede tanıdığı hemşire
+  alinti: Yaşıyorum hâlâ, korkma, ölürsem duyarsın.
+  anlatim: Son konuşmalarında, telefon açılmayınca korktuğunu söylemiş. Aldığı cevap bu olmuş.
 - kaynak: taziye
   ad: Harun SÖNMEZ
+  gorunen: Harun Sönmez
   yer: Teknofest, 2019
-  alinti: >-
-    Öptürmedi ve elimi sıkıca tutarak cebinden çıkardığı parayı göstererek "Sen işi biliyormuşsun, sen de kaptın harçlığı dedi :)"
+  alinti: Sen işi biliyormuşsun, sen de kaptın harçlığı.
+  anlatim: “Asım'ın Nesli” takımındaki çocuklara harçlık vermiş, onları gezdiren babayı da unutmamış.
+- kaynak: taziye
+  ad: Onur Uyanoğlu
+  yer: Ayasofya Camii'nin açılışı
+  alinti: İsimleri olmasa bile onların her biri bir ebabil evladım.
+  anlatim: Gördüğü rüyayı anlatıp bir SİHA'nın adının Ebabil olmasını istemiş. Gülümseyerek böyle cevap vermiş.
 - kaynak: taziye
   ad: Emin Orhan
   yer: İkitelli, 1990'ların başı
-  alinti: >-
-    Gittiğimde fazla bir makine parkı yoktu. Masa sandalye gösteriş de yoktu. Ama Özdemir abi vardı. Samimi, çalışkan, dürüst, namuslu, sözünün eri.
+  alinti: Masa sandalye, gösteriş de yoktu. Ama Özdemir abi vardı.
+  anlatim: Jandarma için parça yapılacak atölyeyi incelemeye gitmiş. Az sayıda makine görmüş ama raporunu olumlu yazmış, parçalar da çok iyi çıkmış.
+- kaynak: taziye
+  ad: Yasin Ulutaş
+  yer: Kalabalık bir odada
+  alinti: Bu nasıl bir vefa, nasıl bir hafıza.
+  anlatim: Soyadını duyunca, yirmi yıl önce siyaset yapan amcasını hemen hatırlamış ve selam göndermiş.
 - kaynak: taziye
   ad: Kerim Mertdinç
-  yer: Birlikte çalışırken
-  alinti: >-
-    Hata yaptığımda beni fırçalardı, öğütler verirdi. Verdiği öğütleri ancak uyguladığımda, hayata geçirdiğimde ne demek istediğini idrak edebildim.
+  yer: Birlikte çalıştıkları iki ay
+  alinti: Hata yaptığımda beni fırçalardı, öğütler verirdi.
+  anlatim: O öğütlerin ne demek olduğunu ancak hayata geçirdiğinde anladığını yazıyor.
 - kaynak: youtube
   ad: alperendemirbas1801
   yer: Kani Akman Kışlası, 2016
-  alinti: >-
-    Kurban kestirip etini birliğimize getirdiğini duydum. Aynı sofraya oturduk, aynı yemekten yedik hamd olsun.
+  alinti: Aynı sofraya oturduk, aynı yemekten yedik.
+  anlatim: Askerdeyken bir öğle yemeğinde tanımış. Özdemir Bayraktar'ın kurban kestirip etini birliğe getirdiğini duymuş.

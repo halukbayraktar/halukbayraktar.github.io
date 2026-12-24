@@ -111,19 +111,19 @@ export type SporYili = {
 };
 export const spor = () => yml<SporYili[]>("spor.yml");
 
-/* Anı Defteri */
+/* Onu tanıyanların gözünden */
 export type AniMesaj = { n: string; t: string; m: string; k?: string };
-export type SeckiAni = { ad: string; yer: string; alinti: string; tam: string; tarih: string; kaynak: string };
+export type SeckiAni = { ad: string; yer: string; alinti: string; anlatim: string; tam: string; tarih: string; kaynak: string };
 const _ani: Record<string, AniMesaj[]> = {};
 const aniMesajlari = (kaynak: "taziye" | "youtube") =>
   (_ani[kaynak] ??= JSON.parse(fs.readFileSync(path.join(ROOT, "ozdemir-bayraktar", "ani-defteri", `${kaynak}.json`), "utf8")) as AniMesaj[]);
-export const aniSayilari = () => ({ taziye: aniMesajlari("taziye").length, youtube: aniMesajlari("youtube").length });
+const yalin = (s: string) => s.toLocaleLowerCase("tr").normalize("NFD").replace(/ı/g, "i").replace(/[^\p{L}\p{N}]/gu, "");
 export function aniSecki(): SeckiAni[] {
-  return yml<{ kaynak: "taziye" | "youtube"; ad: string; yer: string; alinti: string }[]>("ani_secki.yml").map((s) => {
-    const x = aniMesajlari(s.kaynak).find((m) => m.n.trim() === s.ad && m.m.includes(s.alinti));
+  return yml<{ kaynak: "taziye" | "youtube"; ad: string; gorunen?: string; yer: string; alinti: string; anlatim: string }[]>("ani_secki.yml").map((s) => {
+    const x = aniMesajlari(s.kaynak).find((m) => m.n.trim() === s.ad && s.alinti.split("…").every((b) => yalin(m.m).includes(yalin(b))));
     if (!x) throw new Error(`ani_secki.yml: "${s.ad}" alıntısı asıl mesajda bulunamadı.`);
     return {
-      ad: s.ad, yer: s.yer, alinti: s.alinti, tam: x.m,
+      ad: s.gorunen || s.ad, yer: s.yer, alinti: s.alinti, anlatim: s.anlatim, tam: x.m,
       tarih: s.kaynak === "taziye" ? x.t.split(" ").slice(0, 3).join(" ") : "",
       kaynak: s.kaynak === "taziye" ? "Taziye defteri" : "Belgesel yorumu",
     };
