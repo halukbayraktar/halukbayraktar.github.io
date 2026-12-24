@@ -1,3 +1,5 @@
+import { DILLER } from "@/lib/diller";
+
 const NAV: [string, string, string][] = [
   ["/hikayem/", "Hikâyem", "/hikayem"],
   ["/makaleler/", "Fikirler", "/makaleler"],
@@ -20,6 +22,13 @@ const MENU: [string, string][] = [
 export default function SiteHeader() {
   return (
     <header className="site-header">
+      <nav className="dil-serit notranslate" translate="no" dir="ltr" aria-label="Dil seçimi">
+        {DILLER.map((d) => (
+          <a key={d.kod} href={`?lang=${d.kod}`} data-dil={d.kod} lang={d.kod} title={d.ad} aria-label={d.ad} aria-current={d.kod === "tr" ? "true" : undefined}>
+            <span className="ds-ad">{d.ad}</span><span className="ds-kisa">{d.kisa}</span>
+          </a>
+        ))}
+      </nav>
       <div className="bar">
         <a className="marka" href="/" aria-label="Haluk'un Kamarası, ana sayfa">
           <span className="marka-ana">Haluk&apos;un Kamarası</span>
@@ -31,7 +40,6 @@ export default function SiteHeader() {
           ))}
         </nav>
         <div className="bar-sag">
-          <span className="dil notranslate" translate="no"><a href="?lang=tr" className="dil-tr on">TR</a><i>/</i><a href="?lang=en" className="dil-en" lang="en">EN</a></span>
           <button className="menu-btn" type="button" aria-label="Menü" aria-expanded="false"><span /><span /><span /></button>
         </div>
       </div>
