@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fpaylasimlar\u002F[yil]","\u002Fpaylasimlar\u002Fetiket\u002F[slug]","\u002Fpaylasimlar\u002Fkonu\u002F[slug]","\u002Fyazilar\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
